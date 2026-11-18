@@ -2,7 +2,7 @@
 type: entity
 title: "Elysia"
 created: 2026-05-12
-updated: 2026-11-04
+updated: 2026-11-18
 tags:
   - charakter
   - spielercharakter
@@ -237,3 +237,19 @@ In [[Session 10 - 06.05.2026]] ruft Elysia ihren inneren Freund unter dem Namen 
 - Ihre celestiale Taube kehrt mit der Antwort des Priesters von Zarat zurück.
 
 (Quelle: [[Session 24 - 04.11.2026]])
+
+## Session 25
+
+- Trifft in der Seeschlacht mit einem von Rugir in der Reichweite verstärkten *Guiding Bolt* kritisch (56 Schaden).
+- Fragt vorher, ob man sich wirklich „mit einem anderen Königreich anlegen" müsse, und will niemanden „krampfhaft" töten.
+- Versichert der [[Kapitänin der Cestus|Kapitänin]], sie habe die Gruppe auf Zarat und danach mehrfach mit Magie auf Krankheiten geprüft; die Kapitänin bleibt misstrauisch.
+- Warnt vor der [[Murmel mit dem Drachenauge]] und schlägt vor, die gefährlichen Funde im [[Bernsteinauge]] einzutauschen.
+- Fragt Zion, ob man seiner Schwester einen eigenen Körper schaffen könne.
+- Überredet den Tortle am Steuerrad unauffällig zu einer Kurskorrektur weg vom Riesen und beobachtet, wie er winkt und einen Pottwal frisst.
+- Repariert die zerstörte Balliste in mühsamer Kleinarbeit mit *Ausbessern*.
+- Legt Zion die Karten zu seiner Beziehung mit „Miss Mieze" (siehe [[Session 25 - 18.11.2026]]).
+- Sieht nachts Zion mit geschlossenen Augen in einer fremden Sprache mit seinem Schwert reden; ihr Versuch einer geistigen Verbindung wird abgewehrt (misslungener Weisheits-Rettungswurf, SG 17), sie vergisst kurz ihr Vorhaben. In ihr ringen „zwei Wogen"; sie ruft nach [[Ventus]].
+- Entdeckt an Deck das nächtliche [[Rhusion]] mit Belagerungsheer und **Hafenblockade** (siehe [[Belagerung von Rhusion]]).
+- Spricht laut eigener Angabe Elfisch, Orkisch, Druidisch und Gemeinsprache.
+
+(Quelle: [[Session 25 - 18.11.2026]])

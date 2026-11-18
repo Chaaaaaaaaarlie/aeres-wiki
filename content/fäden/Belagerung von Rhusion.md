@@ -1,0 +1,34 @@
+---
+type: faden
+title: "Belagerung von Rhusion"
+created: 2026-11-18
+updated: 2026-11-18
+tags: [faden, rhusion, belagerung, krieg, khurkan-agravak, offen]
+status: open
+priorität: hoch
+---
+
+# Belagerung von Rhusion
+
+## Was ist bekannt
+
+- Am Ende von [[Session 11 - 03.06.2026]] sieht [[Viri]] beim Auslaufen der [[Cestus]] die Kriegsbanner der Ork-Armeen an den Klippen: Der Hrem von [[Khûrkan Agravak]] ist eingetroffen und will die Verantwortlichen für den Mord an seinem Sohn [[Sokar Karioka]]. Eine Belagerung [[Rhusion]]s beginnt, während die Gruppe nach [[Zarat]] segelt.
+- Laut Spielleiter war die Masse der Armee schon bei der Abfahrt sichtbar; erste Zelte wurden damals aufgeschlagen.
+
+## Session 25 — Die Rückkehr bei Nacht
+
+In der zweiten Nacht der Rückreise geht [[Elysia|Lyssa]] an Deck und sieht in der Ferne das Ufer: **Rhusion**, in der Dunkelheit umringt von **tausenden kleinen Lichtern** — das Belagerungsheer vor den Toren der Stadt, das sie so bei Nacht noch nie gesehen hat. Neu ist ihr außerdem eine **Blockade des Hafens**. Die Session endet an dieser Stelle (Quelle: [[Session 25 - 18.11.2026]]).
+
+## Offene Fragen
+
+- [ ] Wer blockiert den Hafen — und kommt die Cestus überhaupt hinein?
+- [ ] Wie hat sich die Lage in der Stadt seit der Abfahrt entwickelt?
+- [ ] Was bedeutet die Belagerung für die Gruppe, die in den Mord an Sokar Karioka verstrickt ist?
+- [ ] Wie reagiert die [[Kapitänin der Cestus]] auf die Lage (offene Frage seit Session 11)?
+
+## Verknüpfungen
+
+- [[Rhusion]] · [[Khûrkan Agravak]] · [[Sokar Karioka]] · [[Harkas]]
+- [[Cestus]] · [[Kapitänin der Cestus]]
+- [[Politik & Fraktionen]] · [[Offene Fäden]]
+- [[Session 11 - 03.06.2026]] · [[Session 25 - 18.11.2026]]

@@ -2,7 +2,7 @@
 type: faden
 title: "Mechanischer Vogel"
 created: 2026-07-01
-updated: 2026-07-01
+updated: 2026-11-18
 tags: [faden, konstrukt, valarhir, offen]
 status: open
 priorität: mittel
@@ -42,3 +42,7 @@ Offen. Kein akuter Handlungsbedarf — aber ein wichtiger Fund für spätere Rec
 - [[Elysia]] (Entdeckerin)
 - [[Rugir]] (verwahrt den Vogel)
 - [[Session 14 - 01.07.2026]]
+
+## Session 25 — Erneute Betrachtung
+
+Bei der Identifizierungsrunde in [[Session 25 - 18.11.2026]] wird der Vogel noch einmal betrachtet; er war bereits identifiziert. Der Spielleiter fasst zusammen: Er wirkt wie ein **Organismus aus Metall**, erinnert an einen Kadaver, nur viel sauberer, und ist mit sehr vielen Gelenken deutlich filigraner als bewegliche Kinderpuppen. Es scheint etwas zu fehlen; ob er nur ein kunstvolles Spielzeug ist oder einen tieferen Zweck hat, bleibt offen. [[Rugir]] erinnert sich, dass es **Zwerge gibt, die Golems erschaffen** oder Materie den Anschein von Leben einhauchen — und dass kontrovers diskutiert wird, ob solche künstlichen Wesen eine **Seele** besitzen (siehe [[Zwerge]]). Lyssa bezeichnet ihn als ihren „Robotervogel". (Quelle: [[Session 25 - 18.11.2026]])

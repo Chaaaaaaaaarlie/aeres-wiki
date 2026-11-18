@@ -2,7 +2,7 @@
 type: entity
 title: "Zion"
 created: 2026-05-12
-updated: 2026-11-08
+updated: 2026-11-18
 tags: [charakter, spielercharakter]
 volk: Changeling
 klasse: Kämpfer
@@ -238,3 +238,15 @@ In [[Session 9 - 15.04.2026]]: Als [[Chloro Verde]]s Schatten länger wird, **ve
 - Wird von [[Sir Aschefall]] im Gespräch mit Viri als derjenige genannt, der „aus den richtigen Gründen das Falsche tun" könnte — wegen seiner Aura, seines Schattens und seines Vertrags.
 
 (Quelle: [[Session 24 - 04.11.2026]])
+
+## Session 25
+
+- Bedient in der Seeschlacht die Kanonen der Cestus (Athletik gegen SG 12) und trägt mit 4 und 11 Schaden zur Versenkung beider Dromonen bei.
+- Holt die heimlich eingesteckte Glasmurmel mit dem Echsenauge hervor; Rugir erkennt eine sendesteinähnliche Magie (siehe [[Murmel mit dem Drachenauge]]). Zion ist neugierig, fügt sich aber der Gruppe. Behält das Drachenbuch [[Mein Leben als Mensch]] für sich („One day I'm going to be a dragon").
+- Erzählt erstmals offen von **„Miss Mieze"**: einer katzenhaften „Dame der Macht", die nur er sieht, die ihn und seine Schwester einst **voneinander getrennt** hat und einen Champion von ihm erwartet. Er hat sie nie gefragt, ob sie das rückgängig machen oder der Schwester einen eigenen Körper geben könne; er sei auch froh, „alleine einen Kopf zu haben" (siehe [[Zions Hunger]]).
+- Erinnert sich an einen Drachengeborenen oder Echsenmenschen bei [[Chloro Verde]]; nimmt Sir Aschefall ausdrücklich vom Misstrauen gegenüber Drachengeborenen aus.
+- **Erste Nacht:** Erliegt dem Drang, in die Murmel zu schauen; sieht einen Turm aus vulkanischem Glas über einem ewigen Scheiterhaufen und ein brennendes rotes Auge, erleidet 5 Schaden und hört: *„Unwürdig."* Fühlt sich abgelehnt und will würdig werden.
+- **Zweite Nacht:** Versucht trotz Rugirs *Alarm*, den Beutel mit einem Kissen herauszustoßen, und wird von Rugir per *Schlaf* ausgeschaltet. Im Tiefschlaf sucht ihn die Katze heim („Gierig geworden, nicht wahr? … Schlaf gut, kleiner Prinz"), nimmt sich einen „Teil der Abmachung" — Zion erinnert sich an nichts. Lyssa sieht ihn danach mit geschlossenen Augen in einer fremden Sprache mit dem Schwert reden; das Schwert glüht im Mondlicht leicht.
+- Lässt sich von Lyssa die Karten zu seiner Beziehung mit der Katze legen.
+
+(Quelle: [[Session 25 - 18.11.2026]])

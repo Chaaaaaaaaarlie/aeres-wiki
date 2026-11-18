@@ -2,7 +2,7 @@
 type: overview
 title: "Aeres — Kampagnen-Übersicht"
 created: 2026-05-12
-updated: 2026-11-09
+updated: 2026-11-18
 tags:
   - meta/overview
   - domain/campaign
@@ -38,11 +38,14 @@ Der Mord an [[Sokar Karioka]] auf einer Hochzeit ([[Session 1 – Die Hochzeit]]
 - In [[Session 24 - 04.11.2026]] zeigt die fortgesetzte Vision Elfen-Ballisten, rote Drachen mit [[Gith]]-Reitern sowie metallische und schwarze Drachen; [[Rugir]] ordnet sie in die offizielle Geschichte des [[Der Große Kataklysmus|Großen Kataklysmus]] ein (rund 1400 Jahre (genau ca. 1.472) her, Invasoren aus Himmelsportalen). [[Elysia]] erinnert sich an ein uraltes Bilderbuch aus Khios.
 - [[Viri]] erhält im Traum von einem sterbenden Loxodon eine reale weiße Rose und die Warnung, einige ihrer Freunde seien nicht, was sie vorgeben ([[Die weiße Rose]]).
 - Am Ende nähern sich zwei unbekannte Schiffe der [[Cestus]].
+- In [[Session 25 - 18.11.2026]] versenkt die Gruppe die zwei Verfolger-Dromonen; die Schiffbrüchigen sterben lieber, als ein mutmaßliches Pestschiff zu betreten, und die Crew begegnet der Gruppe mit Angst. [[Rugir]] identifiziert die Funde aus der Tickbalang-Höhle ([[Gefallener Engel]] als „Geisterfalle für Engel", [[Mumifiziertes Herz]] der Vettel Großmutter Zarda, [[Spiegel zum inneren Ich]], [[Murmel mit dem Drachenauge]], [[Artefakte aus dem Arbeitszimmer]]) und erkennt die Geheimschrift als doppelt verschlüsseltes Infernalisch. [[Zion]] erzählt von „Miss Mieze", die ihn von seiner Schwester trennte, und wird vom roten Auge der Murmel „unwürdig" genannt. Ein Riese watet durchs Meer. Bei Nacht erreicht die Cestus das belagerte [[Rhusion]] — mit Hafenblockade ([[Belagerung von Rhusion]]).
 
 ## Aktive Fäden
 
 Die heißen Fäden werden in [[fäden/_index|Fäden-Übersicht]] und [[hot|Aktueller Kontext (Hot Cache)]] geführt:
 
+- [[Belagerung von Rhusion]]
+- [[Murmel mit dem Drachenauge]]
 - [[Die Boss hinter den Helfern]]
 - [[Krieg am Himmel]]
 - [[Die weiße Rose]]
@@ -57,7 +60,7 @@ Die heißen Fäden werden in [[fäden/_index|Fäden-Übersicht]] und [[hot|Aktue
 
 ## Geographie
 
-- [[Rhusion]] — Hafenstadt des [[Zamathisches Imperium|Zamathischen Imperiums]], bei Abreise der Gruppe von Ork-Heeren ([[Khûrkan Agravak|Hrem]]) belagert.
+- [[Rhusion]] — Hafenstadt des [[Zamathisches Imperium|Zamathischen Imperiums]], bei Abreise der Gruppe von Ork-Heeren ([[Khûrkan Agravak|Hrem]]) belagert; bei der Rückkehr (Session 25) zusätzlich mit Hafenblockade.
 - [[Cestus]] — Reiseschiff der Gruppe unter der [[Kapitänin der Cestus]].
 - [[Zarat]] — Dschungel- und Quarantäne-Insel mit [[Leitwacht]] ([[Calderion]]), dem [[Dybbuk-Nest]] und der [[Tickbalang-Höhle]].
 - Siehe [[orte/_index|Orte-Übersicht]] und [[Welt & Hintergrund]].
@@ -68,4 +71,4 @@ Häuser, Kabalen und Institutionen — siehe [[fraktionen/_index|Fraktionen-Übe
 
 ## Letzte Session
 
-Aktuellster Stand: [[Session 24 - 04.11.2026]]. Das vollständige Session-Log liegt in [[sessions/_index|Sessions-Übersicht]] und [[log|Vorgangs-Protokoll]].
+Aktuellster Stand: [[Session 25 - 18.11.2026]]. Das vollständige Session-Log liegt in [[sessions/_index|Sessions-Übersicht]] und [[log|Vorgangs-Protokoll]].

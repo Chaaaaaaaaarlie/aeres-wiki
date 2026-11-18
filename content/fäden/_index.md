@@ -2,7 +2,7 @@
 type: meta
 title: "Fäden-Übersicht"
 created: 2026-05-12
-updated: 2026-11-04
+updated: 2026-11-18
 tags:
   - meta/index
   - domain/threads
@@ -13,18 +13,20 @@ Offene Rätsel, Handlungsfäden, Hinweise und ungeklärte Fragen. Jede Seite hat
 
 ## Heiße Fäden (Priorität)
 
+- [[Belagerung von Rhusion]] *(neu, Session 25: Belagerungsheer vor der Stadt und Hafenblockade bei der Rückkehr)*
+- [[Murmel mit dem Drachenauge]] *(neu, Session 25: sendesteinähnlich; ein rotes Auge nennt Zion „unwürdig“)*
 - [[Die weiße Rose]] *(neu, Session 24: Traum-Loxodon warnt Viri vor falschen Freunden und hinterlässt eine reale Rose)*
-- [[Gefallener Engel]] *(neu, Session 23: Gerät mit den Überresten eines gefallenen Engels, löst überwältigende Verzweiflung aus)*
+- [[Gefallener Engel]] *(identifiziert, Session 25: entweiht die Umgebung gegen himmlische Wesen — „Geisterfalle für Engel“)*
 - [[Krieg am Himmel]] *(fortgeschritten, Session 24: Elfen-Ballisten, Gith auf roten Drachen, metallische und schwarze Drachen; Buch aus Khios)*
-- [[Zions Hunger]] *(Session 24: das Schwert saugt Flüssigkeit auf; Session 23: Schwert fordernd, Katze zeigt Angst)*
-- [[Ventus]] *(eskaliert, Session 23: Elysia offenbart, dass er buchstäblich in ihr wohnt und mit ihr wahrnimmt)*
+- [[Zions Hunger]] *(Session 25: „Miss Mieze“ trennte Zion und seine Schwester, nimmt sich einen „Teil der Abmachung“; Session 24: das Schwert saugt Flüssigkeit auf; Session 23: Schwert fordernd, Katze zeigt Angst)*
+- [[Ventus]] *(Session 25: Lyssa ruft ihn, als „zwei Wogen“ in ihr ringen; Session 23: Elysia offenbart, dass er buchstäblich in ihr wohnt und mit ihr wahrnimmt)*
 - [[Die Boss hinter den Helfern]] *(neuer Hinweis, Session 23: der Rakshasa „kann nicht getötet werden" und kehrt zurück)*
 - [[Todgelichter]] *(fortgeschritten, Session 23: Vision wirkt auch über Mage Hand; eine Kerze als Beweis mitgenommen)*
-- [[Ritual der 13 Stiche]] *(stark fortgeschritten, Session 22: Altar, Blutbecken und Todgelichter gefunden)*
+- [[Ritual der 13 Stiche]] *(Session 25: Geheimschrift ist doppelt verschlüsseltes Infernalisch; Session 22: Altar, Blutbecken und Todgelichter)*
 - [[Die Dunkelheit der Tickbalang-Höhle]] *(Session 24: laut Brief aus Zarat verschwunden)*
 - [[Dolorion]] *(neu/akut, Session 20: der gefallene Engel tritt Viri direkt gegenüber)*
-- [[Mumifiziertes Herz]] *(neu, Session 23: Blutopfer heilt nekrotische Narben, Herkunft unklar)*
-- [[Der Kriegsherr]] *(erneut berührt, Session 23: zweite, unabhängige Vision über ein eigenständiges Artefakt)*
+- [[Mumifiziertes Herz]] *(identifiziert, Session 25: Herz der Vettel Großmutter Zarda, Resistenz gegen nekrotischen Schaden)*
+- [[Der Kriegsherr]] *(Session 25: die Kugel mit seiner Vision zeigt eigene Erinnerungen; Session 23: zweite Vision)*
 - Lebensraub-Lichtung *(neu/offen, Session 19: nekromantisch ausgesaugte Tiere/Pflanzen)*
 - [[Blutpakt des Tigerauge]]
 - [[Hafensabotage]]
@@ -37,7 +39,8 @@ Offene Rätsel, Handlungsfäden, Hinweise und ungeklärte Fragen. Jede Seite hat
 - [[Fall der Offenbarung]]
 - [[Falsche Identitäten]]
 - [[Geruchsspuren]]
-- [[Infernale Bibliotheks-Forschung]]
+- [[Infernale Bibliotheks-Forschung]] *(Session 25: ermöglicht das Erkennen der infernalischen Geheimschrift)*
+- [[Mein Leben als Mensch]] *(neu, Session 25: Drachenbuch — ein Drache schickt Drachengeborene als Kundschafter)*
 - [[Magische Mordwaffe]] *(weitgehend erklärt, Session 22: Täter identifiziert und tot, Ursprung der Waffe weiterhin offen)*
 - [[Schwarzer Seidenstoff]]
 - [[Karamanth]] *(neu, Session 20: Festung um ein Dämonentor)*
@@ -45,7 +48,9 @@ Offene Rätsel, Handlungsfäden, Hinweise und ungeklärte Fragen. Jede Seite hat
 ## Offene Fäden
 
 - [[Die Lagerhäuser]]
-- [[Mechanischer Vogel]] *(Session 14)*
+- [[Artefakte aus dem Arbeitszimmer]] *(neu, Session 25: Sammelseite der identifizierten Funde — Halsberge, Engelsfeder, Tafel von Orion, Pergament)*
+- [[Spiegel zum inneren Ich]] *(neu, Session 25: Kristallkugel zeigt die eigenen Erinnerungen)*
+- [[Mechanischer Vogel]] *(Session 14; Session 25: zwergische Golembauer, Seelenfrage)*
 - [[Sprechende Kristallkugel]] *(fortgeschritten, Session 24: Lektion in Geduld beim Tortle; Befreiung erwogen)*
 - [[Verfluchte Driftkugel]] *(fortgeschritten, Session 20: Fluch wirkt als Waffe gegen die Finsternis)*
 - [[Verfluchte Schuppenrüstung]] *(fortgeschritten, Session 19)*

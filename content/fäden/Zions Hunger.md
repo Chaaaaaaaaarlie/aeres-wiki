@@ -2,7 +2,7 @@
 type: concept
 title: "Zions Hunger"
 created: 2026-05-12
-updated: 2026-11-04
+updated: 2026-11-18
 tags: [offen, zion, inneres]
 priorität: hoch
 ---
@@ -202,3 +202,27 @@ In derselben Nacht warnt ein Loxodon in Viris Traum, dass „einige deiner Freun
 ### Offene Fragen (Stand Session 24)
 
 - [ ] Nimmt das Schwert grundsätzlich Flüssigkeiten auf, oder war das ein Zeichen seines wachsenden Hungers?
+
+## Session 25 — „Miss Mieze", das rote Auge und ein Teil der Abmachung
+
+In [[Session 25 - 18.11.2026]] spricht Zion erstmals offen vor der Gruppe über die Katze (Quelle: [[Session 25 - 18.11.2026]]):
+
+- Er nennt sie **„Miss Mieze"**: eine Katze, die nur er sehen kann, von der er oft träumt und die „sehr real" ist. Sagt er die falschen Worte, hat er beim Schließen der Augen „Krallen im Gesicht".
+- Sie ist **„eine Dame der Macht"** und hat **ihn und seine Schwester einst voneinander getrennt**; seitdem steckt die Schwester im Schwert. *„Wenn du in den Wald hineinschreist, kommt es manchmal zurück, und man sollte immer aufpassen, was man sich wünscht."*
+- Zion hat nie gefragt, ob die Katze das rückgängig machen oder der Schwester einen eigenen Körper geben könnte. Es tue ihm leid, was aus ihr geworden sei, zugleich sei er froh, „alleine einen Kopf zu haben": Es sei schwer, jemanden zu lieben, der „wortwörtlich, körperlich" an einen gebunden sei.
+- Die Beziehung sei „sehr bipolar"; die Katze erwarte immer noch einen **Champion** und bekomme nicht, was sie sich wünsche. Er will beim nächsten Treffen an die Frage nach einem Körper für die Schwester denken. Rugir warnt vor leichtfertigen Wünschen.
+- Als er die Katze einmal fragte, warum sie Angst habe, reagierte sie „wie noch nie". Lyssas Kartenlegung zur Beziehung zeichnet Stabilität und Macht als Thema, Zion missverstanden und unentschlossen, die Katze unkonventionell, innerlich blockiert und unentschieden.
+
+**Die Murmel:** Zion erliegt zweimal dem Drang, in die [[Murmel mit dem Drachenauge]] zu schauen. Beim ersten Mal nennt ihn ein rotes Auge „unwürdig"; zurück bleibt der Wunsch, würdig zu werden.
+
+**Die Katze im Tiefschlaf:** Nachdem Rugir ihn in der zweiten Nacht per *Schlaf* ausgeschaltet hat, spürt Zion vier Pfoten mit ausgefahrenen Krallen auf sich. Durch sein „drittes Auge" sieht er die Katze, die sich langsam umdreht: *„Gierig geworden, nicht wahr?"* — *„Nicht jeder Schrecken und nicht jeder Abgrund kommt aus der Hölle."* — *„Ich bin hier, um mir genau diesen Teil unserer Abmachung einzuverleiben. Schlaf gut, kleiner Prinz."* Sie sticht einmal mit der Kralle zu; Zion erinnert sich an nichts.
+
+**Das Schwert:** Kurz darauf sieht [[Elysia]] Zion mit geschlossenen Augen und unnatürlich ausdruckslosem Gesicht auf dem Bett sitzen und in einer ihr fremden Sprache mit dem Schwert sprechen. Ihr Versuch einer geistigen Verbindung wird abgewehrt. Danach liegt Zion mit gefalteten Armen da; das angelehnte Schwert scheint im Mondlicht leicht zu glühen.
+
+### Offene Fragen (Stand Session 25)
+
+- [ ] Welchen „Teil der Abmachung" hat sich die Katze genommen — und was hat Zion dafür verloren?
+- [ ] Ist „Miss Mieze" eine Fae oder Vettel aus einem Wald? (Zion spricht von „ihrem Wald" und dem „finsteren Wald")
+- [ ] Waren Zion und seine Schwester einst körperlich miteinander verbunden?
+- [ ] Wer sprach durch Zion mit dem Schwert — und in welcher Sprache?
+- [ ] Wer hat Lyssas Geist abgewehrt: das Schwert, die Katze oder etwas Drittes?

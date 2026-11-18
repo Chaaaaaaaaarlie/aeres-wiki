@@ -2,7 +2,7 @@
 type: entity
 title: "Thesparis"
 created: 2026-11-08
-updated: 2026-11-09
+updated: 2026-11-18
 tags: [aeres, weltkompendium, kontinent, thesparis, geographie]
 status: aktiv
 entity_type: place
@@ -75,3 +75,7 @@ Das Kompendium [[Aeres - Die Welt der schadhaften Mythen]] versteht sich als Weg
 - [[Nördliches Thesparis]] · [[Bauch des Kontinents]] · [[Südliches Thesparis]]
 - [[Geld und Währungen]] · [[Zeitrechnung]] · [[Sprachen]] · [[Der Große Kataklysmus]]
 - [[Völker von Thesparis]] · [[Gottheiten der Menschen]] · [[Mächte im Verborgenen]]
+
+## Session 25
+
+In [[Session 25 - 18.11.2026]] begegnet die Gruppe auf See einem Riesen; [[Rugir]] verortet Riesen vor allem im nördlichsten Teil von Thesparis und im Bleichen Tod (siehe [[Nördliches Thesparis]], [[Clan der Riesen]]). (Quelle: [[Session 25 - 18.11.2026]])

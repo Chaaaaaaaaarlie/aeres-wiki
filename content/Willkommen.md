@@ -2,7 +2,7 @@
 
 ## Einstieg
 
-- [[Session 24 - 04.11.2026|Aktuelle Session: Session 24]]
+- [[Session 25 - 18.11.2026|Aktuelle Session: Session 25]]
 - [[Cestus]]
 - [[Rhusion]]
 - [[Zarat]]
@@ -49,30 +49,37 @@
 - [x] Den [[Rakshasa-Assassine|Assassinen]] auf [[Zarat]] aufspüren — im Altarraum der [[Tickbalang-Höhle]] gestellt und besiegt (laut Kristallkugel kehrt er in den neuen Höllen zurück)
 - [x] Einen Weg zurück zur [[Cestus]] finden — mit dem [[Nautilus-Bioschiff]] aus der Grotte unter der Höhle zurückgekehrt, Schiff danach im Meer zurückgelassen
 - [ ] Wer hat dem Rakshasa Befehle gegeben? — [[Die Boss hinter den Helfern]]
-- [ ] Was hat es mit dem Gerät mit den Überresten eines [[Gefallener Engel|gefallenen Engels]] auf sich?
+- [x] Was hat es mit dem Gerät mit den Überresten eines [[Gefallener Engel|gefallenen Engels]] auf sich? — identifiziert: entweiht die Umgebung gegen himmlische Wesen; wer es gebaut hat, bleibt offen
 - [ ] Was bedeutet die Vision vom [[Krieg am Himmel]] — Nautilus-Flotten, Elfen-Ballisten, rote, metallische und schwarze Drachen? Ist es eine Erinnerung an den [[Der Große Kataklysmus|Kataklysmus]]?
-- [ ] Wer sind die zwei Schemen, die sich der [[Cestus]] nähern?
+- [x] Wer sind die zwei Schemen, die sich der [[Cestus]] nähern? — zwei Verfolger-Dromonen, in der Seeschlacht versenkt
+- [ ] Wie kommt die Gruppe in das belagerte [[Rhusion]], dessen Hafen blockiert ist? — [[Belagerung von Rhusion]]
+- [ ] Wem gehört das rote Auge in der [[Murmel mit dem Drachenauge]], das Zion „unwürdig“ nennt?
+- [ ] Gefährliche Funde aus der Höhle im [[Bernsteinauge]] eintauschen — Viris Buch kaufen, den Bag of Holding abbezahlen ([[Artefakte aus dem Arbeitszimmer]])
+- [ ] Welcher Drache schreibt in [[Mein Leben als Mensch]] — und welche Drachengeborenen spionieren für ihn?
+- [ ] Was zeigt Aschefall der [[Spiegel zum inneren Ich]] wirklich — Erinnerung oder verzerrtes Bild?
+- [ ] Das Vertrauen der Crew und der [[Kapitänin der Cestus]] nach der Seeschlacht zurückgewinnen
 - [ ] Wer sprach in Viris Traum durch den Loxodon — und was bedeutet [[Die weiße Rose]]?
 - [ ] Das alte Bilderbuch aus Khios finden (Rugir schreibt seinem Magister)
 - [ ] Viri ist lebenslang von [[Zarat]] verbannt — die Crew zum Schweigen bewegen
 - [ ] Was tun mit den [[Todgelichter|Todgelichtern]]? (eine Kerze als Beweis mitgenommen, sechs im Altarraum zurückgelassen)
-- [ ] Woher stammt das [[Mumifiziertes Herz|mumifizierte Herz]], das Aschefalls Narben heilte?
-- [ ] Die verschlüsselten Briefe, das Zauberbuch und das Schuppenhaut-Buch aus dem Altarraum entziffern
+- [x] Woher stammt das [[Mumifiziertes Herz|mumifizierte Herz]], das Aschefalls Narben heilte? — Herz der Vettel „Großmutter Zarda“
+- [ ] Die verschlüsselten Briefe, das Zauberbuch und das Schuppenhaut-Buch aus dem Altarraum entziffern — doppelt verschlüsseltes Infernalisch; Rugir will die Bibliothek von Rhusion nutzen
 - [ ] Wer ist [[Der Kriegsherr]] — und was hat es mit seinem Plan für Thesparis auf sich?
 - [ ] Was will [[Dolorion]] von [[Viri]]?
 - [ ] Was bedeutet es, dass [[Ventus]] in [[Elysia]] wohnt?
 - [ ] Wem gehören die goldgelben Augen aus den Visionen von [[Rugir]] und [[Zion]]?
 - [ ] [[Rugirs wahrer Name]] — kurz in der Vision gelesen, sofort wieder vergessen
 - [ ] Das [[Ritual der 13 Stiche]] und das abgezeichnete Mal entschlüsseln
-- [ ] Rhusion vor der drohenden Belagerung bewahren (Versagen droht Krieg)
+- [ ] Rhusion vor der Belagerung bewahren (Versagen droht Krieg) — das Heer steht vor der Stadt, der Hafen ist blockiert
 - [ ] Was steckt hinter dem [[Blutpakt des Tigerauge]]?
-- [ ] Was ist mit [[Zion]]s Hunger — und mit der Schwester im Schwert?
+- [ ] Was ist mit [[Zion]]s Hunger — und mit der Schwester im Schwert? Kann „Miss Mieze“ der Schwester einen eigenen Körper geben?
 - [ ] Wie läuft die [[Tabulei]] für [[Viri]] weiter?
 - [ ] Wer ist [[Sir Aschefall]] wirklich?
 - [ ] Was verbirgt der mechanische Vogel aus Valarhir?
 
 ## Letzte Sessions
 
+- [[Session 25 - 18.11.2026|Session 25]]
 - [[Session 24 - 04.11.2026|Session 24]]
 - [[Session 23 - 28.10.2026|Session 23]]
 - [[Session 22 - 14.10.2026|Session 22]]

@@ -2,7 +2,7 @@
 type: entity
 title: "Zarat"
 created: 2026-06-04
-updated: 2026-11-09
+updated: 2026-11-18
 tags: [ort, insel, ziel, assassine, seucheninsel]
 status: verlassen – Gruppe abgereist (Session 23); Viri lebenslang verbannt (Session 24)
 ---
@@ -120,3 +120,7 @@ In [[Session 24 - 04.11.2026]] erreicht die Gruppe auf der [[Cestus]] eine Antwo
 - Die [[Tickbalang-Höhle]] und der „Urtempel" von [[Ilmater]] gelten als befreit: keine Visionen, keine Dunkelheit mehr; über den Schlund wurde eine behelfsmäßige Brücke gebaut.
 - Ein alter Loxodon, der seine vermisste Frau suchte, ist gestorben, nachdem ein Suchtrupp ihre Leiche gefunden hatte; er hinterließ eine Wachstafel mit [[Viri]]s Namen (siehe [[Die weiße Rose]]).
 - **[[Viri]] hat einen lebenslangen Bann von der Insel.** Weil die Gruppe Gutes bewirkt hat, verzichtet der Priester darauf, die Behörden zu informieren: Zarat steht unter der Schirmherrschaft des **Despotats**, das die Kranken auf der Insel halten muss und die Gruppe sonst als Sicherheitsrisiko verfolgen müsste.
+
+## Session 25 — Der Ruf der Insel
+
+In [[Session 25 - 18.11.2026]] verfolgen zwei Dromonen die [[Cestus]] auf der Rückfahrt von Zarat bis zum eigenen Untergang; der Spielleiter kommentiert: *„Ihr habt potenziell die Pest an Bord. Diese Inseln gibt es nicht ohne Grund."* Die Schiffbrüchigen ertrinken lieber, als an Bord zu kommen. Die [[Kapitänin der Cestus|Kapitänin]] bezweifelt, dass Magie die Seuche heilen kann — sonst gäbe es die Insel nicht. Die Gruppe ist nach rund vier Tagen auf See ohne Krankheitsanzeichen. (Quelle: [[Session 25 - 18.11.2026]])

@@ -2,7 +2,7 @@
 type: concept
 title: "Offene Fäden"
 created: 2026-05-12
-updated: 2026-11-04
+updated: 2026-11-18
 tags: [moc, offen]
 status: aktiv
 ---
@@ -40,3 +40,17 @@ Priorisierte offene Handlungsstränge:
 - [x] Antwort des Priesters von Zarat auf Viris Brief — eingetroffen: Höhle frei von Dunkelheit, Dank, aber lebenslanger Bann.
 
 (Quelle: [[Session 24 - 04.11.2026]])
+
+## Session 25 - aktueller Stand
+
+- [x] Die **zwei Schemen am Horizont** — zwei Verfolger-Dromonen, in der Seeschlacht versenkt.
+- [ ] [[Belagerung von Rhusion]]: Belagerungsheer vor der Stadt und neu eine **Hafenblockade** — wie kommt die Cestus hinein?
+- [ ] [[Murmel mit dem Drachenauge]]: Wem gehört das rote Auge, das Zion „unwürdig" nennt?
+- [ ] [[Zions Hunger]]: Welchen „Teil der Abmachung" hat sich „Miss Mieze" genommen?
+- [ ] Gefährliche Funde ([[Artefakte aus dem Arbeitszimmer]]) im [[Bernsteinauge]] eintauschen; Viris Buch kaufen; Bag of Holding abbezahlen.
+- [ ] Infernalische Schriften mithilfe der Bibliothek von Rhusion entschlüsseln ([[Ritual der 13 Stiche]]).
+- [ ] [[Mein Leben als Mensch]]: Welcher Drache schickt Drachengeborene als Kundschafter aus?
+- [ ] Vorsicht vor [[Chloro Verde]] nach der Rückkehr.
+- [x] Funde aus dem Arbeitszimmer identifiziert ([[Gefallener Engel]], [[Mumifiziertes Herz]], [[Spiegel zum inneren Ich]] u. a.).
+
+(Quelle: [[Session 25 - 18.11.2026]])

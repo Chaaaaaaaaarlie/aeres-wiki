@@ -2,7 +2,7 @@
 type: entity
 title: "Viri"
 created: 2026-05-12
-updated: 2026-11-04
+updated: 2026-11-18
 tags: [charakter, spielercharakter]
 klasse: Aasimar
 status: aktiv
@@ -217,3 +217,15 @@ Viri ist nicht als Gast zur Hochzeit gekommen, sondern weil sie Sokars Männer h
 - Hilft Lyssa bei der Essensausgabe; spricht mit Sir Aschefall über Krieg, Schuld und die Angst, nur eine Schachfigur zu sein; verteidigt gegenüber Rugir ihren Glauben.
 
 (Quelle: [[Session 24 - 04.11.2026]])
+
+## Session 25
+
+- Unterstützt Rugirs Feuerbälle in der Seeschlacht; plädiert dafür, die Gegner möglichst am Leben zu lassen, und hält fest, man habe den Schiffbrüchigen die Möglichkeit gegeben.
+- Liest während Aschefalls Lektüre Sprüche aus ihrem Fächer vor (u. a. *„Es ist nicht leicht, sich dem Licht zuzuwenden, wenn deine ganze Welt schwarz ist"*, für Zion: *„Öffne die Augen und mach sie dann noch einmal auf"*).
+- Verlässt die Kajüte, solange das Gerät mit dem [[Gefallener Engel|gefallenen Engel]] identifiziert wird — es wirkt laut Identifizierung gezielt gegen himmlische Wesen.
+- Hält die Engelsfeder auf dem Kalteisendorn und spürt am Dorn das Kribbeln des Unhold-Miasmas (siehe [[Artefakte aus dem Arbeitszimmer]]).
+- Lehnt die Halsberge mit *Flut negativer Energie* zunächst als gruselig ab, fragt später aber, ob sie in kommenden Kämpfen nützen könnte.
+- Bittet die Gruppe um ein Relikt oder 100 Gold für das im [[Bernsteinauge]] reservierte Buch; die anderen stimmen zu.
+- Fragt Zion behutsam nach der Katze und seiner Schwester und ermutigt ihn, die Katze nach einem eigenen Körper für die Schwester zu fragen.
+
+(Quelle: [[Session 25 - 18.11.2026]])

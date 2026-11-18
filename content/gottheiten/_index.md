@@ -2,7 +2,7 @@
 type: meta
 title: "Gottheiten-Übersicht"
 created: 2026-05-12
-updated: 2026-11-08
+updated: 2026-11-18
 tags:
   - meta/index
   - domain/deities
@@ -18,6 +18,7 @@ Götter, die in Aeres verehrt (oder gefürchtet) werden. Für die breitere Panth
 ## Gefallene und Engel
 
 - [[Dolorion]] — gefallener Engel Ilmaters
+- [[Gefallener Engel]] (Faden) — Gerät mit Engels-Hirnmasse, in Session 25 als „Geisterfalle für Engel“ identifiziert; dazu eine in den neuen Höllen gerupfte Engelsfeder ([[Artefakte aus dem Arbeitszimmer]])
 
 ## Pantheons (Weltkompendium)
 
@@ -35,3 +36,5 @@ Götter, die in Aeres verehrt (oder gefürchtet) werden. Für die breitere Panth
 - [[Gottheiten der Goblinoiden]]
 - [[Gottheiten der Goliath]]
 - [[Gottheiten der Riesen]]
+
+*Stand [[Session 25 - 18.11.2026]]: Die Kapitänin der Cestus nennt beiläufig **Lathander** („Euer Wort in Lathanders Ohr“); noch keine eigene Seite.*

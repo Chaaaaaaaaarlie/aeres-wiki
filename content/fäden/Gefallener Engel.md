@@ -2,7 +2,7 @@
 type: faden
 title: "Gefallener Engel"
 created: 2026-10-28
-updated: 2026-10-28
+updated: 2026-11-18
 tags: [faden, artefakt, engel, zarat, tickbalang-höhle, offen]
 status: open
 priorität: hoch
@@ -43,3 +43,17 @@ Die Nähe des Geräts löst bei allen Anwesenden wachsende **Verzweiflung** aus 
 - [[Tickbalang-Höhle]]
 - [[Mumifiziertes Herz]]
 - [[Session 23 - 28.10.2026]]
+
+## Session 25 — Identifiziert: eine Falle für Engel
+
+In [[Session 25 - 18.11.2026]] identifiziert [[Rugir]] das Gerät per Ritual an Bord der [[Cestus]]; [[Viri]] verlässt dafür die Kajüte. Rugirs Augen brennen dabei, als blicke er in die Sonne. Ergebnis (Quelle: [[Session 25 - 18.11.2026]]):
+
+- **Wert:** Unholde schätzen dieses makabre Artefakt außerordentlich und messen ihm einen Wert bei, der dem einer sterblichen Seele gleichkommt oder ihn übersteigt — Unholde besitzen selbst keine.
+- **Entweihung:** Wer sich 30 Minuten auf das Artefakt konzentriert, entweiht das umliegende Gebiet — wie ein gespiegeltes *Weihen* mit **36 m Radius**, das **ausschließlich gegen himmlische Wesen** wirkt.
+- **Verzweiflung:** Himmlische Wesen im Bereich müssen jede Runde einen Weisheits-Rettungswurf (SG 15) ablegen, bis er misslingt. Danach werden sie von überwältigender Verzweiflung ergriffen, solange sie im Bereich bleiben: keine Angriffe, keine Reaktionen auf Angriffe.
+- Der Spielleiter fasst es zusammen als *„eine Art Geisterfalle für Engel"*.
+
+Die Verzweiflung, die das Gerät in [[Session 23 - 28.10.2026]] auslöste — am stärksten bei der Aasimar Viri —, passt zu dieser Wirkung. Ob die Hirnmasse selbst noch bei Bewusstsein ist, bleibt offen.
+
+- [x] Wozu dient das Gerät? → Entweiht ein Gebiet gegen himmlische Wesen (Session 25)
+- [ ] Wer wollte damit Engel fangen oder lähmen — und gegen wen sollte es eingesetzt werden?

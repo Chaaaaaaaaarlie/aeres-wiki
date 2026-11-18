@@ -2,7 +2,7 @@
 type: entity
 title: "Rugir"
 created: 2026-05-12
-updated: 2026-11-04
+updated: 2026-11-18
 tags: [charakter, spielercharakter]
 klasse: Evocation Wizard
 rasse: Zwerg
@@ -227,3 +227,15 @@ Kein direkter Treffer auf die **7 Kerzen** oder die **13 Stiche**. Spezialist f�
 - Warnt Lyssa, [[Sprechende Kristallkugel|Ixtra]] nicht aus Mitleid zu befreien, und wiederholt, dass er nichts von Göttern hält.
 
 (Quelle: [[Session 24 - 04.11.2026]])
+
+## Session 25
+
+- Wirkt in der Seeschlacht mehrere *Feuerbälle* (u. a. 29 Schaden) und verleiht Lyssas *Guiding Bolt* zusätzliche Reichweite.
+- Identifiziert per Ritual alle Funde aus dem Arbeitszimmer: [[Gefallener Engel]], Engelsfeder auf Kalteisendorn, Halsberge, [[Spiegel zum inneren Ich]], [[Mumifiziertes Herz]], Uralte Tafel von Orion und die [[Murmel mit dem Drachenauge]] (siehe [[Artefakte aus dem Arbeitszimmer]]). Beim Engelsgerät brennen seine Augen, als blicke er in die Sonne.
+- Verstaut die Murmel im Bag of Holding und hält sie für zu gefährlich, um sie mitzuführen.
+- Erinnert sich (Geschichte) an Riesen-Clans im Norden von Thesparis und im Bleichen Tod und rät, den Riesen nicht durch Magie auf die Cestus aufmerksam zu machen.
+- Beherrscht Gemeinsprache, Drakonisch, Zwergisch und Orkisch. Erkennt per *Sprachen verstehen*, dass die verschlüsselten Schriften **doppelt codiertes Infernalisch** sind — dank seiner Lektüre in der Bibliothek von Rhusion (siehe [[Ritual der 13 Stiche]]).
+- Warnt Zion, Wünsche an übernatürliche Wesen nicht leichtfertig auszusprechen.
+- Legt *Alarm* auf den Beutel, erwacht in der zweiten Nacht, als Zion ihn hat, und schläfert ihn mit *Schlaf* ein („Schlaf, du Idiot").
+
+(Quelle: [[Session 25 - 18.11.2026]])

@@ -2,7 +2,7 @@
 type: concept
 title: "Infernale Bibliotheks-Forschung"
 created: 2026-05-12
-updated: 2026-05-12
+updated: 2026-11-18
 tags: [hinweis, rugir, daskirion, infernal]
 status: neu
 ---
@@ -59,3 +59,7 @@ Nächster Schritt: Abpaus-Zeichnung der 7 Kerzen (aus dem Verhör bei Harkas) mi
 - [[Daskirion]]
 - [[Ritual der 13 Stiche]]
 - [[Zions Hunger]] – Thiel: Schatten ziehen sich zurück
+
+## Session 25 — Die Lektüre zahlt sich aus
+
+In [[Session 25 - 18.11.2026]] erkennt [[Rugir]] die verschlüsselten Schriften aus dem Altarraum der [[Tickbalang-Höhle]] als doppelt verschlüsseltes **Infernalisch** — nur weil er sich in der Bibliothek von [[Rhusion]] in Bücher über Teufel und Infernalisches vertieft hatte. Die Bibliothek ist damit seine nächste Anlaufstelle für die Entschlüsselung (siehe [[Ritual der 13 Stiche]]). (Quelle: [[Session 25 - 18.11.2026]])

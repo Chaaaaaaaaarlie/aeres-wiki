@@ -2,7 +2,7 @@
 type: entity
 title: "Clan der Riesen"
 created: 2026-11-08
-updated: 2026-11-08
+updated: 2026-11-18
 tags: [aeres, weltkompendium, norden, nation, riesen, jotunbrud]
 status: aktiv
 entity_type: nation
@@ -49,3 +49,7 @@ Riesen haben ein anderes Gespür für Gut und Böse als die meisten Lebewesen:
 - [[Nördliches Thesparis]]
 - [[Gottheiten der Riesen]]
 - [[Angalatoq]]
+
+## Kampagnenbezug — Session 25
+
+In [[Session 25 - 18.11.2026]] begegnet die Gruppe auf hoher See einer riesigen Gestalt, die bis zum Bauchnabel durch das Meer watet, der [[Cestus]] zuwinkt und einen Pottwal frisst. [[Rugir]] weiß aus Geschichten, dass Riesen vor allem im nördlichsten Teil von [[Thesparis]] (mit ganzen Clans) und im **Bleichen Tod** leben (siehe [[Nördliches Thesparis]]). Ob das Wesen zu einem Riesen-Clan gehört, ist offen. (Quelle: [[Session 25 - 18.11.2026]])

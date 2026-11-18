@@ -2,7 +2,7 @@
 type: meta
 title: "Völker-Übersicht"
 created: 2026-11-08
-updated: 2026-11-08
+updated: 2026-11-18
 tags:
   - meta/index
   - domain/peoples
@@ -12,7 +12,7 @@ tags:
 Die spielbaren und bedeutenden Völker von [[Thesparis]]. Einführung: [[Völker von Thesparis]]. Quelle: [[Aeres - Die Welt der schadhaften Mythen]].
 
 - [[Aasimar]]
-- [[Drachengeborene]]
+- [[Drachengeborene]] — laut [[Mein Leben als Mensch]] Kundschafter eines Drachen (Session 25)
 - [[Echsenmenschen]]
 - [[Elfen]]
 - [[Firbolg]]
@@ -30,4 +30,4 @@ Die spielbaren und bedeutenden Völker von [[Thesparis]]. Einführung: [[Völker
 - [[Tabaxi]]
 - [[Tieflinge]]
 - [[Yuan-Ti]]
-- [[Zwerge]]
+- [[Zwerge]] — Golembauer (Session 25)

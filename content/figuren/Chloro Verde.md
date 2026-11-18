@@ -2,7 +2,7 @@
 type: entity
 title: "Chloro Verde"
 created: 2026-05-12
-updated: 2026-11-09
+updated: 2026-11-18
 tags: [nsc, hafen, schattennetz, ungeklärt, informationshändlerin]
 status: aktiv – erstmalig getroffen in Session 9; Reichweite reicht bis auf offene See (Session 15)
 ---
@@ -112,3 +112,7 @@ Die Gruppe hat die Rubine behalten. Bereits die Erwähnung ihres Namens lässt d
 - [[Session 11 - 03.06.2026]]
 - [[Session 15 - 08.07.2026]]
 
+
+## Session 25 — Erinnerung an Bord
+
+Auf der Rückfahrt erinnert sich [[Zion]] beim Lesen von [[Mein Leben als Mensch]] an einen Drachengeborenen oder Echsenmenschen bei der „alten Schreckschrulle" — gemeint ist Chloro Verde. [[Elysia|Lyssa]] rechnet damit, dass sie die Gruppe nach der Rückkehr nach [[Rhusion]] umbringen will, weil sie die untergeschobene Beholder-Attrappe inzwischen durchschaut hat. (Quelle: [[Session 25 - 18.11.2026]])

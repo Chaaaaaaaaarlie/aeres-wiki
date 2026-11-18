@@ -2,7 +2,7 @@
 type: entity
 title: "Elfen"
 created: 2026-11-08
-updated: 2026-11-08
+updated: 2026-11-18
 tags: [aeres, weltkompendium, volk, elfen, irmethalas]
 status: aktiv
 entity_type: people
@@ -62,3 +62,7 @@ Nach dem Fall der Elfenreiche füllten die [[Menschen]] das entstandene Machtvak
 - [[Irmethalas]] · [[Seldarine]] · [[Alabaster Kuratorium]] · [[Hetharna]]
 - [[Firbolg]] · [[Menschen]] · [[Gith]]
 - [[Aeres - Die Welt der schadhaften Mythen]]
+
+## Session 25 — Aus Sicht eines Drachen
+
+Im Drachenbuch [[Mein Leben als Mensch]] ([[Session 25 - 18.11.2026]]) nennt ein Drache die Menschen eine **„Emporkömmlingsrasse, die es sogar geschafft hat, die Elfen zu verstoßen"**. (Quelle: [[Session 25 - 18.11.2026]])

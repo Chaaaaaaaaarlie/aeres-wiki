@@ -33,7 +33,7 @@ Schiffe und Flotten mit demselben organischen, Nautilus-artigen Erscheinungsbild
 
 - [ ] Wer hat dieses Bioschiff gebaut oder gezüchtet, und warum lag es versteckt unter der Tickbalang-Höhle?
 - [ ] Besteht ein direkter Zusammenhang zu den riesigen Nautilus-Schiffen aus [[Krieg am Himmel]]?
-- [ ] Wird das zurückgelassene Schiff jemals wieder auftauchen — und in wessen Hände?
+- [ ] Wird das zurückgelassene Schiff jemals wieder auftauchen — und in wessen Händen?
 
 ## Verknüpfungen
 

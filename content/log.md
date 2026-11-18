@@ -2,7 +2,7 @@
 type: meta
 title: "Vorgangs-Protokoll"
 created: 2026-05-12
-updated: 2026-11-08
+updated: 2026-11-18
 tags:
   - meta/log
 ---
@@ -19,6 +19,17 @@ Format:
 - Aktualisierte Seiten: [[…]]
 - Kernerkenntnis: ein Satz
 ```
+
+---
+
+## [2026-11-18] transkript | Session 25 - Seeschlacht, identifizierte Artefakte und das belagerte Rhusion
+
+- Quelle: Craig-Audio `craig-bT0aHEBKTVqN-hJrZBl0Cd_AOnhv.flac.zip`, WhisperX `large-v3`, 2423 Segmente, ca. 2h 34min, 17 Korrekturen; Rohtranskript unter `.raw/session-transcripts/Session 25 - 18.11.2026.md`
+- Zusammenfassung: [[Session 25 - 18.11.2026]]
+- Erstellte Seiten: [[Session 25 - 18.11.2026]], [[Transcript - Session 25 - 18.11.2026]], [[Belagerung von Rhusion]], [[Murmel mit dem Drachenauge]], [[Spiegel zum inneren Ich]], [[Mein Leben als Mensch]], [[Artefakte aus dem Arbeitszimmer]]
+- Aktualisierte Seiten: [[Zion]], [[Viri]], [[Elysia]], [[Rugir]], [[Sir Aschefall]], [[Ventus]], [[Kapitänin der Cestus]], [[Chloro Verde]], [[Der Kriegsherr]], [[Gefallener Engel]], [[Mumifiziertes Herz]], [[Mechanischer Vogel]], [[Zions Hunger]], [[Ritual der 13 Stiche]], [[Infernale Bibliotheks-Forschung]], [[Offene Fäden]], [[Cestus]], [[Bernsteinauge]], [[Tickbalang-Höhle]], [[Zarat]], [[Nördliches Thesparis]], [[Rhusion]], [[Sprachen]], [[Despotat Bukhevala]], [[Clan der Riesen]], [[Khûrkan Agravak]], [[Drachengeborene]], [[Elfen]], [[Menschen]], [[Zwerge]], `hot.md`, `index.md`, `overview.md`, `Willkommen.md` (wiki/ und Vault-Wurzel), `sessions/_index.md`, `quellen/_index.md`, alle Domänen-`_index.md`, `log.md`
+- Kernerkenntnis: Die Gruppe versenkt zwei Verfolger-Dromonen; die Schiffbrüchigen wählen den Tod statt eines mutmaßlichen Pestschiffs. Rugir identifiziert die Funde aus der Tickbalang-Höhle (Engelsgerät als Falle gegen himmlische Wesen, Herz der Vettel Großmutter Zarda, Erinnerungskugel, sendesteinähnliche Murmel u. a.) und erkennt die Geheimschrift als doppelt verschlüsseltes Infernalisch. Zion erzählt von „Miss Mieze", wird vom roten Auge der Murmel „unwürdig" genannt und nachts von der Katze heimgesucht. Ein Riese watet durchs Meer. Am Ende erreicht die Cestus das belagerte Rhusion mit Hafenblockade.
+- Anmerkung Datenqualität: Alle sechs Spuren vorhanden. „Dromonen des Disputats" als Despotat gedeutet (unsicher). Pergament „Götter, vergebt uns…" jetzt als Pergamentfetzen statt Wachstafel beschrieben (neuere Session gilt). Ventus' Antwort und ein beiläufiger „Exhaustion Point" für Rugir unverständlich bzw. ohne Kontext, nicht übernommen.
 
 ---
 

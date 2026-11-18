@@ -2,7 +2,7 @@
 type: entity
 title: "Menschen"
 created: 2026-11-08
-updated: 2026-11-08
+updated: 2026-11-18
 tags: [aeres, weltkompendium, volk, menschen, rheniten, thorle, khazerai]
 status: aktiv
 entity_type: people
@@ -62,3 +62,7 @@ Die meisten NSCs der Kampagne in [[Rhusion]] sind Menschen, ihre Figurenseiten n
 - [[Zamathisches Imperium]] · [[Despotat Bukhevala]] · [[Hetharna]] · [[Koina]] · [[Thorle-Clans]]
 - [[Elfen]]
 - [[Aeres - Die Welt der schadhaften Mythen]]
+
+## Session 25 — Aus Sicht eines Drachen
+
+Das Drachenbuch [[Mein Leben als Mensch]] ([[Session 25 - 18.11.2026]]) beschreibt menschliche Angewohnheiten, die denen der Drachen ähneln — das Horten von Gold, Rachsucht, das Streben nach Wissen —, und verschiedene menschliche Völker der Kontinente. Der Autor, ein Drache, betrachtet die Menschen wie ein Biologe Tiere, nennt sie eine „Emporkömmlingsrasse, die es sogar geschafft hat, die Elfen zu verstoßen", und lässt sie von [[Drachengeborene]]n im Verborgenen beobachten. (Quelle: [[Session 25 - 18.11.2026]])

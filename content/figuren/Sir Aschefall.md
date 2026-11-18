@@ -2,7 +2,7 @@
 type: entity
 title: "Sir Aschefall"
 created: 2026-06-04
-updated: 2026-11-09
+updated: 2026-11-18
 tags: [charakter, spielercharakter, drachengeboren]
 status: aktiv – Spielercharakter (ersetzt Hjolda)
 ---
@@ -161,3 +161,13 @@ Aschefall wird in [[Session 11 - 03.06.2026]] eingeführt und ist der **künftig
 - Holt mit Rugir 14 Kokosnüsse aus dem Treibgut und findet sie besser als Zwieback.
 
 (Quelle: [[Session 24 - 04.11.2026]])
+
+## Session 25
+
+- Wird in der Seeschlacht an die Balliste beordert.
+- Liest der Gruppe aus [[Mein Leben als Mensch]] vor: Ein Drache sendet [[Drachengeborene]] aus, um im Verborgenen Informationen über die Menschen zu sammeln. Zion nimmt Aschefall ausdrücklich vom Misstrauen aus („Danke, dass ich die Ausnahme bilde").
+- Die von ihm gefundene zweite Kristallkugel wird als [[Spiegel zum inneren Ich]] identifiziert: Sie zeigt stets die eigenen Erinnerungen. Seine Kriegsherr-Vision aus Session 23 könnte demnach eine eigene Erinnerung sein (siehe [[Der Kriegsherr]]).
+- Das von ihm gefundene Herz ist das der Vettel „Großmutter Zarda" (siehe [[Mumifiziertes Herz]]).
+- Entdeckt als Ausguck den Riesen, der durch das Meer watet.
+
+(Quelle: [[Session 25 - 18.11.2026]])

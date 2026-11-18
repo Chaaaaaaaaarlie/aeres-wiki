@@ -2,7 +2,7 @@
 type: entity
 title: "Zwerge"
 created: 2026-11-08
-updated: 2026-11-08
+updated: 2026-11-18
 tags: [aeres, weltkompendium, volk, zwerge, valahir, runedar, hamarhaast]
 status: aktiv
 entity_type: people
@@ -64,3 +64,7 @@ Bis heute bilden sie die militärische und handwerkliche Elite der Zivilisation.
 - [[Valahir]] · [[Runedar]] · [[Hamarhaast]] · [[Sonn Faern]] · [[Morndinsamman]]
 - [[Gnome]] · [[Halblinge]] · [[Gith]]
 - [[Aeres - Die Welt der schadhaften Mythen]]
+
+## Session 25 — Golembauer
+
+Beim erneuten Betrachten des [[Mechanischer Vogel|mechanischen Vogels]] in [[Session 25 - 18.11.2026]] erinnert der Spielleiter daran, dass es **Zwerge gibt, die Golems erschaffen** oder Materie zumindest den Anschein von Leben einhauchen können — und dass kontrovers diskutiert wird, ob solche künstlichen Wesen eine Seele besitzen. (Quelle: [[Session 25 - 18.11.2026]])

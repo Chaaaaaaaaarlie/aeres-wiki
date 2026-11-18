@@ -2,7 +2,7 @@
 type: entity
 title: "Nördliches Thesparis"
 created: 2026-11-08
-updated: 2026-11-09
+updated: 2026-11-18
 tags: [aeres, weltkompendium, region, norden, thesparis]
 status: aktiv
 entity_type: region
@@ -66,3 +66,7 @@ Jenseits der zivilisierten Welt, vorbei an den Stämmen der Riesen ([[Clan der R
 - [[Thesparis]] · [[Bauch des Kontinents]] · [[Südliches Thesparis]]
 - [[Gottheiten der Thorle-Kultur]] · [[Gottheiten der Riesen]] · [[Gottheiten der Goliath]] · [[Gottheiten der Orks]]
 - [[Goliath]] · [[Orks & Halborks]] · [[Kenku]] · [[Menschen]]
+
+## Session 25 — Ein Riese auf hoher See
+
+In [[Session 25 - 18.11.2026]] sieht die Gruppe auf der Rückfahrt von [[Zarat]] eine riesige Gestalt, die bis zum Bauchnabel im Wasser durch das Meer watet, der [[Cestus]] zuwinkt und einen Pottwal frisst. [[Rugir]] erinnert sich dabei, dass Riesen vor allem im **nördlichsten Teil von Thesparis** bekannt sind, wo ganze Clans leben sollen, und in der eisigen Weite des **Bleichen Todes** (siehe [[Clan der Riesen]]). (Quelle: [[Session 25 - 18.11.2026]])

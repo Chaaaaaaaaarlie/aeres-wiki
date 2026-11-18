@@ -2,7 +2,7 @@
 type: lore
 title: "Sprachen"
 created: 2026-11-08
-updated: 2026-11-08
+updated: 2026-11-18
 tags: [aeres, weltkompendium, grundlagen, sprachen, schrift]
 status: aktiv
 entity_type: lore
@@ -77,3 +77,12 @@ Das Kompendium bildet drei Alphabete als Buchstabentafeln (jeweils A–Z) ab: da
 - [[Elfen]] · [[Drachengeborene]] · [[Kobolde]] · [[Echsenmenschen]] · [[Yuan-Ti]] · [[Orks & Halborks]]
 - [[Khûrkan Agravak]]
 - [[Geld und Währungen]] · [[Zeitrechnung]]
+
+## Session 25 — Sprachkenntnisse der Gruppe
+
+- [[Rugir]] beherrscht nach eigener Angabe **Gemeinsprache, Drakonisch, Zwergisch und Orkisch**.
+- [[Elysia]] spricht **Elfisch, Orkisch, Druidisch und Gemeinsprache**; die Sprache, in der der schlafende [[Zion]] mit seinem Schwert spricht, versteht sie nicht.
+- Die verschlüsselten Schriften aus der [[Tickbalang-Höhle]] sind **Infernalisch** mit einem zusätzlichen inneren Code; Rugir erkennt das per *Sprachen verstehen* an Aufbau und Satzstruktur (siehe [[Ritual der 13 Stiche]]).
+- Das Drachenbuch [[Mein Leben als Mensch]] ist in **Drakonisch** verfasst; [[Sir Aschefall]] liest es vor.
+
+(Quelle: [[Session 25 - 18.11.2026]])

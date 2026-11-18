@@ -2,7 +2,7 @@
 type: entity
 title: "Bernsteinauge"
 created: 2026-05-12
-updated: 2026-11-09
+updated: 2026-11-18
 tags: [ort, unterwelt, riskant, aktiv]
 status: aktiv
 ---
@@ -89,3 +89,7 @@ Das Imitat enthält offenbar eine eingebettete Botschaft von Jai ([[Tigerauge]])
 - [[Tigerauge]]
 - [[Hafensabotage]]
 - [[Session 11 - 03.06.2026]]
+
+## Session 25 — Tauschpläne
+
+Auf der Rückfahrt plant die Gruppe in [[Session 25 - 18.11.2026]], die gefährlicheren Funde aus der [[Tickbalang-Höhle]] beim Händler des Bernsteinauges einzutauschen, der Gegenstände mit Geschichte schätzt (siehe [[Artefakte aus dem Arbeitszimmer]]). Konkret im Gespräch: die verfluchte *Uralte Tafel von Orion* und die [[Murmel mit dem Drachenauge]] — Letztere unter der Bedingung, dass er der Gruppe sagt, wer hindurchschaut. [[Viri]] will so ihr hier reserviertes Buch bekommen (ein Relikt oder 100 Gold); [[Zion]] möchte den nur angezahlten Beutel abbezahlen. (Quelle: [[Session 25 - 18.11.2026]])

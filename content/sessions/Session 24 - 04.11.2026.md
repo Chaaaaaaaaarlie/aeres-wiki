@@ -145,3 +145,4 @@ Die Nacht verläuft ruhig; auch Lyssa schläft diesmal ohne Vision. Am nächsten
 - [[Viri]] · [[Elysia]] · [[Rugir]] · [[Sir Aschefall]] · [[Zion]]
 - Quelle: [[Transcript - Session 24 - 04.11.2026]]
 - [[Session 23 - 28.10.2026]]
+- Fortsetzung: [[Session 25 - 18.11.2026]]

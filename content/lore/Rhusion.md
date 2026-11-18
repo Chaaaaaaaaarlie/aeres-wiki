@@ -2,7 +2,7 @@
 type: domain
 title: "Rhusion"
 created: 2026-05-12
-updated: 2026-11-09
+updated: 2026-11-18
 tags: [welt, freie-stadt, schauplatz]
 ---
 
@@ -64,3 +64,7 @@ Zuständig für offizielle Ausweisdokumente. Für Nicht-Bürger: Antrag stellen,
 - [[Kalazar-Statue]]
 - [[Daskirion]]
 - [[Hospiz St. Haramador]]
+
+## Session 25 — Belagert und blockiert
+
+In der Nacht der Rückkehr sieht [[Elysia|Lyssa]] von der [[Cestus]] aus Rhusion am Horizont, umringt von tausenden kleinen Lichtern des **Belagerungsheers** vor den Toren — und eine **Blockade des Hafens**. [[Rugir]] will die Bibliothek der Stadt nutzen, um die infernalischen Schriften aus der [[Tickbalang-Höhle]] zu entschlüsseln. (Siehe [[Belagerung von Rhusion]]; Quelle: [[Session 25 - 18.11.2026]])

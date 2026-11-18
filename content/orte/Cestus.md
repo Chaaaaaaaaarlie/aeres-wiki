@@ -2,7 +2,7 @@
 type: entity
 title: "Cestus"
 created: 2026-05-12
-updated: 2026-11-09
+updated: 2026-11-18
 tags: [ort, schiff, hafen, aktiv]
 status: aktiv
 ---
@@ -78,3 +78,13 @@ In [[Session 13 - 23.06.2026]] wird der Piratenüberfall vollständig abgewehrt:
 - Am Morgen des zweiten Tages nähern sich **zwei Schemen** am Horizont; die Begegnung folgt in der nächsten Session.
 
 (Quelle: [[Session 24 - 04.11.2026]])
+
+## Session 25 – Seeschlacht, Riese und Rückkehr vor Rhusion
+
+- In [[Session 25 - 18.11.2026]] verfolgen zwei gerüderte Dromonen die Cestus. Die Schiffswaffen werden per Aktionspunkte bedient: **Kanonen** (zwei Punkte, nur seitlich, Athletik SG 12 zum Bedienen) und **Ballisten** (ein Punkt, vorn, 180 Grad Schussfeld). Mit Kanonen, Feuerbällen und einem *Guiding Bolt* versenkt die Gruppe beide Verfolger.
+- Ein kritischer Treffer **zerstört die linke Balliste**; Ersatzteile gibt es an Bord nicht, Lyssa flickt sie mit *Ausbessern*. Manche Schäden lassen sich nur im Trockendock beheben.
+- Die Schiffbrüchigen lehnen eine Rettung ab, weil auf der Cestus womöglich die Pest herrscht. Crew und [[Kapitänin der Cestus|Kapitänin]] begegnen der Gruppe seither mit Argwohn und Angst; wer mit ihr zu tun hat, trägt ein Tuch vor der Nase.
+- Am nächsten Tag watet ein Riese durch das Meer, winkt dem Schiff zu und frisst einen Pottwal; der Tortle am Steuerrad ändert auf Lyssas Bitte unauffällig den Kurs.
+- In der zweiten Nacht kommt [[Rhusion]] in Sicht — belagert, mit **Blockade des Hafens** (siehe [[Belagerung von Rhusion]]).
+
+(Quelle: [[Session 25 - 18.11.2026]])

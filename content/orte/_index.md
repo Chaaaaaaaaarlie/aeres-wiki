@@ -2,7 +2,7 @@
 type: meta
 title: "Orte-Übersicht"
 created: 2026-05-12
-updated: 2026-11-08
+updated: 2026-11-18
 tags:
   - meta/index
   - domain/locations
@@ -14,7 +14,7 @@ Schauplätze und Begegnungsorte in Rhusion und darüber hinaus. Für die Stadt s
 ## Kontinent & Regionen
 
 - [[Thesparis]] — der Kontinent
-- [[Nördliches Thesparis]]
+- [[Nördliches Thesparis]] — Heimat der Riesen-Clans; ein Riese begegnet der Gruppe auf See (Session 25)
 - [[Bauch des Kontinents]]
 - [[Südliches Thesparis]]
 
@@ -43,8 +43,8 @@ Schauplätze und Begegnungsorte in Rhusion und darüber hinaus. Für die Stadt s
 ## Rhusion — Märkte, Häuser & Auktion
 
 - [[Tigerauge]]
-- [[Bernsteinauge]]
-- [[Cestus]] — Reiseschiff der Gruppe, aktueller Schauplatz (Session 24: Rückfahrt, zwei Schemen am Horizont)
+- [[Bernsteinauge]] — Ziel der Tauschpläne für die gefährlichen Funde (Session 25)
+- [[Cestus]] — Reiseschiff der Gruppe, aktueller Schauplatz (Session 25: Seeschlacht gegen zwei Dromonen, Riese im Meer, Ankunft vor dem belagerten Rhusion)
 - [[Daskirion]]
 
 ## Außerhalb Rhusions
@@ -53,4 +53,4 @@ Schauplätze und Begegnungsorte in Rhusion und darüber hinaus. Für die Stadt s
 - [[Zarat]] — Seucheninsel im Nordosten; in Session 23 verlassen, Viri seit Session 24 lebenslang verbannt
 - [[Leitwacht]] — Siedlung auf Zarat, Leprakolonie unter Halo-Zauber von Calderion Yolob
 - [[Dybbuk-Nest]] — Kultistenlichtung mit Hütte und Leichengrube; Dybbuk in Session 17 zerstört
-- [[Tickbalang-Höhle]] — Höhle im Südosten Zarats; in Session 23 verlassen, laut Brief (Session 24) frei von Dunkelheit
+- [[Tickbalang-Höhle]] — Höhle im Südosten Zarats; in Session 23 verlassen, laut Brief (Session 24) frei von Dunkelheit; Funde in Session 25 identifiziert

@@ -2,7 +2,7 @@
 type: meta
 title: "Fraktionen-Übersicht"
 created: 2026-05-12
-updated: 2026-11-08
+updated: 2026-11-18
 tags:
   - meta/index
   - domain/factions
@@ -26,7 +26,9 @@ Organisationen, Häuser, Kabalen und politische Körper, die in Aeres die Gesche
 
 ## Kampagnenbezug
 
-- [[Despotat Bukhevala]] (Bukhevala) — Schirmherr von [[Zarat]], muss laut [[Session 24 - 04.11.2026]] die Kranken auf der Insel halten
+- [[Despotat Bukhevala]] (Bukhevala) — Schirmherr von [[Zarat]], muss laut [[Session 24 - 04.11.2026]] die Kranken auf der Insel halten; vermutlich Herr der zwei Dromonen, die in [[Session 25 - 18.11.2026]] versenkt werden (unsicher)
+- [[Khûrkan Agravak]] — Belagerungsheer vor [[Rhusion]], dazu Hafenblockade ([[Session 25 - 18.11.2026]], siehe [[Belagerung von Rhusion]])
+- [[Clan der Riesen]] — ein Riese watet in [[Session 25 - 18.11.2026]] durchs Meer und winkt der Cestus zu
 
 ## Kabalen & Kulte
 

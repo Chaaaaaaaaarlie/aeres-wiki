@@ -2,7 +2,7 @@
 type: entity
 title: "Ventus"
 created: 2026-05-12
-updated: 2026-10-28
+updated: 2026-11-18
 tags: [nsc, mysterium, geistbegleiter, elysia]
 status: erstmals namentlich angerufen in Session 10
 ---
@@ -116,3 +116,10 @@ Zion fragt außerdem, ob „die Sterne" sehen könnten, wie man seine Schwester 
 - [x] Wohnt Ventus tatsächlich körperlich/seelisch in Elysia? → Von ihr selbst explizit bestätigt (Session 23): „Er wohnt in mir", er nimmt alles mit ihr wahr
 - [ ] Was bedeutet es für Elysias Autonomie, dass eine zweite Präsenz dauerhaft mitwahrnimmt?
 - [ ] Besteht ein Zusammenhang zwischen Ventus und der Himmelsschlacht-Vision, die Elysia direkt im Anschluss an dieses Gespräch erlebt (siehe [[Krieg am Himmel]])?
+
+## Session 25 — Zwei Wogen
+
+In der zweiten Nacht der Rückfahrt versucht [[Elysia]], eine geistige Verbindung zum schlafenden, mit seinem Schwert murmelnden [[Zion]] herzustellen, und wird abgewehrt: Sie vergisst ihr Vorhaben und fühlt sich gedrängt, wieder zu schlafen. Danach findet sie keinen Schlaf; in ihrem Kopf ist es, *„als würden da zwei Wogen gegeneinander antreten"*. Weil sich in ihr etwas nicht normal anfühlt, ruft sie innerlich nach Ventus. Seine Antwort ist im Transkript nur bruchstückhaft erhalten und bleibt offen. (Quelle: [[Session 25 - 18.11.2026]])
+
+- [ ] Ist eine der „zwei Wogen" Ventus — und die andere die Macht hinter Zions Schwert bzw. der Katze?
+- [ ] Was hat Ventus auf Elysias Ruf geantwortet?

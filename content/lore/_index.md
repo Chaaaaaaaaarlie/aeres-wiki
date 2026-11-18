@@ -2,7 +2,7 @@
 type: meta
 title: "Lore-Übersicht"
 created: 2026-05-12
-updated: 2026-11-08
+updated: 2026-11-18
 tags:
   - meta/index
   - domain/lore
@@ -19,7 +19,7 @@ Welt-Hintergrund, Geschichte, Religions-Überblicke und große Konzepte, die sic
 - [[Karamanth]]
 - [[Geld und Währungen]]
 - [[Zeitrechnung]]
-- [[Sprachen]]
+- [[Sprachen]] — Sprachkenntnisse der Gruppe und infernalische Geheimschrift ergänzt (Session 25)
 - [[Mächte im Verborgenen]] — Orden und Geheimbünde
 - [[Völker von Thesparis]] — Überblick über alle Völker
 
@@ -29,4 +29,4 @@ Welt-Hintergrund, Geschichte, Religions-Überblicke und große Konzepte, die sic
 
 ## Stadt-Übersichten
 
-- [[Rhusion]]
+- [[Rhusion]] — in Session 25 belagert und mit Hafenblockade gesichtet

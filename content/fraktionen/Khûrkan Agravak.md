@@ -2,7 +2,7 @@
 type: entity
 title: "Khûrkan Agravak"
 created: 2026-11-08
-updated: 2026-11-08
+updated: 2026-11-18
 tags: [aeres, weltkompendium, fraktion, nation, orks, ork-reich, militär]
 status: aktiv
 entity_type: nation
@@ -72,3 +72,7 @@ Am Ende von [[Session 11 - 03.06.2026]] erkennt [[Viri]] beim Auslaufen aus Rhus
 - [[Orks & Halborks]]
 - [[Gottheiten der Orks]]
 - [[Aeres - Die Welt der schadhaften Mythen]]
+
+## Session 25 – Das Heer vor Rhusion bei Nacht
+
+Bei der Rückkehr sieht [[Elysia|Lyssa]] das Belagerungsheer vor den Toren [[Rhusion]]s bei Nacht — tausende kleine Lichter — und zusätzlich eine **Blockade des Hafens**. Wer die Blockade stellt, ist noch offen (siehe [[Belagerung von Rhusion]]). (Quelle: [[Session 25 - 18.11.2026]])

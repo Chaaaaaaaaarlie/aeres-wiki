@@ -2,7 +2,7 @@
 type: entity
 title: "Tickbalang-Höhle"
 created: 2026-09-10
-updated: 2026-11-09
+updated: 2026-11-18
 tags: [ort, zarat, höhle, tickbalang, fae, nekromantie, illusion, dungeon, spinnen, ilmater, rakshasa]
 status: vollständig erkundet – Gruppe hat die Höhle verlassen
 entity_type: place
@@ -116,3 +116,7 @@ Die Gruppe hat sich beim Vorgehen an die Regel gehalten, sich immer rechts zu ha
 ## Session 24 – Nach der Abreise
 
 Laut dem Brief des Priesters von [[Zarat]] in [[Session 24 - 04.11.2026]] haben die Bewohner von [[Leitwacht]] die Höhle nach der Abreise der Gruppe betreten. Sie fanden **keine Visionen und keine Dunkelheit mehr**, nur den Schlund, über den ihre Handwerker eine behelfsmäßige Brücke gebaut haben. Der Priester dankt der Gruppe für die Befreiung der Höhle und des **„Urtempels" von [[Ilmater]]**. (Quelle: [[Session 24 - 04.11.2026]])
+
+## Session 25 — Die Funde sind identifiziert
+
+Auf der Rückfahrt identifiziert [[Rugir]] die Funde aus dem Arbeitszimmer neben dem Altarraum: das Gerät des [[Gefallener Engel|gefallenen Engels]] (Falle gegen himmlische Wesen), das [[Mumifiziertes Herz|Herz der Vettel Großmutter Zarda]], den [[Spiegel zum inneren Ich]], die [[Murmel mit dem Drachenauge]], eine Engelsfeder auf einem Kalteisendorn, eine Halsberge mit *Flut negativer Energie* und die verfluchte *Uralte Tafel von Orion* (siehe [[Artefakte aus dem Arbeitszimmer]]). Die verschlüsselten Schriften erweisen sich als doppelt codiertes Infernalisch (siehe [[Ritual der 13 Stiche]]). (Quelle: [[Session 25 - 18.11.2026]])

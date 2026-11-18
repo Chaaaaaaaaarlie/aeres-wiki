@@ -2,7 +2,7 @@
 type: entity
 title: "Kapitänin der Cestus"
 created: 2026-06-04
-updated: 2026-10-28
+updated: 2026-11-18
 tags: [nsc, hafen, schiff]
 status: aktiv – Name unbekannt
 ---
@@ -46,3 +46,7 @@ Als die Gruppe mit dem [[Nautilus-Bioschiff|Nautilus-Bioschiff]] bei der Cestus 
 - [[Nautilus-Bioschiff]]
 - [[Session 11 - 03.06.2026]]
 - [[Session 23 - 28.10.2026]]
+
+## Session 25 — Argwohn nach der Seeschlacht
+
+Nachdem die Gruppe zwei verfolgende Dromonen versenkt hat und die Schiffbrüchigen lieber ertrinken, als ein mutmaßliches Pestschiff zu betreten, sieht die Kapitänin die Gruppe mit Argwohn an. Auf Lyssas Beteuerung, niemand sei krank, wägt sie ab — rund 30 Leben hängen an ihrer Entscheidung — und antwortet: *„Euer Wort in Lathanders Ohr. Aber denkt ihr wirklich, diese Insel existiert, wenn Magie das, was dort grassiert, einfach heilen könnte?"* Abenteurer seien nicht für Vorsicht bekannt, doch nun sei es ohnehin zu spät; künftig müsse die Gruppe es „denen" erklären. Ohne die beiden Magier an Bord wäre die Schlacht anders verlaufen. Sie zieht sich kopfschüttelnd in ihre Kajüte zurück; die Crew zählt die Tage, bis sie die Gruppe los ist. (Quelle: [[Session 25 - 18.11.2026]])

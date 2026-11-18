@@ -2,7 +2,7 @@
 type: entity
 title: "Der Kriegsherr"
 created: 2026-09-16
-updated: 2026-10-28
+updated: 2026-11-18
 tags: [charakter, nsc, vergangenheit, aschefall, tesparis, vision]
 status: offen
 entity_type: person
@@ -82,3 +82,9 @@ Diesmal entscheidet sich niemand sonst in der Gruppe, die Kugel ebenfalls zu ber
 - [[Krieg am Himmel]]
 - [[Session 20 - 16.09.2026]]
 - [[Session 23 - 28.10.2026]]
+
+## Session 25 — Die Kugel zeigt eigene Erinnerungen
+
+In [[Session 25 - 18.11.2026]] identifiziert [[Rugir]] die zweite Kristallkugel als **[[Spiegel zum inneren Ich]]**: Sie zeigt dem Betrachter immer seine **eigenen Erinnerungen**, die allerdings von der heutigen Erinnerung abweichen können. Daraus folgt (noch unbestätigt): Aschefalls Belagerungsvision aus Session 23 war vermutlich eine eigene Erinnerung an einen Feldzug an der Seite des Kriegsherrn — womöglich in veränderter Fassung. (Quelle: [[Session 25 - 18.11.2026]])
+
+- [ ] Welche Belagerung zeigte die Kugel — und stimmt Aschefalls heutige Erinnerung damit überein?

@@ -2,7 +2,7 @@
 type: faden
 title: "Mumifiziertes Herz"
 created: 2026-10-28
-updated: 2026-10-28
+updated: 2026-11-18
 tags: [faden, artefakt, nekromantie, zarat, tickbalang-höhle, offen]
 status: open
 priorität: mittel
@@ -42,3 +42,18 @@ Das Herz reagiert auf Blutopfer mit Heilung — ähnlich wie die [[Todgelichter]
 - [[Ritual der 13 Stiche]]
 - [[Gefallener Engel]]
 - [[Session 23 - 28.10.2026]]
+
+## Session 25 — Das Herz von Großmutter Zarda
+
+[[Rugir]] identifiziert die Schatulle in [[Session 25 - 18.11.2026]] (Quelle: [[Session 25 - 18.11.2026]]):
+
+- Es ist **das mumifizierte Herz von Großmutter Zarda**, einer einst überaus mächtigen **Vettel (Hag)**.
+- Lässt man einen winzigen Tropfen des eigenen Bluts darauf fallen, **beginnt es erneut zu schlagen**.
+- Es verleiht dann für **1W4 Stunden Resistenz gegen nekrotischen Schaden**.
+- Ob es verflucht ist, kann Rugir mit seinem Ritual nicht erkennen.
+
+[[Viri]] überlegt, ob man damit im Notfall jemanden wiederbeleben könne; Rugir nimmt die Schatulle in Verwahrung. [[Zion]] kommt der Name Zarda „irgendwie bekannt vor", er weiß aber nicht, woher.
+
+- [x] Wessen Herz ist das? → Großmutter Zarda, eine mächtige Vettel
+- [ ] Woher kennt Zion den Namen Zarda?
+- [ ] Hat die Heilung von Aschefalls Narben einen Preis, den die Identifizierung nicht zeigt?

@@ -2,7 +2,7 @@
 type: concept
 title: "Ritual der 13 Stiche"
 created: 2026-05-12
-updated: 2026-10-28
+updated: 2026-11-18
 tags: [hinweis, ritual, teufel-daemon, ungeklärt]
 status: ungeklärt – aktiv in Bearbeitung
 ---
@@ -100,3 +100,9 @@ In [[Session 23 - 28.10.2026]] findet die Gruppe im selben Arbeitszimmer weitere
 - [[Rakshasa-Assassine]]
 - [[Ilmater]]
 - [[Session 11 - 03.06.2026]]
+
+## Session 25 — Die Geheimschrift ist Infernalisch
+
+In [[Session 25 - 18.11.2026]] setzt sich [[Rugir]] auf der Rückfahrt an die verschlüsselten Schriftstücke aus dem Altarraum. Er kann die Zeichenchiffre in Buchstaben der Allgemeinsprache übertragen, doch die Worte ergeben keinen Sinn. Per Ritual *Sprachen verstehen* erkennt er an Aufbau und Satzstruktur, dass es sich sehr wahrscheinlich um **Infernalisch** handelt — mit einem **zweiten, inneren Code**. Das erkennt er nur, weil er in der Bibliothek von [[Rhusion]] viel über Teufel und Infernalisches gelesen hat; dort hat er eine Anlaufstelle für die weitere Entschlüsselung (siehe [[Infernale Bibliotheks-Forschung]]). (Quelle: [[Session 25 - 18.11.2026]])
+
+- [ ] Was ist der zweite Code innerhalb des Infernalischen?
