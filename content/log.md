@@ -2,7 +2,7 @@
 type: meta
 title: "Vorgangs-Protokoll"
 created: 2026-05-12
-updated: 2026-11-18
+updated: 2026-12-09
 tags:
   - meta/log
 ---
@@ -19,6 +19,17 @@ Format:
 - Aktualisierte Seiten: [[…]]
 - Kernerkenntnis: ein Satz
 ```
+
+---
+
+## [2026-12-09] transkript | Session 26 - Im Zelt des Khûr: Beweise, Abzug und die Helden von Rhusion
+
+- Quelle: Craig-Audio `craig-x7gxIioFrnof-Z9LFVKt9uGAp8G0.flac.zip`, WhisperX `large-v3`, 2804 Segmente, ca. 3h 18min, 6 Korrekturen; Rohtranskript unter `.raw/session-transcripts/Session 26 - 09.12.2026.md`
+- Zusammenfassung: [[Session 26 - 09.12.2026]]
+- Erstellte Seiten: [[Session 26 - 09.12.2026]], [[Transcript - Session 26 - 09.12.2026]], [[Khûr Mundzuk]], [[Aorathos]], [[Severian Cortiso]], [[Pandocheon Cirulalile]]
+- Aktualisierte Seiten: [[Zion]], [[Viri]], [[Elysia]], [[Rugir]], [[Sir Aschefall]], [[Harkas]], [[Aspasia Cortiso]], [[Princeps Orpheon von Lutaxa]], [[Sokar Karioka]], [[Kapitänin der Cestus]], [[Rakshasa-Assassine]], [[Unbekannte Frau]], [[Belagerung von Rhusion]], [[Todgelichter]], [[Die Boss hinter den Helfern]], [[Ritual der 13 Stiche]], [[Magische Mordwaffe]], [[Zions Hunger]], [[Die weiße Rose]], [[Infernale Bibliotheks-Forschung]], [[Verdächtige]], [[Politik & Fraktionen]], [[Hinweise & Spuren]], [[Offene Fäden]], [[Khûrkan Agravak]], [[Koina]], [[Despotat Bukhevala]], [[Haus Cortiso]], [[Alabaster Kuratorium]], [[Khios]], [[Weisen von Sakardûn]], [[Petrasileia]], [[Rakshasa]], [[Rhusion]], [[Cestus]], [[Bernsteinauge]], [[Hospiz St. Haramador]], [[Thesparis]], [[Salzhund]], [[Daskirion]], [[Ilmater]], [[Orks & Halborks]], [[Halblinge]], [[Tieflinge]], [[Goliath]], [[Elfen]], [[Menschen]], [[Drachengeborene]], `hot.md`, `index.md` (wiki/ und Vault-Wurzel), `overview.md`, `Willkommen.md` (wiki/ und Vault-Wurzel), `sessions/_index.md`, `quellen/_index.md`, alle Domänen-`_index.md`, `log.md`
+- Kernerkenntnis: Ork-Galeeren blockieren Rhusions Hafen; die Gruppe wird ins Heerlager des Khûr Mundzuk (Vater Sokars) gebracht und legt unter *Zone der Wahrheit* Ichor, verschlüsselte Briefe und ein Todgelicht vor. Der rätselhafte Aorathos — Hochzeitsgast, vor dem Zions Schatten zittert — bestätigt Rakshasa und Kerzen (nekromantisch, Weisen von Sakardûn) und will die Briefe entschlüsseln. Der Khûr kündigt den Abzug gegen Sokars Leichnam an und verdächtigt das Despotat. Aspasia beschreibt Sokars Kerzen-Tätowierung (Dreieck mit dolchförmigen Strahlen). Der Princeps zahlt 2.500 Gold; Feier im Pandocheon; Zion träumt von gesichtslosen Kindern und einem blinzelnden Mond.
+- Anmerkung Datenqualität: Alle sechs Spuren vorhanden. Schreibweisen „Aorathos", „Severian" und „Pandocheon Cirulalile" (Halblingsgöttin, evtl. Cyrrollalee) unsicher; „Khûr Mundzuk" nach Weltkompendium. „Ewige Flamme von Kosan" nicht zuordenbar. Verbleib von Briefen und Ichor-Phiole nach dem Zelt offen.
 
 ---
 

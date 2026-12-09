@@ -2,7 +2,7 @@
 type: entity
 title: "Viri"
 created: 2026-05-12
-updated: 2026-11-18
+updated: 2026-12-09
 tags: [charakter, spielercharakter]
 klasse: Aasimar
 status: aktiv
@@ -229,3 +229,14 @@ Viri ist nicht als Gast zur Hochzeit gekommen, sondern weil sie Sokars Männer h
 - Fragt Zion behutsam nach der Katze und seiner Schwester und ermutigt ihn, die Katze nach einem eigenen Körper für die Schwester zu fragen.
 
 (Quelle: [[Session 25 - 18.11.2026]])
+
+## Session 26
+
+- Stellt sich dem [[Khûr Mundzuk|Khûr]] als **Viri Dornwen, Tempelheilerin aus dem Khûrkan Agravak** vor, die Sokars Truppen nach Schlachten pflegte.
+- Präsentiert nach einer Überzeugungsprobe ein [[Todgelichter|Todgelicht]] per *Magierhand* und muss es im Zelt zurücklassen.
+- Erkennt [[Aorathos]] als Gast der Hochzeit; findet [[Severian Cortiso]] schleimig; misstraut der Situation und blickt auf [[Die weiße Rose]].
+- Fragt Aspasia nach Sokars Tätowierungen und lässt sie das Kerzen-Tattoo in ihr Buch skizzieren.
+- Bittet den Princeps zögernd um das Buch im [[Bernsteinauge]]; er will sich kümmern.
+- Betet in der Stille ihres Zimmers im [[Pandocheon Cirulalile]] zu [[Ilmater]] und spürt, Gutes getan zu haben und gesehen zu werden. Schließt mit Lyssa Zion und Aschefall in ihre Zimmer ein.
+
+(Quelle: [[Session 26 - 09.12.2026]])

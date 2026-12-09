@@ -2,10 +2,10 @@
 type: faden
 title: "Belagerung von Rhusion"
 created: 2026-11-18
-updated: 2026-11-18
+updated: 2026-12-09
 tags: [faden, rhusion, belagerung, krieg, khurkan-agravak, offen]
 status: open
-priorität: hoch
+priorität: mittel
 ---
 
 # Belagerung von Rhusion
@@ -32,3 +32,19 @@ In der zweiten Nacht der Rückreise geht [[Elysia|Lyssa]] an Deck und sieht in d
 - [[Cestus]] · [[Kapitänin der Cestus]]
 - [[Politik & Fraktionen]] · [[Offene Fäden]]
 - [[Session 11 - 03.06.2026]] · [[Session 25 - 18.11.2026]]
+
+## Session 26 — Verhandlung im Heerlager und angekündigter Abzug
+
+- Orkische **Kriegsgaleeren** sperren den Hafen; vor der Stadt stehen Tribocke, Belagerungstürme und Kriegsbestien. Die Stadt ist vollständig abgeriegelt.
+- Drei schwarze Ork-Dromonen geleiten die [[Cestus]] an der Stadt vorbei; die Gruppe wird entwaffnet ins Heerlager gebracht — ein Heer, wie es keiner von ihnen je gesehen hat.
+- Im Zelt des [[Khûr Mundzuk|Khûr]] verhandeln der [[Princeps Orpheon von Lutaxa|Princeps]] („Das Ultimatum des Synhedrions steht. Wir werden uns nicht erpressen lassen."), [[Harkas]], [[Aspasia Cortiso]], [[Severian Cortiso]], ein Ork-Schamane und [[Aorathos]].
+- Nach Vorlage der Beweise erklärt der Khûr den Mörder für überführt: **Abzug im Morgengrauen** gegen Übergabe des **Leichnams Sokars**. Er droht dem Princeps für den Fall, dass dieser eine Hand im Mord hatte, und richtet seinen Verdacht auf das [[Despotat Bukhevala|Despotat]].
+- Rhusion feiert die Gruppe als Retter; Bürger verbreiten die Nachricht mit Töpfeschlagen, nachts ist Feuerwerk zu hören.
+
+(Quelle: [[Session 26 - 09.12.2026]])
+
+### Offene Fragen (Stand Session 26)
+
+- [x] Wer blockiert den Hafen? → orkische Kriegsgaleeren des Khûrkan Agravak
+- [ ] Zieht das Heer tatsächlich ab?
+- [ ] Richtet sich der Zorn des Khûr nun gegen das Despotat — droht ein neuer Krieg?

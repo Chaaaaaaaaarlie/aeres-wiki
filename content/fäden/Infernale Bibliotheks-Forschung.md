@@ -2,7 +2,7 @@
 type: concept
 title: "Infernale Bibliotheks-Forschung"
 created: 2026-05-12
-updated: 2026-11-18
+updated: 2026-12-09
 tags: [hinweis, rugir, daskirion, infernal]
 status: neu
 ---
@@ -63,3 +63,7 @@ Nächster Schritt: Abpaus-Zeichnung der 7 Kerzen (aus dem Verhör bei Harkas) mi
 ## Session 25 — Die Lektüre zahlt sich aus
 
 In [[Session 25 - 18.11.2026]] erkennt [[Rugir]] die verschlüsselten Schriften aus dem Altarraum der [[Tickbalang-Höhle]] als doppelt verschlüsseltes **Infernalisch** — nur weil er sich in der Bibliothek von [[Rhusion]] in Bücher über Teufel und Infernalisches vertieft hatte. Die Bibliothek ist damit seine nächste Anlaufstelle für die Entschlüsselung (siehe [[Ritual der 13 Stiche]]). (Quelle: [[Session 25 - 18.11.2026]])
+
+## Session 26 — Briefe aus der Hand gegeben
+
+Die doppelt verschlüsselten infernalischen Briefe liegen nach der Verhandlung im Zelt von [[Khûr Mundzuk]]; [[Aorathos]] will sie entschlüsseln. Rugirs geplante Recherche in der Bibliothek ist damit vorerst ohne die Originale. Rugir will am nächsten Tag einen Laden suchen, in dem man Zauberrollen kopieren kann. (Quelle: [[Session 26 - 09.12.2026]])

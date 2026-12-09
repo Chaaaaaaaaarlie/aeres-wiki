@@ -2,7 +2,7 @@
 type: entity
 title: "Orks & Halborks"
 created: 2026-11-08
-updated: 2026-11-08
+updated: 2026-12-09
 tags: [aeres, weltkompendium, volk, orks, halborks, khurkan-agravak]
 status: aktiv
 entity_type: people
@@ -59,3 +59,7 @@ Das Ork-Reich der Kampagne ist das [[Khûrkan Agravak]] (in frühen Notizen „K
 - [[Khûrkan Agravak]] · [[Khûrkan Agravak]] · [[Ork-Stämme]] · [[Gottheiten der Orks]]
 - [[Hobgoblins]] · [[Goliath]] · [[Hetharna]] · [[Valahir]]
 - [[Aeres - Die Welt der schadhaften Mythen]]
+
+## Session 26
+
+Die Gruppe erlebt das Heerlager des [[Khûrkan Agravak]] unter [[Khûr Mundzuk]]: Elitekrieger mit geschlossenen Helmen, ein Ork-Schamane mit *Zone der Wahrheit*, strenge Hierarchie („Respekt zollen, ohne Geschleime"). Im [[Pandocheon Cirulalile]] empfängt eine halborkische Wirtin die Gäste. (Quelle: [[Session 26 - 09.12.2026]])

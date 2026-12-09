@@ -2,7 +2,7 @@
 type: entity
 title: "Salzhund"
 created: 2026-05-12
-updated: 2026-05-12
+updated: 2026-12-09
 tags: [ort, taverne, basis, hafen]
 ---
 
@@ -35,3 +35,7 @@ Breitschuldriger Mann, alte Brandnarbe am Hals. **Hört alles. Vergisst nichts.*
 
 - [[Rhusion]]
 - [[Session 3 – Die Nacht danach]]
+
+## Session 26
+
+Nach der Rückkehr wohnt die Gruppe im [[Pandocheon Cirulalile]]; [[Zion]] vermisst den Salzhund. (Quelle: [[Session 26 - 09.12.2026]])

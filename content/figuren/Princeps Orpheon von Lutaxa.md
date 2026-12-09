@@ -2,7 +2,7 @@
 type: entity
 title: "Princeps Orpheon von Lutaxa"
 created: 2026-05-12
-updated: 2026-05-12
+updated: 2026-12-09
 tags: [nsc, stadtoberhaupt]
 ---
 
@@ -42,3 +42,13 @@ Die Gruppe betritt die **Valeria-Zitadelle** per **Passwort** (für den Notfall 
 - [[Kapitänin der Cestus]]
 - [[Zarat]]
 - [[Session 11 - 03.06.2026]]
+
+## Session 26 — Verhandlung, Rettung, Belohnung
+
+- Verhandelt im Zelt des [[Khûr Mundzuk|Khûr]]: *„Das Ultimatum des Synhedrions steht."* Präsentiert die Gruppe als „Entsatz" und schwitzt sichtlich bei ihrer Vorstellung.
+- Wird vom Ork-Schamanen gerügt, als er über die *Zone der Wahrheit* spricht. Bleibt mit Khûr, [[Aorathos]] und Schamanen zur Beratung.
+- Muss den Leichnam Sokars übergeben; der Khûr droht ihm für den Fall einer Mitschuld. Harkas verdächtigt ihn vage.
+- In seinen Gemächern: Spirituose aus einem Thesparis-Globus, Dank („Ihr habt diese Stadt gerettet"), **Verfügung über 2.500 Gold** statt der versprochenen 1.000, fünf Tage im [[Pandocheon Cirulalile]]. Fragt nach einem Gruppennamen.
+- Hasst seine Verwandtschaft und hat seine Schwester „woanders hin verheiratet". Will sich um Viris Buch kümmern.
+
+(Quelle: [[Session 26 - 09.12.2026]])

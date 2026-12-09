@@ -2,7 +2,7 @@
 type: entity
 title: "Goliath"
 created: 2026-11-08
-updated: 2026-11-08
+updated: 2026-12-09
 tags: [aeres, weltkompendium, volk, goliath, gebirge]
 status: aktiv
 entity_type: people
@@ -62,3 +62,7 @@ In der Gegenwart werden sie vom Khûrkan Agravak als Söldner angeworben – doc
 - [[Goliath-Stämme]] · [[Gottheiten der Goliath]] · [[Clan der Riesen]] · [[Gottheiten der Riesen]]
 - [[Valahir]] · [[Runedar]] · [[Khûrkan Agravak]] · [[Koina]]
 - [[Aeres - Die Welt der schadhaften Mythen]]
+
+## Session 26
+
+Beim Fest im [[Pandocheon Cirulalile]] sieht Rugir eine Goliath-Frau eng umschlungen mit einem Tiefling. Auf die Frage eines Tieflings „Bist du meine Heldin?“ antwortet eine Goliath-Frau: „Ich kann noch viel mehr sein.“ (Quelle: [[Session 26 - 09.12.2026]])

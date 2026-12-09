@@ -2,7 +2,7 @@
 type: meta
 title: "Quellen-Übersicht"
 created: 2026-05-12
-updated: 2026-11-18
+updated: 2026-12-09
 tags:
   - meta/index
   - domain/sources
@@ -13,6 +13,7 @@ Zusammenfassungen des Rohmaterials aus `.raw/` — Session-Audio-Transkripte, Ha
 
 ## Session-Quellen
 
+- [[Transcript - Session 26 - 09.12.2026]] — Craig-Audiotranskript, WhisperX large-v3, 2804 Segmente
 - [[Transcript - Session 25 - 18.11.2026]] — Craig-Audiotranskript, WhisperX large-v3, 2423 Segmente
 - [[Transcript - Session 24 - 04.11.2026]] — Craig-Audiotranskript, WhisperX large-v3, 1723 Segmente
 - [[Transcript - Session 23 - 28.10.2026]] — Craig-Audiotranskript, WhisperX large-v3, 2903 Segmente

@@ -2,7 +2,7 @@
 type: concept
 title: "Offene Fäden"
 created: 2026-05-12
-updated: 2026-11-18
+updated: 2026-12-09
 tags: [moc, offen]
 status: aktiv
 ---
@@ -54,3 +54,15 @@ Priorisierte offene Handlungsstränge:
 - [x] Funde aus dem Arbeitszimmer identifiziert ([[Gefallener Engel]], [[Mumifiziertes Herz]], [[Spiegel zum inneren Ich]] u. a.).
 
 (Quelle: [[Session 25 - 18.11.2026]])
+
+## Session 26 - aktueller Stand
+
+- [x] [[Belagerung von Rhusion]]: Hafenblockade durch Ork-Galeeren; Verhandlung im Heerlager — der Khûr kündigt den Abzug im Morgengrauen an.
+- [ ] Zieht das Heer wirklich ab — und richtet sich der Zorn des [[Khûr Mundzuk|Khûr]] gegen das [[Despotat Bukhevala|Despotat]]?
+- [ ] Wer ist [[Aorathos]], und was wird aus den verschlüsselten Briefen in seiner Hand?
+- [ ] Sokars Kerzen-Tätowierung mit dem [[Ritual der 13 Stiche]] abgleichen.
+- [ ] [[Zions Hunger]]: Warum fürchtet der Schatten Aorathos? Was bedeutet der Traum von gesichtslosen Kindern und dem blinzelnden Mond?
+- [ ] 2.500-Gold-Verfügung einlösen; Gruppennamen finden; Viris Buch im [[Bernsteinauge]] (der Princeps will sich kümmern).
+- [ ] Fünf Tage als Gäste im [[Pandocheon Cirulalile]].
+
+(Quelle: [[Session 26 - 09.12.2026]])

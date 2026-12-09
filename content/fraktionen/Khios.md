@@ -2,7 +2,7 @@
 type: entity
 title: "Khios"
 created: 2026-11-08
-updated: 2026-11-08
+updated: 2026-12-09
 tags: [aeres, weltkompendium, fraktion, nation, süden, wüste, sphinx, djinn]
 status: aktiv
 entity_type: nation
@@ -47,3 +47,7 @@ Man sagt, selbst die Ruinen in der zerklüfteten Landschaft von Khios seien **ä
 - [[Erum Thinys]] · [[Khozhan]] · [[Satrapien von Khozhan]] · [[Khûrkan Agravak]]
 - [[Genasi]]
 - [[Elysia]] · [[Nautilus-Bioschiff]]
+
+## Session 26
+
+[[Elysia]] stellt sich dem [[Khûr Mundzuk|Khûr]] als „Elysia Tyrachim, Tochter von Khios" vor. (Quelle: [[Session 26 - 09.12.2026]])

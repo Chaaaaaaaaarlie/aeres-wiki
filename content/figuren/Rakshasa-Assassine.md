@@ -2,7 +2,7 @@
 type: entity
 title: "Rakshasa-Assassine"
 created: 2026-05-12
-updated: 2026-10-28
+updated: 2026-12-09
 status: tot
 ---
 
@@ -98,3 +98,7 @@ Stirbt durch den eigenen, von ihm selbst verfluchten Zauberstab, den [[Rugir]] g
 - [[Session 22 - 14.10.2026]]
 - [[Session 23 - 28.10.2026]]
 - [[Sprechende Kristallkugel]]
+
+## Session 26 — Beweise vor dem Khûr
+
+[[Rugir]] legt [[Khûr Mundzuk]] die Ichor-Phiole vor und schildert den Kampf; der Ork-Schamane bestätigt per Magie, dass er die Wahrheit sagt. Der Khûr erklärt den Mörder seines Sohnes damit für überführt. (Quelle: [[Session 26 - 09.12.2026]])

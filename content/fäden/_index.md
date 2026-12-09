@@ -2,7 +2,7 @@
 type: meta
 title: "Fäden-Übersicht"
 created: 2026-05-12
-updated: 2026-11-18
+updated: 2026-12-09
 tags:
   - meta/index
   - domain/threads
@@ -13,16 +13,16 @@ Offene Rätsel, Handlungsfäden, Hinweise und ungeklärte Fragen. Jede Seite hat
 
 ## Heiße Fäden (Priorität)
 
-- [[Belagerung von Rhusion]] *(neu, Session 25: Belagerungsheer vor der Stadt und Hafenblockade bei der Rückkehr)*
+- [[Belagerung von Rhusion]] *(Session 26: Verhandlung im Heerlager, Khûr Mundzuk kündigt Abzug an; Session 25: Hafenblockade)*
 - [[Murmel mit dem Drachenauge]] *(neu, Session 25: sendesteinähnlich; ein rotes Auge nennt Zion „unwürdig“)*
 - [[Die weiße Rose]] *(neu, Session 24: Traum-Loxodon warnt Viri vor falschen Freunden und hinterlässt eine reale Rose)*
 - [[Gefallener Engel]] *(identifiziert, Session 25: entweiht die Umgebung gegen himmlische Wesen — „Geisterfalle für Engel“)*
 - [[Krieg am Himmel]] *(fortgeschritten, Session 24: Elfen-Ballisten, Gith auf roten Drachen, metallische und schwarze Drachen; Buch aus Khios)*
-- [[Zions Hunger]] *(Session 25: „Miss Mieze“ trennte Zion und seine Schwester, nimmt sich einen „Teil der Abmachung“; Session 24: das Schwert saugt Flüssigkeit auf; Session 23: Schwert fordernd, Katze zeigt Angst)*
+- [[Zions Hunger]] *(Session 26: Schatten zittert vor Aorathos, Traum von gesichtslosen Kindern; Session 25: „Miss Mieze“ trennte Zion und seine Schwester, nimmt sich einen „Teil der Abmachung“; Session 24: das Schwert saugt Flüssigkeit auf; Session 23: Schwert fordernd, Katze zeigt Angst)*
 - [[Ventus]] *(Session 25: Lyssa ruft ihn, als „zwei Wogen“ in ihr ringen; Session 23: Elysia offenbart, dass er buchstäblich in ihr wohnt und mit ihr wahrnimmt)*
-- [[Die Boss hinter den Helfern]] *(neuer Hinweis, Session 23: der Rakshasa „kann nicht getötet werden" und kehrt zurück)*
-- [[Todgelichter]] *(fortgeschritten, Session 23: Vision wirkt auch über Mage Hand; eine Kerze als Beweis mitgenommen)*
-- [[Ritual der 13 Stiche]] *(Session 25: Geheimschrift ist doppelt verschlüsseltes Infernalisch; Session 22: Altar, Blutbecken und Todgelichter)*
+- [[Die Boss hinter den Helfern]] *(Session 26: Khûr verdächtigt das Despotat, Harkas vermutet Hilfe aus der Stadt; Session 23: der Rakshasa „kann nicht getötet werden" und kehrt zurück)*
+- [[Todgelichter]] *(Session 26: laut Aorathos nekromantisch, Weisen von Sakardûn; Kerze beim Khûr zurückgelassen; Session 23: Vision wirkt auch über Mage Hand; eine Kerze als Beweis mitgenommen)*
+- [[Ritual der 13 Stiche]] *(Session 26: Sokars Kerzen-Tätowierung im Dreieck, Briefe bei Aorathos; Session 25: Geheimschrift ist doppelt verschlüsseltes Infernalisch; Session 22: Altar, Blutbecken und Todgelichter)*
 - [[Die Dunkelheit der Tickbalang-Höhle]] *(Session 24: laut Brief aus Zarat verschwunden)*
 - [[Dolorion]] *(neu/akut, Session 20: der gefallene Engel tritt Viri direkt gegenüber)*
 - [[Mumifiziertes Herz]] *(identifiziert, Session 25: Herz der Vettel Großmutter Zarda, Resistenz gegen nekrotischen Schaden)*

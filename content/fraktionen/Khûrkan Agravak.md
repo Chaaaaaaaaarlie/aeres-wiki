@@ -2,7 +2,7 @@
 type: entity
 title: "Khûrkan Agravak"
 created: 2026-11-08
-updated: 2026-11-18
+updated: 2026-12-09
 tags: [aeres, weltkompendium, fraktion, nation, orks, ork-reich, militär]
 status: aktiv
 entity_type: nation
@@ -76,3 +76,11 @@ Am Ende von [[Session 11 - 03.06.2026]] erkennt [[Viri]] beim Auslaufen aus Rhus
 ## Session 25 – Das Heer vor Rhusion bei Nacht
 
 Bei der Rückkehr sieht [[Elysia|Lyssa]] das Belagerungsheer vor den Toren [[Rhusion]]s bei Nacht — tausende kleine Lichter — und zusätzlich eine **Blockade des Hafens**. Wer die Blockade stellt, ist noch offen (siehe [[Belagerung von Rhusion]]). (Quelle: [[Session 25 - 18.11.2026]])
+
+## Session 26 — Das Heerlager und der Abzug
+
+- Orkische Kriegsgaleeren blockieren den Hafen, schwarze Dromonen patrouillieren. Im Lager: Elitekrieger mit geschlossenen Helmen, Mabari-Kriegshunde, Tribocke, Belagerungstürme, fremdartiges Tröten — ein immenses Heer.
+- [[Khûr Mundzuk]] persönlich verhandelt mit dem Princeps, lässt die Gruppe von einem Ork-Schamanen unter *Zone der Wahrheit* befragen und kündigt den **Abzug im Morgengrauen** an, im Austausch gegen den Leichnam Sokars. Er verdächtigt das [[Despotat Bukhevala]].
+- [[Viri]] stellt sich als Tempelheilerin aus dem Khûrkan Agravak vor.
+
+(Quelle: [[Session 26 - 09.12.2026]])

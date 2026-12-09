@@ -2,7 +2,7 @@
 type: meta
 title: "Aktueller Kontext (Hot Cache)"
 created: 2026-05-12
-updated: 2026-11-18
+updated: 2026-12-09
 tags:
   - meta/hot
 ---
@@ -10,40 +10,39 @@ tags:
 
 ## Letztes Update
 
-2026-11-18 - [[Session 25 - 18.11.2026]] aufgenommen. Die zwei Schemen sind gerüderte Verfolger-Dromonen (vermutlich des [[Despotat Bukhevala|Despotats]]); die Gruppe versenkt beide mit Feuerbällen, einem kritischen *Guiding Bolt* und den Kanonen der [[Cestus]]. Die Schiffbrüchigen sterben lieber, als ein mutmaßliches Pestschiff zu betreten; Kapitänin und Crew fürchten die Gruppe seither. [[Rugir]] identifiziert alle Funde aus der [[Tickbalang-Höhle]]. [[Zion]] erzählt von „Miss Mieze" und blickt nachts in die [[Murmel mit dem Drachenauge]]: Ein rotes Auge nennt ihn „unwürdig". Ein Riese watet durchs Meer. In der zweiten Nacht kommt das belagerte [[Rhusion]] in Sicht — mit **Hafenblockade**.
+2026-12-09 - [[Session 26 - 09.12.2026]] aufgenommen. Orkische Kriegsgaleeren blockieren [[Rhusion]]s Hafen; drei schwarze Dromonen bringen die Gruppe entwaffnet ins Heerlager. Im Zelt von [[Khûr Mundzuk]] (Herrscher des [[Khûrkan Agravak]], Vater Sokars) legen [[Rugir]] und [[Viri]] unter *Zone der Wahrheit* Ichor, verschlüsselte Briefe und ein [[Todgelichter|Todgelicht]] vor. Der Khûr erklärt den Mörder für überführt, kündigt den **Abzug im Morgengrauen** gegen Sokars Leichnam an und verdächtigt das [[Despotat Bukhevala|Despotat]]. Rhusion feiert die Gruppe; der Princeps zahlt 2.500 Gold.
 
 ## Wichtige aktuelle Fakten
 
-- Aktuellste In-Fiction-Session: [[Session 25 - 18.11.2026]]. Die Cestus liegt nachts vor [[Rhusion]]; vor der Stadt lagert das Belagerungsheer ([[Khûrkan Agravak]]), der Hafen ist blockiert ([[Belagerung von Rhusion]]). Die Gruppe ist rund vier Tage auf See, ohne Krankheitsanzeichen.
-- **Cestus:** linke Balliste zerstört (Lyssa flickt sie mit *Ausbessern*); Crew trägt Tücher vor der Nase und zählt die Tage bis zur Trennung.
-- **Identifizierte Funde** ([[Artefakte aus dem Arbeitszimmer]]): [[Gefallener Engel]] = Gerät, das ein Gebiet gegen himmlische Wesen entweiht („Geisterfalle für Engel"); [[Mumifiziertes Herz]] = Herz der Vettel Großmutter Zarda; [[Spiegel zum inneren Ich]] = Kugel zeigt eigene Erinnerungen (betrifft Aschefalls [[Der Kriegsherr|Kriegsherr]]-Vision); Halsberge mit *Flut negativer Energie*; Engelsfeder auf Kalteisendorn; verfluchte *Uralte Tafel von Orion* (Verwandlung in Schlick).
-- **Murmel mit dem Drachenauge:** sendesteinähnlich; Vision eines Turms aus vulkanischem Glas über einem ewigen Scheiterhaufen und eines roten Auges. Liegt im Bag of Holding unter Rugirs *Alarm*.
-- **Zions Katze „Miss Mieze":** eine „Dame der Macht", die Zion und seine Schwester trennte und einen Champion erwartet. Sie nahm sich in der zweiten Nacht einen „Teil der Abmachung"; Zion erinnert sich nicht daran.
-- **Geheimschrift:** doppelt verschlüsseltes Infernalisch; Rugir will die Bibliothek von Rhusion nutzen.
-- **[[Mein Leben als Mensch]]:** Ein Drache schickt [[Drachengeborene]] als verborgene Kundschafter aus.
-- Weiter ungelöst: [[Die weiße Rose]], [[Krieg am Himmel]], [[Die Boss hinter den Helfern]], [[Ventus]] in Elysia, Viris Bann von [[Zarat]], [[Chloro Verde]] droht in Rhusion.
+- Aktuellste In-Fiction-Session: [[Session 26 - 09.12.2026]]. Die Gruppe wohnt für fünf Tage auf Kosten des Princeps im [[Pandocheon Cirulalile]]; Zion erwacht dort mit heftigem Kater.
+- **[[Aorathos]]:** unbekannter „Hochzauberer" mit blassgrauen Augen, Berater des Khûr, war auf der Hochzeit. Zions Schatten zittert vor ihm. Er erklärt Rakshasa und Todgelichter (nekromantisch; [[Weisen von Sakardûn]] als mögliche Hersteller) und will die verschlüsselten Briefe entschlüsseln — sie liegen im Zelt des Khûr.
+- **Todgelicht:** Die einzige mitgenommene Kerze blieb beim Khûr; sechs liegen noch im Altarraum der Tickbalang-Höhle.
+- **Sokars Tätowierung** (laut [[Aspasia Cortiso]]): Kerzen in einem Dreieck mit dolchförmigen Strahlen (10–20, Zahl unklar) — nicht identisch mit dem Mal der [[Ritual der 13 Stiche|13 Stiche]] (Kreis). Skizze in Viris Buch.
+- **Harkas:** Die Frau mit der Glatze hatte womöglich Hilfe aus der Stadt; er blickt dabei den Princeps an. Vom Vater aus der Beratung ausgeschlossen.
+- **Princeps:** 2.500-Gold-Verfügung statt 1.000; will einen Gruppennamen; will sich um Viris Buch im [[Bernsteinauge]] kümmern.
+- Von Rugirs zwei Briefen an Aspasia kam nur einer an.
+- Weiter ungelöst: [[Murmel mit dem Drachenauge]], [[Die weiße Rose]], [[Krieg am Himmel]], [[Die Boss hinter den Helfern]], [[Ventus]] in Elysia, [[Chloro Verde]] in Rhusion.
 
 ## Was jede Figur mitgenommen hat
 
-- **[[Zion]]:** zweimal der Murmel erlegen; „unwürdig"; im Schlaf von der Katze heimgesucht, sprach danach mit geschlossenen Augen mit dem Schwert.
-- **[[Elysia]]/Lyssa:** 56 Schaden mit *Guiding Bolt*; Kartenlegung für Zion; geistig abgewehrt, als sie sich mit Zion verbinden wollte; ruft nach Ventus; sieht Rhusion zuerst.
-- **[[Rugir]]:** Identifiziert alle Funde, entschlüsselt die Sprache (Infernalisch), schläfert Zion mit *Schlaf* ein.
-- **[[Viri]]:** will die Gegner verschonen; lehnt die Halsberge zunächst ab; will ihr Buch im [[Bernsteinauge]] kaufen.
-- **[[Sir Aschefall]]:** liest das Drachenbuch vor; entdeckt den Riesen; seine Kugel zeigt eigene Erinnerungen.
+- **[[Zion]]:** Schatten zittert vor Aorathos; das Schwert beschwert sich über fehlendes Blut; Traum von gesichtslosen Kindern in einer Stadt mit Elefantenbildern, die auf einen blinzelnden Mond zeigen.
+- **[[Rugir]]:** Führt die Beweisführung, fragt „Wem nützt es?"; der Khûr mag ihn. Schreibt Briefe, will Zauberrollen kopieren lassen.
+- **[[Viri]]:** Präsentiert das Todgelicht, erkennt Aorathos von der Hochzeit, misstraut ihm; betet zu Ilmater.
+- **[[Elysia]]/Lyssa:** Stellt sich als Tochter von Khios vor; wacht beim Fest über Zion und Aschefall und schließt sie ein.
+- **[[Sir Aschefall]]:** Sichtet die Dromonen; vom Khûr „der Drachengeborene" genannt; Halblingspyramide.
 
 ## Aktive Fäden
 
-- **[[Belagerung von Rhusion]]** – neu, hoch. Heer vor der Stadt, Hafenblockade.
-- **[[Murmel mit dem Drachenauge]]** – neu, hoch. Rotes Auge, Turm aus vulkanischem Glas.
-- **[[Zions Hunger]]** – fortgeschritten. „Miss Mieze", Teil der Abmachung, Schwert spricht durch den schlafenden Zion.
-- **[[Gefallener Engel]]**, **[[Mumifiziertes Herz]]**, **[[Spiegel zum inneren Ich]]** – identifiziert, Herkunft offen.
-- **[[Ritual der 13 Stiche]]** – Geheimschrift ist Infernalisch.
-- **[[Mein Leben als Mensch]]** – neu. Drachengeborene als Kundschafter.
+- **[[Belagerung von Rhusion]]** – Abzug angekündigt; noch nicht vollzogen.
+- **[[Aorathos]]** – neu, hoch. Wer ist er, was macht er mit den Briefen?
+- **[[Die Boss hinter den Helfern]]** – Khûr verdächtigt das Despotat; Hilfe aus der Stadt möglich.
+- **[[Ritual der 13 Stiche]]** & **[[Todgelichter]]** – Sokars Tätowierung, Briefe bei Aorathos.
+- **[[Zions Hunger]]** – Schatten fürchtet Aorathos; Traum vom blinzelnden Mond.
+- **[[Murmel mit dem Drachenauge]]** – rotes Auge, „unwürdig" (unverändert).
 
 ## Offen für die nächste Session
 
-- Wie gelangt die Cestus durch die Hafenblockade — und wer blockiert?
-- Tausch der Funde im Bernsteinauge; Viris Buch; Bag of Holding abbezahlen.
-- Welcher „Teil der Abmachung" fehlt Zion jetzt?
-- Was antwortete Ventus — und was waren die „zwei Wogen" in Lyssa?
-- Bibliothek von Rhusion für die infernalischen Schriften.
+- Zieht der Khûr ab — und folgt ein Feldzug gegen das Despotat?
+- Wer ist Aorathos, und bekommt die Gruppe die Briefe oder ihren Inhalt?
+- 2.500 Gold einlösen, Gruppennamen finden, Bernsteinauge (Tausch, Viris Buch, Bag of Holding).
+- Was bedeutet Zions Traum?

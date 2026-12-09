@@ -2,7 +2,7 @@
 type: entity
 title: "Tieflinge"
 created: 2026-11-08
-updated: 2026-11-08
+updated: 2026-12-09
 tags: [aeres, weltkompendium, volk, tieflinge, infernal, bukhevala]
 status: aktiv
 entity_type: people
@@ -53,3 +53,7 @@ Immer wieder tauchten Tieflinge in der Geschichte auf – in Adelsgeschlechtern,
 - [[Despotat Bukhevala]] · [[Weisen von Sakardûn]] · [[Zamathisches Imperium]]
 - [[Imperiale Gottheiten]]
 - [[Aeres - Die Welt der schadhaften Mythen]]
+
+## Session 26
+
+Beim Fest im [[Pandocheon Cirulalile]] erzählt ein Tiefling [[Zion]], die Helden der Blockade seien irgendwo hier. (Quelle: [[Session 26 - 09.12.2026]])

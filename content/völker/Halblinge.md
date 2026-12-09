@@ -2,7 +2,7 @@
 type: entity
 title: "Halblinge"
 created: 2026-11-08
-updated: 2026-11-08
+updated: 2026-12-09
 tags: [aeres, weltkompendium, volk, halblinge, runedar, veddebroek]
 status: aktiv
 entity_type: people
@@ -59,3 +59,7 @@ Einst waren sie Nomaden, die mit den Blutreitern (vgl. [[Stämme der Blutreiter]
 - [[Völker von Thesparis]]
 - [[Runedar]] · [[Veddebroek]] · [[Hetharna]] · [[Koina]] · [[Stämme der Blutreiter]]
 - [[Aeres - Die Welt der schadhaften Mythen]]
+
+## Session 26
+
+Das [[Pandocheon Cirulalile]] ist nach einer Halblingsgöttin der Freundschaft, Gastfreundschaft und des Vertrauens benannt; Halblinge bedienen dort. Beim Fest lassen sich drei betrunkene Halblinge von Aschefall zur Pyramide stapeln. (Quelle: [[Session 26 - 09.12.2026]])

@@ -2,7 +2,7 @@
 type: meta
 title: "Gottheiten-Übersicht"
 created: 2026-05-12
-updated: 2026-11-18
+updated: 2026-12-09
 tags:
   - meta/index
   - domain/deities
@@ -12,7 +12,7 @@ tags:
 Götter, die in Aeres verehrt (oder gefürchtet) werden. Für die breitere Pantheon-Übersicht: [[Götter & Tempel]].
 
 - [[Gottheiten der Menschen]]
-- [[Ilmater]] — Viris Gott; „Urtempel“ in der Tickbalang-Höhle befreit (Session 24)
+- [[Ilmater]] — Viris Gott; „Urtempel“ in der Tickbalang-Höhle befreit (Session 24); Viris Dankgebet (Session 26)
 - [[Mystra]]
 
 ## Gefallene und Engel
@@ -38,3 +38,5 @@ Götter, die in Aeres verehrt (oder gefürchtet) werden. Für die breitere Panth
 - [[Gottheiten der Riesen]]
 
 *Stand [[Session 25 - 18.11.2026]]: Die Kapitänin der Cestus nennt beiläufig **Lathander** („Euer Wort in Lathanders Ohr“); noch keine eigene Seite.*
+
+*Stand [[Session 26 - 09.12.2026]]: Das [[Pandocheon Cirulalile]] ist nach einer Halblingsgöttin der Freundschaft, Gastfreundschaft und des Vertrauens benannt (Name unsicher); noch keine eigene Seite.*

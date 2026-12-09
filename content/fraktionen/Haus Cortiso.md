@@ -2,7 +2,7 @@
 type: entity
 title: "Haus Cortiso"
 created: 2026-05-12
-updated: 2026-11-09
+updated: 2026-12-09
 tags: [fraktion, haus, politik, aktiv]
 status: aktiv
 ---
@@ -24,3 +24,7 @@ Einflussreiches Haus in Rhusion mit zentraler politischer Rolle rund um die Erei
 - [[Aspasia Cortiso]]
 - [[Session 1 – Die Hochzeit]]
 - [[Session 4 – Rhusion, zweiter Tag]]
+
+## Session 26
+
+[[Aspasia Cortiso]] und ihr Vater [[Severian Cortiso]] nehmen an der Verhandlung im Heerlager des [[Khûr Mundzuk|Khûr]] teil. (Quelle: [[Session 26 - 09.12.2026]])

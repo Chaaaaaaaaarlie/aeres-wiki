@@ -2,7 +2,7 @@
 type: concept
 title: "Verdächtige"
 created: 2026-05-12
-updated: 2026-05-12
+updated: 2026-12-09
 tags: [moc, verdächtige]
 status: aktiv
 ---
@@ -34,3 +34,11 @@ status: aktiv
 - [[Willkommen|Kampagnen-Übersicht]]
 - [[Sokar Karioka]] – das Mordopfer
 - [[Magische Mordwaffe]]
+
+## Session 26 — Unter Beobachtung
+
+- [[Aorathos]] — unbekannter „Hochzauberer" im Zelt des Khûr, war auf der Hochzeit anwesend; Zions Schatten fürchtet ihn, Viri und Lyssa misstrauen ihm. Kein Beweis für eine Beteiligung.
+- [[Princeps Orpheon von Lutaxa]] — [[Harkas]] und der [[Khûr Mundzuk|Khûr]] halten eine Verwicklung für möglich; die Gruppe fand keine Hinweise, kann sie aber nicht ausschließen.
+- [[Despotat Bukhevala]] — vom Khûr als Nutznießer verdächtigt (unbewiesen).
+
+(Quelle: [[Session 26 - 09.12.2026]])

@@ -2,7 +2,7 @@
 type: entity
 title: "Sokar Karioka"
 created: 2026-05-12
-updated: 2026-11-08
+updated: 2026-12-09
 tags: [nsc, tot, auftraggeber]
 status: verstorben
 ---
@@ -48,3 +48,10 @@ Während der Zeremonie traten zwei Angreifer in Erscheinung:
 - [[Fanatischer Attentäter]]
 - [[Magische Mordwaffe]]
 - [[Session 1 – Die Hochzeit]]
+
+## Session 26 — Vater, Leichnam, Tätowierungen
+
+- Sein Vater ist [[Khûr Mundzuk]], Herrscher des Khûrkan Agravak. Der Khûr zieht von Rhusion ab, sobald ihm der **Leichnam seines Sohnes** übergeben wird.
+- [[Aspasia Cortiso]] beschreibt seine selbstgestochenen Tätowierungen: ein Anker (obwohl er nie zur See fuhr), ein Totenkopf mit gekreuzten Dolchen in Gestalt nackter Frauen und **mehrere Kerzen in einem Dreieck mit dolchförmigen Strahlen** (siehe [[Ritual der 13 Stiche]]).
+
+(Quelle: [[Session 26 - 09.12.2026]])

@@ -2,7 +2,7 @@
 type: entity
 title: "Hospiz St. Haramador"
 created: 2026-05-12
-updated: 2026-11-09
+updated: 2026-12-09
 tags: [ort, tempel, ilmater, aktiv]
 status: aktiv
 ---
@@ -37,3 +37,7 @@ Bruder Kalvet hat [[Viri]] eine **zweitägige Tabulei** ausgestellt unter der Be
 - [[Bruder Kalvet]]
 - [[Schwester Elva]]
 - [[Tabulei]] – ausgestelltes Dokument
+
+## Session 26
+
+Die Wirtin des [[Pandocheon Cirulalile]] verweist [[Viri]] zum Beten auf St. Haramador, eine halbe Stunde entfernt; Viri betet stattdessen in ihrem Zimmer. (Quelle: [[Session 26 - 09.12.2026]])

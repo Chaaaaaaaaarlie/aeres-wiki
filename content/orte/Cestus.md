@@ -2,7 +2,7 @@
 type: entity
 title: "Cestus"
 created: 2026-05-12
-updated: 2026-11-18
+updated: 2026-12-09
 tags: [ort, schiff, hafen, aktiv]
 status: aktiv
 ---
@@ -88,3 +88,7 @@ In [[Session 13 - 23.06.2026]] wird der Piratenüberfall vollständig abgewehrt:
 - In der zweiten Nacht kommt [[Rhusion]] in Sicht — belagert, mit **Blockade des Hafens** (siehe [[Belagerung von Rhusion]]).
 
 (Quelle: [[Session 25 - 18.11.2026]])
+
+## Session 26 — Eskortiert und verlassen
+
+Drei orkische Dromonen kesseln die Cestus vor Rhusion ein; der Tortle verhandelt per Flüstertüte, die [[Kapitänin der Cestus|Kapitänin]] wirkt routiniert. Die Dromonen geleiten das Schiff an der Stadt vorbei; die Gruppe verlässt es per Beiboot. Viri lässt ihren Speer an Bord. (Quelle: [[Session 26 - 09.12.2026]])

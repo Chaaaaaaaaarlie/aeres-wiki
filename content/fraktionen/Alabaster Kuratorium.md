@@ -2,7 +2,7 @@
 type: entity
 title: "Alabaster Kuratorium"
 created: 2026-05-12
-updated: 2026-11-08
+updated: 2026-12-09
 tags: [fraktion, wissen, rugir, aeres, weltkompendium, magie]
 status: aktiv
 entity_type: faction
@@ -68,3 +68,7 @@ Rugir lehnt ab, zu unterschreiben — auch als der Preis das Leben seiner Gefäh
 - [[Zamathisches Imperium]]
 - [[Weisen von Sakardûn]]
 - [[Aeres - Die Welt der schadhaften Mythen]]
+
+## Session 26
+
+[[Rugir]] stellt sich dem [[Khûr Mundzuk|Khûr]] als Mitglied des Alabaster Kuratoriums vor. (Quelle: [[Session 26 - 09.12.2026]])

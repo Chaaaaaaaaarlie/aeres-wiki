@@ -2,7 +2,7 @@
 type: entity
 title: "Sir Aschefall"
 created: 2026-06-04
-updated: 2026-11-18
+updated: 2026-12-09
 tags: [charakter, spielercharakter, drachengeboren]
 status: aktiv – Spielercharakter (ersetzt Hjolda)
 ---
@@ -171,3 +171,12 @@ Aschefall wird in [[Session 11 - 03.06.2026]] eingeführt und ist der **künftig
 - Entdeckt als Ausguck den Riesen, der durch das Meer watet.
 
 (Quelle: [[Session 25 - 18.11.2026]])
+
+## Session 26
+
+- Sichtet als Erster die drei orkischen Dromonen im Morgennebel.
+- Stellt sich dem Khûr als „lediglich ein Mietschwert" vor, vom Princeps zur Verfügung gestellt; der Khûr nennt ihn „den Drachengeborenen".
+- Kennt [[Aorathos]] höchstens vom Sehen.
+- Baut im [[Pandocheon Cirulalile]] eine Halblingspyramide, schafft es betrunken in voller Rüstung ins Bett und wird eingeschlossen.
+
+(Quelle: [[Session 26 - 09.12.2026]])

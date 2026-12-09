@@ -2,7 +2,7 @@
 type: entity
 title: "Weisen von Sakardûn"
 created: 2026-11-08
-updated: 2026-11-08
+updated: 2026-12-09
 tags: [aeres, weltkompendium, fraktion, nation, süden, magokratie, nekromantie, sklaverei]
 status: aktiv
 entity_type: nation
@@ -46,3 +46,7 @@ Sakardûn ist eine **oligarchische Magokratie** im [[Südliches Thesparis|südli
 - [[Südliches Thesparis]] · [[Thesparis]]
 - [[Khozhan]] · [[Satrapien von Khozhan]]
 - [[Tieflinge]] · [[Mächte im Verborgenen]]
+
+## Session 26 — Todgelichter
+
+Laut [[Aorathos]] munkelt man, die Weisen von Sakardûn kennten sich mit [[Todgelichter|Todgelichtern]] aus und könnten sie selbst herstellen; ob nur sie dieses Wissen besitzen, vermag er nicht zu sagen. (Quelle: [[Session 26 - 09.12.2026]])

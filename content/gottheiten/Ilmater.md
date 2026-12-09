@@ -2,7 +2,7 @@
 type: entity
 title: "Ilmater"
 created: 2026-05-12
-updated: 2026-11-08
+updated: 2026-12-09
 tags: [gottheit, mitleid, leid, aeres, weltkompendium]
 status: erwähnt
 entity_type: deity
@@ -90,3 +90,7 @@ Das deckt sich mit der in der Kampagne formulierten Doktrin (siehe [[Götter & T
 - [[Gottheiten der Khazerai-Kultur]]
 - [[Dolorion]]
 - [[Aeres - Die Welt der schadhaften Mythen]]
+
+## Session 26
+
+[[Viri]] betet in der Stille ihres Zimmers im [[Pandocheon Cirulalile]] auf dem Steinboden, dankt für die Rückkehr und bittet um den rechten Weg. Sie spürt das Gefühl, Gutes getan zu haben und gesehen zu werden, und streicht über ihr Armband mit Ilmaters Symbol. (Quelle: [[Session 26 - 09.12.2026]])

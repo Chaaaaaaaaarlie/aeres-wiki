@@ -2,7 +2,7 @@
 type: concept
 title: "Magische Mordwaffe"
 created: 2026-05-12
-updated: 2026-10-14
+updated: 2026-12-09
 tags: [hinweis, forensisch, illusionsmagie]
 status: täter identifiziert und tot – ursprung der waffe weiterhin offen
 ---
@@ -59,3 +59,7 @@ Die Gruppe fand auf dem Weg zur Tickbalang-Höhle eine nekromantisch ausgelaugte
 ## Session 22 — Der Täter ist tot
 
 Die Gruppe tötet in [[Session 22 - 14.10.2026]] den [[Rakshasa-Assassine|Rakshasa]], der Sokar Karioka tötete (siehe [[Wo versteckt sich der Assassine]]). Damit ist geklärt, **wer** zustach und **wer** die Illusionsmagie bei der Tat einsetzte — der Rakshasa selbst, als Meister der Tarnung. Offen bleibt weiterhin, wer die eigentliche schwarze, gezackte Klingenart ursprünglich schmiedete/paktgebunden bereitstellte, und wer dahintersteht — siehe [[Die Boss hinter den Helfern]].
+
+## Session 26 — Vor dem Khûr
+
+[[Rugir]] berichtet [[Khûr Mundzuk]] unter *Zone der Wahrheit*, die Giftklinge, mit der Sokar getötet wurde, stamme vom Schmied **Zestar aus Rhusion**. Die Miene des Khûr verfinstert sich: *„Der Dolch stammt also aus Rhusion."* (Quelle: [[Session 26 - 09.12.2026]])

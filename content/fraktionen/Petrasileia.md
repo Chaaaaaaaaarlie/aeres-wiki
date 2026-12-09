@@ -2,7 +2,7 @@
 type: entity
 title: "Petrasileia"
 created: 2026-11-08
-updated: 2026-11-08
+updated: 2026-12-09
 tags: [aeres, weltkompendium, fraktion, nation, piraten, gorgonen, inseln]
 status: aktiv
 entity_type: nation
@@ -36,3 +36,7 @@ Petrasileia war einst eine Inselkette, die von einem **Elfenkönigreich** besied
 - [[Koina]]
 - [[Elfen]]
 - [[Aeres - Die Welt der schadhaften Mythen]]
+
+## Session 26
+
+Im [[Pandocheon Cirulalile]] hört [[Rugir]] einen Elfen gegenüber der Wirtin das Wort „Petrasileia" erwähnen; der Zusammenhang bleibt unklar. (Quelle: [[Session 26 - 09.12.2026]])

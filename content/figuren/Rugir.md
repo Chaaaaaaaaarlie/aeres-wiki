@@ -2,7 +2,7 @@
 type: entity
 title: "Rugir"
 created: 2026-05-12
-updated: 2026-11-18
+updated: 2026-12-09
 tags: [charakter, spielercharakter]
 klasse: Evocation Wizard
 rasse: Zwerg
@@ -239,3 +239,14 @@ Kein direkter Treffer auf die **7 Kerzen** oder die **13 Stiche**. Spezialist f�
 - Legt *Alarm* auf den Beutel, erwacht in der zweiten Nacht, als Zion ihn hat, und schläfert ihn mit *Schlaf* ein („Schlaf, du Idiot").
 
 (Quelle: [[Session 25 - 18.11.2026]])
+
+## Session 26
+
+- Schickt seine **Eule** mit einem versiegelten Brief an [[Harkas]] ins Kriegslager und setzt den offiziellen Weg durch.
+- Muss Zauberstab und — nach Protest — sein **Zauberbuch** abgeben; erhält beides zurück.
+- Stellt sich als Mitglied des [[Alabaster Kuratorium]]s vor und führt unter *Zone der Wahrheit* die Beweisführung (Ichor, Briefe, Todgelicht, Zestars Klinge, Kampfbericht).
+- Fragt den [[Khûr Mundzuk|Khûr]] „Wem nützt es?" und bringt ihn damit auf das Despotat; der Khûr mag den „kleinen, garstigen Mann".
+- Von seinen zwei Briefen an Aspasia kam nur einer an.
+- Schreibt nachts im [[Pandocheon Cirulalile]] Briefe und will Zauberrollen kopieren lassen.
+
+(Quelle: [[Session 26 - 09.12.2026]])

@@ -2,7 +2,7 @@
 type: entity
 title: "Elysia"
 created: 2026-05-12
-updated: 2026-11-18
+updated: 2026-12-09
 tags:
   - charakter
   - spielercharakter
@@ -253,3 +253,12 @@ In [[Session 10 - 06.05.2026]] ruft Elysia ihren inneren Freund unter dem Namen 
 - Spricht laut eigener Angabe Elfisch, Orkisch, Druidisch und Gemeinsprache.
 
 (Quelle: [[Session 25 - 18.11.2026]])
+
+## Session 26
+
+- Sieht das belagerte Rhusion und weckt die Gruppe; bietet an, sie heimlich an Land zu bringen.
+- Gibt Krummsäbel, Kurzbogen und Fokus ab, nachdem ein Ork ihre Magie „gerochen" hat. Versteht Orkisch.
+- Stellt sich als **Elysia Tyrachim, Tochter von [[Khios]]** vor, die Sokar und Harkas mehrfach durch die Wüste geführt hat. Gibt Rugir vor seiner Rede *Führung*.
+- Wacht beim Fest über Zion und Aschefall, trinkt Fruchtsaft aus dem Weinglas, antwortet auf Zions Rufe mit einer Pusteblume und schließt die beiden mit Viri in ihre Zimmer ein.
+
+(Quelle: [[Session 26 - 09.12.2026]])

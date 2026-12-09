@@ -2,7 +2,7 @@
 type: entity
 title: "Krokodil-Versteck"
 created: 2026-05-12
-updated: 2026-05-12
+updated: 2026-12-09
 tags: [ort, rhusion, versteck, talglichtgasse, ehemals-diebesgilde]
 status: geräumt (Session 11)
 ---
@@ -57,11 +57,16 @@ Das Versteck wird vollständig durchsucht:
 
 Damit ist das „Hornissennest" ausgemerzt – aber die Anführerin und alle Zeugen sind tot.
 
+## Session 26 – Abgleich mit Sokars Tätowierung
+
+In [[Session 26 - 09.12.2026]] wird die Abzeichnung des Mals aus dem Versteck mit [[Sokar Karioka]]s selbstgestochenem Tattoo (Kerzen im **Dreieck** mit dolchförmigen Strahlen) verglichen: Es stimmt **nicht** überein — das Mal aus dem Krokodil-Versteck zeigt einen **Kreis** (→ [[Ritual der 13 Stiche]]).
+
 ## Verknüpfungen
 
 - [[Talglichtgasse]]
 - [[Session 10 - 06.05.2026]]
 - [[Session 11 - 03.06.2026]]
+- [[Session 26 - 09.12.2026]]
 - [[Rakshasa]]
 - [[Wo versteckt sich der Assassine]]
 - [[Die Boss hinter den Helfern]]

@@ -2,7 +2,7 @@
 type: entity
 title: "Unbekannte Frau"
 created: 2026-05-12
-updated: 2026-05-12
+updated: 2026-12-09
 tags: [verdaechtig, gesucht, hafen]
 status: tot – Identität (Name) weiter unbekannt
 ---
@@ -61,3 +61,7 @@ Auf ihrem Handgelenk vollendet sich posthum ein **Mal aus 13 Stichen** unter ein
 - [[Schwarzer Seidenstoff]]
 - [[Geruchsspuren]]
 - [[Session 11 - 03.06.2026]]
+
+## Session 26
+
+[[Harkas]] berichtet, sie habe ihre Spuren sehr gut verwischt; man sei nicht sicher, ob sie Hilfe hatte — womöglich aus der Stadt selbst. (Quelle: [[Session 26 - 09.12.2026]])

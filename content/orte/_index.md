@@ -2,7 +2,7 @@
 type: meta
 title: "Orte-Übersicht"
 created: 2026-05-12
-updated: 2026-11-18
+updated: 2026-12-09
 tags:
   - meta/index
   - domain/locations
@@ -36,6 +36,7 @@ Schauplätze und Begegnungsorte in Rhusion und darüber hinaus. Für die Stadt s
 
 - [[Dreiankerkrone]]
 - [[Salzhund]]
+- [[Pandocheon Cirulalile]] — teuerstes Etablissement Rhusions, Unterkunft der Gruppe ab Session 26 (neu)
 - [[Zum gesplitterten Zahn]]
 - [[Gähnender Schacht]]
 - [[Krokodil-Versteck]]
@@ -44,7 +45,7 @@ Schauplätze und Begegnungsorte in Rhusion und darüber hinaus. Für die Stadt s
 
 - [[Tigerauge]]
 - [[Bernsteinauge]] — Ziel der Tauschpläne für die gefährlichen Funde (Session 25)
-- [[Cestus]] — Reiseschiff der Gruppe, aktueller Schauplatz (Session 25: Seeschlacht gegen zwei Dromonen, Riese im Meer, Ankunft vor dem belagerten Rhusion)
+- [[Cestus]] — Reiseschiff der Gruppe (Session 25: Seeschlacht, Riese im Meer; Session 26: von Ork-Dromonen eskortiert, Gruppe geht an Land)
 - [[Daskirion]]
 
 ## Außerhalb Rhusions

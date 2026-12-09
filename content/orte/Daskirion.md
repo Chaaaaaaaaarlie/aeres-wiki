@@ -2,7 +2,7 @@
 type: entity
 title: "Daskirion"
 created: 2026-05-12
-updated: 2026-11-09
+updated: 2026-12-09
 tags: [ort, bibliothek, mystra, wissen]
 ---
 
@@ -36,3 +36,7 @@ Misstrauisch gegenüber Müßiggang. Hat Rubik-Cube-artiges Wissensspeichersyste
 - [[Rugir]]
 - [[Ritual der 13 Stiche]]
 - [[Mystra]]
+
+## Session 26
+
+Die verschlüsselten infernalischen Briefe, die [[Rugir]] mithilfe der Bibliothek entschlüsseln wollte, liegen nach der Verhandlung bei [[Khûr Mundzuk]]; [[Aorathos]] will sie entschlüsseln. (Quelle: [[Session 26 - 09.12.2026]])

@@ -2,7 +2,7 @@
 type: meta
 title: "Völker-Übersicht"
 created: 2026-11-08
-updated: 2026-11-18
+updated: 2026-12-09
 tags:
   - meta/index
   - domain/peoples
@@ -19,14 +19,14 @@ Die spielbaren und bedeutenden Völker von [[Thesparis]]. Einführung: [[Völker
 - [[Genasi]]
 - [[Gnome]]
 - [[Goliath]]
-- [[Halblinge]]
+- [[Halblinge]] — Halblingsgöttin als Namenspatronin des Pandocheon (Session 26)
 - [[Hobgoblins]]
 - [[Kenku]]
 - [[Kobolde]]
 - [[Leonin]]
 - [[Menschen]]
 - [[Minotauren]]
-- [[Orks & Halborks]]
+- [[Orks & Halborks]] — Heerlager des Khûr (Session 26)
 - [[Tabaxi]]
 - [[Tieflinge]]
 - [[Yuan-Ti]]

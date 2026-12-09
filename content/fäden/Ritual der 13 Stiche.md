@@ -2,7 +2,7 @@
 type: concept
 title: "Ritual der 13 Stiche"
 created: 2026-05-12
-updated: 2026-11-18
+updated: 2026-12-09
 tags: [hinweis, ritual, teufel-daemon, ungeklärt]
 status: ungeklärt – aktiv in Bearbeitung
 ---
@@ -106,3 +106,13 @@ In [[Session 23 - 28.10.2026]] findet die Gruppe im selben Arbeitszimmer weitere
 In [[Session 25 - 18.11.2026]] setzt sich [[Rugir]] auf der Rückfahrt an die verschlüsselten Schriftstücke aus dem Altarraum. Er kann die Zeichenchiffre in Buchstaben der Allgemeinsprache übertragen, doch die Worte ergeben keinen Sinn. Per Ritual *Sprachen verstehen* erkennt er an Aufbau und Satzstruktur, dass es sich sehr wahrscheinlich um **Infernalisch** handelt — mit einem **zweiten, inneren Code**. Das erkennt er nur, weil er in der Bibliothek von [[Rhusion]] viel über Teufel und Infernalisches gelesen hat; dort hat er eine Anlaufstelle für die weitere Entschlüsselung (siehe [[Infernale Bibliotheks-Forschung]]). (Quelle: [[Session 25 - 18.11.2026]])
 
 - [ ] Was ist der zweite Code innerhalb des Infernalischen?
+
+## Session 26 — Sokars Tätowierung und die Briefe bei Aorathos
+
+- [[Aspasia Cortiso]] beschreibt Sokars selbstgestochene Tätowierungen. Eine zeigt **mehrere Kerzen, in einem Dreieck angeordnet, von dem dolchförmige Strahlen ausgehen** — „irgendwas zwischen 10 und 15, vielleicht auch 20". Ob es 13 waren, weiß sie nicht. Mit Rugirs Abzeichnung des Mals (Kreis) stimmt es **nicht** überein. Aspasia skizziert das Tattoo grob in [[Viri]]s Buch. Weitere Tattoos: ein Anker, ein Totenkopf mit gekreuzten Dolchen in Frauengestalt.
+- Die **verschlüsselten infernalischen Briefe** aus der [[Tickbalang-Höhle]] legt [[Rugir]] dem [[Khûr Mundzuk|Khûr]] vor. Der Ork-Schamane kann die Verschlüsselung nicht brechen; [[Aorathos]] will es schaffen, braucht aber Zeit. Die Briefe bleiben zunächst im Zelt des Khûr.
+
+(Quelle: [[Session 26 - 09.12.2026]])
+
+- [ ] Hängt Sokars Kerzen-Tätowierung mit dem Ritual zusammen?
+- [ ] Bekommt die Gruppe die Briefe oder ihren Inhalt je zurück?

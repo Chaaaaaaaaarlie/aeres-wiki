@@ -2,7 +2,7 @@
 type: overview
 title: "Aeres — Kampagnen-Übersicht"
 created: 2026-05-12
-updated: 2026-11-18
+updated: 2026-12-09
 tags:
   - meta/overview
   - domain/campaign
@@ -19,6 +19,8 @@ Die Aeres-Kampagne folgt fünf Spielercharakteren, die in einen rituellen Mordfa
 - [[Viri]] — Klerikerin, verstrickt in [[Tabulei]] und die Visionen von [[Dolorion]]; trägt seit Session 24 [[Die weiße Rose]] und ist lebenslang von [[Zarat]] verbannt
 - [[Elysia]] — Druidin, bedroht durch das [[Ritual der 13 Stiche]]; [[Ventus]] wohnt in ihr
 - [[Sir Aschefall]] — Spielercharakter (ersetzt Hjolda); Paladin des [[Princeps Orpheon von Lutaxa]], gezeichnet von seiner Vergangenheit unter [[Der Kriegsherr]]
+
+Wichtige Gegenüber seit Session 26: [[Khûr Mundzuk]], [[Aorathos]], [[Severian Cortiso]].
 
 Ehemals in der Gruppe: [[Hjolda]] — ihre Spielerin hat die Runde verlassen; Hjolda blieb seit [[Session 11 - 03.06.2026]] als Leibwache bei [[Aspasia Cortiso]] in Rhusion.
 
@@ -39,12 +41,14 @@ Der Mord an [[Sokar Karioka]] auf einer Hochzeit ([[Session 1 – Die Hochzeit]]
 - [[Viri]] erhält im Traum von einem sterbenden Loxodon eine reale weiße Rose und die Warnung, einige ihrer Freunde seien nicht, was sie vorgeben ([[Die weiße Rose]]).
 - Am Ende nähern sich zwei unbekannte Schiffe der [[Cestus]].
 - In [[Session 25 - 18.11.2026]] versenkt die Gruppe die zwei Verfolger-Dromonen; die Schiffbrüchigen sterben lieber, als ein mutmaßliches Pestschiff zu betreten, und die Crew begegnet der Gruppe mit Angst. [[Rugir]] identifiziert die Funde aus der Tickbalang-Höhle ([[Gefallener Engel]] als „Geisterfalle für Engel", [[Mumifiziertes Herz]] der Vettel Großmutter Zarda, [[Spiegel zum inneren Ich]], [[Murmel mit dem Drachenauge]], [[Artefakte aus dem Arbeitszimmer]]) und erkennt die Geheimschrift als doppelt verschlüsseltes Infernalisch. [[Zion]] erzählt von „Miss Mieze", die ihn von seiner Schwester trennte, und wird vom roten Auge der Murmel „unwürdig" genannt. Ein Riese watet durchs Meer. Bei Nacht erreicht die Cestus das belagerte [[Rhusion]] — mit Hafenblockade ([[Belagerung von Rhusion]]).
+- In [[Session 26 - 09.12.2026]] bringen orkische Dromonen die Gruppe ins Heerlager vor Rhusion. Vor [[Khûr Mundzuk]], Herrscher des [[Khûrkan Agravak]] und Vater Sokars, legen [[Rugir]] und [[Viri]] unter *Zone der Wahrheit* Ichor, verschlüsselte Briefe und ein [[Todgelichter|Todgelicht]] vor. Der rätselhafte [[Aorathos]] — Hochzeitsgast, vor dem [[Zion]]s Schatten zittert — bestätigt Rakshasa und Kerzen und will die Briefe entschlüsseln. Der Khûr kündigt den Abzug gegen Sokars Leichnam an und verdächtigt das [[Despotat Bukhevala|Despotat]]. [[Aspasia Cortiso]] beschreibt Sokars Kerzen-Tätowierung; der [[Princeps Orpheon von Lutaxa|Princeps]] zahlt 2.500 Gold und quartiert die Gruppe im [[Pandocheon Cirulalile]] ein.
 
 ## Aktive Fäden
 
 Die heißen Fäden werden in [[fäden/_index|Fäden-Übersicht]] und [[hot|Aktueller Kontext (Hot Cache)]] geführt:
 
-- [[Belagerung von Rhusion]]
+- [[Belagerung von Rhusion]] (Abzug angekündigt)
+- [[Aorathos]]
 - [[Murmel mit dem Drachenauge]]
 - [[Die Boss hinter den Helfern]]
 - [[Krieg am Himmel]]
@@ -60,7 +64,7 @@ Die heißen Fäden werden in [[fäden/_index|Fäden-Übersicht]] und [[hot|Aktue
 
 ## Geographie
 
-- [[Rhusion]] — Hafenstadt des [[Zamathisches Imperium|Zamathischen Imperiums]], bei Abreise der Gruppe von Ork-Heeren ([[Khûrkan Agravak|Hrem]]) belagert; bei der Rückkehr (Session 25) zusätzlich mit Hafenblockade.
+- [[Rhusion]] — Hafenstadt des [[Zamathisches Imperium|Zamathischen Imperiums]], bei Abreise der Gruppe von Ork-Heeren ([[Khûrkan Agravak|Hrem]]) belagert; bei der Rückkehr (Session 25) zusätzlich mit Hafenblockade; in Session 26 kündigt [[Khûr Mundzuk]] den Abzug an. Die Gruppe wohnt im [[Pandocheon Cirulalile]].
 - [[Cestus]] — Reiseschiff der Gruppe unter der [[Kapitänin der Cestus]].
 - [[Zarat]] — Dschungel- und Quarantäne-Insel mit [[Leitwacht]] ([[Calderion]]), dem [[Dybbuk-Nest]] und der [[Tickbalang-Höhle]].
 - Siehe [[orte/_index|Orte-Übersicht]] und [[Welt & Hintergrund]].
@@ -71,4 +75,4 @@ Häuser, Kabalen und Institutionen — siehe [[fraktionen/_index|Fraktionen-Übe
 
 ## Letzte Session
 
-Aktuellster Stand: [[Session 25 - 18.11.2026]]. Das vollständige Session-Log liegt in [[sessions/_index|Sessions-Übersicht]] und [[log|Vorgangs-Protokoll]].
+Aktuellster Stand: [[Session 26 - 09.12.2026]]. Das vollständige Session-Log liegt in [[sessions/_index|Sessions-Übersicht]] und [[log|Vorgangs-Protokoll]].

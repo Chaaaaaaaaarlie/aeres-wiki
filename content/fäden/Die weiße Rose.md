@@ -2,7 +2,7 @@
 type: faden
 title: "Die weiße Rose"
 created: 2026-11-04
-updated: 2026-11-04
+updated: 2026-12-09
 tags: [faden, viri, vision, traum, ilmater, zarat, warnung, offen]
 status: open
 priorität: hoch
@@ -57,3 +57,7 @@ Am selben Morgen trifft ein Brief des Priesters von Zarat (vermutlich [[Calderio
 - [[Der Dybbuk]]
 - [[Dybbuk-Nest]]
 - [[Session 24 - 04.11.2026]]
+
+## Session 26 — Misstrauen gegenüber Aorathos
+
+Nach der Begegnung mit [[Aorathos]] sagt [[Viri]] in der Kutsche, man solle nicht einfach vertrauen, hebt ihren Mantel und blickt für sich auf die weiße Rose. (Quelle: [[Session 26 - 09.12.2026]])

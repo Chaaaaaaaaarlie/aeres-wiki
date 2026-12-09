@@ -2,7 +2,7 @@
 type: entity
 title: "Harkas"
 created: 2026-05-12
-updated: 2026-05-12
+updated: 2026-12-09
 tags: [nsc, gefaehrlich, sokar-bruder]
 ---
 
@@ -71,3 +71,12 @@ In [[Session 11 - 03.06.2026]] kämpft Harkas an vorderster Front:
 - [[Khûrkan Agravak]]
 - [[Session 11 - 03.06.2026]]
 - [[Zarat]]
+
+## Session 26 — Im Zelt seines Vaters
+
+- Rugir schickt ihm per Eule einen Brief; ob er ankam, bleibt offen.
+- Steht in Kriegsrüstung an der Seite seines Vaters [[Khûr Mundzuk]] und flüstert ihm bei Zions Vorstellung etwas zu.
+- Ergreift zur Frau mit der Glatze das Wort: Sie habe ihre Spuren gut verwischt, womöglich mit Hilfe aus der Stadt — dabei blickt er den Princeps an.
+- Wird vom Vater aus der engen Beratung ausgeschlossen, ringt um Fassung und stürmt wütend aus dem Zelt; Zion erkennt, dass ihn der Ausschluss kränkt.
+
+(Quelle: [[Session 26 - 09.12.2026]])

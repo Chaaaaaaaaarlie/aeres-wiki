@@ -2,7 +2,7 @@
 type: entity
 title: "Aspasia Cortiso"
 created: 2026-05-12
-updated: 2026-05-12
+updated: 2026-12-09
 tags: [nsc, verbündet, haus-cortiso]
 ---
 
@@ -40,3 +40,13 @@ Bei der Rückkehr der Gruppe ([[Session 11 - 03.06.2026]]) ist das Anwesen ([[Ha
 - [[Sir Aschefall]]
 - [[Princeps Orpheon von Lutaxa]]
 - [[Session 11 - 03.06.2026]]
+
+## Session 26 — Trauer und Tätowierungen
+
+- Erscheint in schwarzem Schleier bei der Verhandlung im Heerlager und fragt nach den Briefen.
+- Freut sich im Wartezelt über die Rückkehr der Gruppe; erhielt nur **einen** von Rugirs zwei Briefen. Fragt, ob der Mörder gelitten habe: *„Wir sind auf das Messer wütend, aber nicht auf die Hand, die es geführt hat."*
+- Beschreibt Sokars Tätowierungen (Anker, Totenkopf mit Dolchen, Kerzen im Dreieck mit dolchförmigen Strahlen) und skizziert das Kerzen-Tattoo; *„Ich vermisse ihn."*
+- Streitet mit ihrem Vater [[Severian Cortiso]], der sie vor der Heirat gewarnt hatte.
+- Kann der Gruppe ihre Waffen nicht beschaffen: Die Truppen seien weder ihre noch Sokars.
+
+(Quelle: [[Session 26 - 09.12.2026]])

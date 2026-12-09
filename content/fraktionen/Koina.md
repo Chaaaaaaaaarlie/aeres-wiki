@@ -2,7 +2,7 @@
 type: entity
 title: "Koina"
 created: 2026-05-12
-updated: 2026-11-08
+updated: 2026-12-09
 tags: [aeres, politik, koina, stadtstaatenbund, weltkompendium]
 status: aktiv
 entity_type: nation
@@ -58,3 +58,7 @@ Die Städte — man spricht von den **„tausend Städten der Koina“** — unt
 * [[Sonn Faern]]
 * [[Geld und Währungen]]
 * [[Aeres - Die Welt der schadhaften Mythen]]
+
+## Session 26
+
+Der [[Princeps Orpheon von Lutaxa|Princeps]] von Rhusion beruft sich gegenüber [[Khûr Mundzuk]] auf das **Ultimatum des Synhedrions**. Der Khûr droht, falls der Princeps eine Hand im Mord hatte, würden ihn „alle Truppen des Synhedrions" nicht aufhalten. Laut Princeps hat die Gruppe einen Krieg zwischen Koina und [[Khûrkan Agravak]] verhindert. (Quelle: [[Session 26 - 09.12.2026]])

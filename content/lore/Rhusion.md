@@ -2,7 +2,7 @@
 type: domain
 title: "Rhusion"
 created: 2026-05-12
-updated: 2026-11-18
+updated: 2026-12-09
 tags: [welt, freie-stadt, schauplatz]
 ---
 
@@ -68,3 +68,12 @@ Zuständig für offizielle Ausweisdokumente. Für Nicht-Bürger: Antrag stellen,
 ## Session 25 — Belagert und blockiert
 
 In der Nacht der Rückkehr sieht [[Elysia|Lyssa]] von der [[Cestus]] aus Rhusion am Horizont, umringt von tausenden kleinen Lichtern des **Belagerungsheers** vor den Toren — und eine **Blockade des Hafens**. [[Rugir]] will die Bibliothek der Stadt nutzen, um die infernalischen Schriften aus der [[Tickbalang-Höhle]] zu entschlüsseln. (Siehe [[Belagerung von Rhusion]]; Quelle: [[Session 25 - 18.11.2026]])
+
+## Session 26 — Gerettet
+
+- Orkische Kriegsgaleeren blockieren den Hafen; das Heer des [[Khûrkan Agravak]] steht vor der Stadt. Nach der Verhandlung kündigt [[Khûr Mundzuk]] den Abzug an.
+- Skyline: große marmorfarbene Gebäude und ein Berg mit weiteren Tempelgebäuden.
+- Die Nachricht verbreitet sich über Bäcker, Schmiede und Wachen; Bürger schlagen auf Töpfe, nachts gibt es Feuerwerk. Die Kutschen fahren durch das Valeriansviertel.
+- Die Gruppe wohnt fünf Tage im [[Pandocheon Cirulalile]].
+
+(Quelle: [[Session 26 - 09.12.2026]])

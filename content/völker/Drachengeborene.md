@@ -2,7 +2,7 @@
 type: entity
 title: "Drachengeborene"
 created: 2026-11-08
-updated: 2026-11-18
+updated: 2026-12-09
 tags: [aeres, weltkompendium, volk, drachengeboren, ioth-djerad]
 status: aktiv
 entity_type: people
@@ -73,3 +73,7 @@ Im Krieg gegen die Drachengeborenen von Ioth Djerad wurden einst die großen St�
 ## Session 25 — Kundschafter eines Drachen
 
 Im Drachenbuch [[Mein Leben als Mensch]], das [[Sir Aschefall]] in [[Session 25 - 18.11.2026]] vorliest, schreibt ein Drache, er **sende Drachengeborene aus, die im Verborgenen Informationen** über die Menschen sammeln sollen. [[Zion]] schlägt daraufhin vor, bei Drachengeborenen künftig vorsichtig zu sein — Aschefall ausgenommen. (Quelle: [[Session 25 - 18.11.2026]])
+
+## Session 26
+
+[[Khûr Mundzuk]] bezeichnet [[Sir Aschefall]] als „den Drachengeborenen". (Quelle: [[Session 26 - 09.12.2026]])

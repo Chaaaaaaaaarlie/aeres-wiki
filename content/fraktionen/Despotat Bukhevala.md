@@ -2,7 +2,7 @@
 type: entity
 title: "Despotat Bukhevala"
 created: 2026-11-08
-updated: 2026-11-18
+updated: 2026-12-09
 tags: [aeres, weltkompendium, fraktion, nation, bukhevala, seemacht]
 status: aktiv
 entity_type: nation
@@ -52,3 +52,7 @@ Eine Folge des Exodus ist ein **grassierender Rassismus gegenüber Orks**, der b
 In [[Session 25 - 18.11.2026]] verfolgen zwei gerüderte Kriegsschiffe die [[Cestus]] auf der Rückfahrt von [[Zarat]]. Der Spielleiter nennt sie „Dromonen des Disputats" (so transkribiert); gemeint ist vermutlich das Despotat, unter dessen Schirmherrschaft Zarat steht und das die Kranken auf der Insel halten muss (siehe [[Session 24 - 04.11.2026]]). Laut Spielleiter überlebt man eine Verfolgung durch zwei solche Dromonen normalerweise nicht; ihr Auftauchen ist meist das Letzte, was man vor einer Enterung sieht. Die Gruppe versenkt beide, die Schiffbrüchigen ziehen den Tod einem Pestschiff vor. Lyssa fragt sich vorher, ob man sich wirklich „mit einem anderen Königreich anlegen" müsse. (Quelle: [[Session 25 - 18.11.2026]])
 
 > [!warning] Unsicher: Die Zuordnung „Disputat" → Despotat ist eine Deutung des Transkripts und im Spiel nicht ausdrücklich bestätigt.
+
+## Session 26 — Verdacht des Khûr
+
+Auf [[Rugir]]s Frage, wem ein Krieg zwischen Koina und Khûrkan Agravak nütze, ruft [[Khûr Mundzuk]]: *„Das Despotat natürlich!"* [[Aorathos]] mahnt, nicht voreilig zu schließen, dass der Schuldige „auf dem basaltfarbenen Thron" sitze. Der Khûr will es herausfinden und dann die Städte des Despotats in Flammen setzen. (Quelle: [[Session 26 - 09.12.2026]])

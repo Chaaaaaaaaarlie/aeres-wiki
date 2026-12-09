@@ -2,7 +2,7 @@
 type: concept
 title: "Die Boss hinter den Helfern"
 created: 2026-05-12
-updated: 2026-10-28
+updated: 2026-12-09
 tags: [offen-faden, rhusion, assassine, rakshasa]
 status: aufgelöst – Boss tot (Session 11), Hintermacht offen
 ---
@@ -60,3 +60,10 @@ Passend dazu zeigt auch die katzenhafte Gestalt aus [[Zion]]s Albträumen in der
 - [[Zions Hunger]]
 - [[Wo versteckt sich der Assassine]]
 
+## Session 26 — „Wem nützt es?"
+
+- [[Harkas]] berichtet, die Frau mit der Glatze ([[Unbekannte Frau]]) habe ihre Spuren sehr gut verwischt; womöglich hatte sie Hilfe — auch **aus den Stadtmauern selbst**. Dabei blickt er den [[Princeps Orpheon von Lutaxa|Princeps]] an. Die Sache scheine von langer Hand geplant.
+- [[Rugir]] erklärt dem [[Khûr Mundzuk|Khûr]], der Rakshasa sei nur ein Diener gewesen; sein Herr habe den Krieg zwischen [[Koina]] und [[Khûrkan Agravak]] gewollt. [[Aorathos]] widerspricht, Unholde könnten auch selbst Macht ausüben, räumt aber ein, ein solcher Krieg wäre schrecklich gewesen. Der Khûr verdächtigt sofort das [[Despotat Bukhevala|Despotat]]; Aorathos mahnt zur Vorsicht.
+- [[Aspasia Cortiso]]: *„Wir sind auf das Messer wütend, aber nicht auf die Hand, die es geführt hat."* Sie fragt, was für eine Macht über einen Unhold gebieten könne.
+
+(Quelle: [[Session 26 - 09.12.2026]])

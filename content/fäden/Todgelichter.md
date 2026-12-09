@@ -2,7 +2,7 @@
 type: concept
 title: "Todgelichter"
 created: 2026-10-14
-updated: 2026-10-28
+updated: 2026-12-09
 tags: [hinweis, ritual, nekromantie, teufel-daemon, gegenstand]
 status: offen
 ---
@@ -49,3 +49,12 @@ In [[Session 23 - 28.10.2026]] löscht [[Rugir]] eine der Kerzen per Mage Hand, 
 - [[Viri]]
 - [[Session 22 - 14.10.2026]]
 - [[Session 23 - 28.10.2026]]
+
+## Session 26 — Beweisstück vor dem Khûr
+
+[[Viri]] lässt die mitgenommene Kerze per *Magierhand* vor [[Khûr Mundzuk]] schweben, damit niemand sie berührt; [[Rugir]] erklärt unter *Zone der Wahrheit*, sie sei aus dem Fett von auf einem entweihten Altar Getöteten gemacht. Der unbekannte Mensch [[Aorathos]] starrt auf die Kerze und erklärt: verdorbene, auf **Nekromantie** beruhende Magie für sehr hochmagische Rituale; man munkle, die [[Weisen von Sakardûn]] kennten sich damit aus und könnten sie selbst herstellen — ob nur sie, wisse er nicht. Ihre Herstellung sei mit großem Elend verbunden; sie sollten vernichtet werden. Auf Befehl des Khûr bleibt die Kerze **im Zelt zurück**; die Gruppe besitzt damit keine mehr (sechs liegen noch im Altarraum der [[Tickbalang-Höhle]]).
+
+(Quelle: [[Session 26 - 09.12.2026]])
+
+- [ ] Was geschieht mit der Kerze im Zelt des Khûr — und warum interessiert sich Aorathos so dafür?
+- [ ] Besteht eine Verbindung zu den Weisen von Sakardûn?

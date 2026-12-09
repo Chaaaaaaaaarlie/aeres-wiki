@@ -2,7 +2,7 @@
 type: entity
 title: "Kapitänin der Cestus"
 created: 2026-06-04
-updated: 2026-11-18
+updated: 2026-12-09
 tags: [nsc, hafen, schiff]
 status: aktiv – Name unbekannt
 ---
@@ -50,3 +50,7 @@ Als die Gruppe mit dem [[Nautilus-Bioschiff|Nautilus-Bioschiff]] bei der Cestus 
 ## Session 25 — Argwohn nach der Seeschlacht
 
 Nachdem die Gruppe zwei verfolgende Dromonen versenkt hat und die Schiffbrüchigen lieber ertrinken, als ein mutmaßliches Pestschiff zu betreten, sieht die Kapitänin die Gruppe mit Argwohn an. Auf Lyssas Beteuerung, niemand sei krank, wägt sie ab — rund 30 Leben hängen an ihrer Entscheidung — und antwortet: *„Euer Wort in Lathanders Ohr. Aber denkt ihr wirklich, diese Insel existiert, wenn Magie das, was dort grassiert, einfach heilen könnte?"* Abenteurer seien nicht für Vorsicht bekannt, doch nun sei es ohnehin zu spät; künftig müsse die Gruppe es „denen" erklären. Ohne die beiden Magier an Bord wäre die Schlacht anders verlaufen. Sie zieht sich kopfschüttelnd in ihre Kajüte zurück; die Crew zählt die Tage, bis sie die Gruppe los ist. (Quelle: [[Session 25 - 18.11.2026]])
+
+## Session 26 — Erfahrung mit Blockaden
+
+Als drei orkische Dromonen die Cestus einkesseln, schickt sie den Tortle mit einer Flüstertüte vor („es klappt doch immer wieder, ihn vorzuschicken") und zieht sich in ihre Kabine zurück. [[Zion]] erkennt, dass es nicht ihr erster Tanz mit solchen Schiffen ist — belagerte Städte eignen sich für gewinnbringende Fracht. (Quelle: [[Session 26 - 09.12.2026]])

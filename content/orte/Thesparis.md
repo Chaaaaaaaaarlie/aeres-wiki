@@ -2,7 +2,7 @@
 type: entity
 title: "Thesparis"
 created: 2026-11-08
-updated: 2026-11-18
+updated: 2026-12-09
 tags: [aeres, weltkompendium, kontinent, thesparis, geographie]
 status: aktiv
 entity_type: place
@@ -79,3 +79,7 @@ Das Kompendium [[Aeres - Die Welt der schadhaften Mythen]] versteht sich als Weg
 ## Session 25
 
 In [[Session 25 - 18.11.2026]] begegnet die Gruppe auf See einem Riesen; [[Rugir]] verortet Riesen vor allem im nördlichsten Teil von Thesparis und im Bleichen Tod (siehe [[Nördliches Thesparis]], [[Clan der Riesen]]). (Quelle: [[Session 25 - 18.11.2026]])
+
+## Session 26
+
+Der Princeps verwahrt seine Spirituosen in einer Halbkugel-Darstellung von Thesparis. [[Aorathos]] meint, ein Rakshasa stamme nicht zwangsläufig aus dem Süden von Thesparis. (Quelle: [[Session 26 - 09.12.2026]])

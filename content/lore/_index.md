@@ -2,7 +2,7 @@
 type: meta
 title: "Lore-Übersicht"
 created: 2026-05-12
-updated: 2026-11-18
+updated: 2026-12-09
 tags:
   - meta/index
   - domain/lore
@@ -29,4 +29,4 @@ Welt-Hintergrund, Geschichte, Religions-Überblicke und große Konzepte, die sic
 
 ## Stadt-Übersichten
 
-- [[Rhusion]] — in Session 25 belagert und mit Hafenblockade gesichtet
+- [[Rhusion]] — in Session 25 belagert und blockiert; in Session 26 durch die Verhandlung mit dem Khûr gerettet
