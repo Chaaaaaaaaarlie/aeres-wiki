@@ -100,7 +100,7 @@ Zions Schwert spricht zu ihm: *„Mit dir rede ich nicht. Sie waren überhaupt n
 
 Die Kutsche bringt die Gruppe ins **[[Pandocheon Cirulalile]]** — benannt nach der Halblingsgöttin der Freundschaft, Gastfreundschaft und des Vertrauens (Religion, Viri mit natürlicher 20). Unterwegs schlagen Bürger mit Töpfen und verbreiten die Nachricht; zuerst wussten es die Bäcker und Schmiede. Eine halborkische Wirtin empfängt die Gruppe, Halblinge tragen das Gepäck, alle Kosten trägt der Princeps. Die Zimmer sind palastartig: Baldachin, Wanne, Obst, parfümiertes Wasser, Räucherkräuter.
 
-Viri fragt nach einem Ort zum Beten; die Wirtin verweist auf das [[Hospiz St. Haramador]] eine halbe Stunde entfernt. Viri betet in ihrem Zimmer zu [[Ilmater]] und spürt das Gefühl, Gutes getan zu haben und gesehen zu werden. Rugir schreibt in seinem Zimmer Briefe (auf Papier ohne das Monogramm des Hauses) und will am nächsten Tag einen Laden suchen, in dem man Zauberrollen kopieren kann.
+Viri fragt nach einem Ort zum Beten; die Wirtin verweist auf das [[Hospiz St. Haramador]] eine halbe Stunde entfernt. Viri betet in ihrem Zimmer zu [[Ilmater]] und spürt das Gefühl, Gutes getan zu haben und gesehen zu werden. Rugir schreibt in seinem Zimmer Briefe (auf Papier ohne das Monogramm des Hauses; Wortlaut siehe [[Rugirs Briefe - Session 26 - 09.12.2026]]) und will am nächsten Tag einen Laden suchen, in dem man Zauberrollen kopieren kann.
 
 Unten wird gefeiert: Zion tanzt, macht Komplimente und gerät an einen Tiefling, der „die Helden" sucht; Aschefall baut aus betrunkenen Halblingen eine Pyramide, die wie ein Jenga-Turm zusammenfällt. Lyssa trinkt Fruchtsaft aus dem Weinglas und wacht über die beiden; Zions „Lysa!"-Rufe und seine Forderung nach der „umgedrehten Kuh" beantwortet sie mit einer Pusteblume, deren Samen sie ihm ins Gesicht bläst. Rugir beobachtet die Gäste und hört einen Elfen gegenüber der Wirtin das Wort **„Petrasileia"** ([[Petrasileia]]) erwähnen. Lyssa und Viri bringen Zion ins Bett und **schließen Zion und Aschefall in ihre Zimmer ein**. Von fern sind Feuerwerk und Explosionen zu hören.
 
@@ -110,9 +110,16 @@ Zion erwacht durstig, übergibt sich beinahe auf dem Balkon und schält sich aus
 
 ---
 
+### Nachtrag: Rugirs Briefe
+
+Nach der Session reicht Rugirs Spieler die nachts im Pandocheon geschriebenen Briefe ein ([[Rugirs Briefe - Session 26 - 09.12.2026]]):
+
+1. **Gutachten an den Rat der Kuratoren** des [[Alabaster Kuratorium]]s zum Fall Sokar Karioka — Täter (Rakshasa, vorläufig tot), Tatwaffe (Zestar, vermuteter Pakt mit dem Dybbuk-Kult), unbekannter Auftraggeber mit dem Ziel eines Kriegs, [[Todgelichter]], Sokars Tätowierung, [[Aorathos]], Urteil des Khûr. Rugir ersucht um Akten zu Rakshasa, dem [[Ritual der 13 Stiche]] und Aorathos und behält eine Abschrift.
+2. **Privater Brief an seinen Magister**, ausdrücklich **außerhalb des Dienstwegs** und nicht für die Akten: Frage nach dem [[Das Buch aus Khios|Buch aus Khios]] (mit Lyssas Zeichnung) und danach, ob dem Magister je ein Bericht unter Rugirs Namen mit fremdem Wortlaut vorgelegt wurde (siehe [[Verfälschte Berichte unter Rugirs Namen]]).
+
 ## Charakterentwicklungen
 
-- **Rugir:** Schickt die Eule mit dem Brief an Harkas, setzt den offiziellen Weg durch, gibt widerwillig Zauberbuch und Stab ab. Führt unter der *Zone der Wahrheit* die Beweisführung, stellt die Frage „Wem nützt es?" und bringt den Khûr zweimal zum Lachen. Schreibt nachts Briefe und plant, Zauberrollen kopieren zu lassen.
+- **Rugir:** Schickt die Eule mit dem Brief an Harkas, setzt den offiziellen Weg durch, gibt widerwillig Zauberbuch und Stab ab. Führt unter der *Zone der Wahrheit* die Beweisführung, stellt die Frage „Wem nützt es?" und bringt den Khûr zweimal zum Lachen. Schreibt nachts ein Gutachten an das Kuratorium und einen privaten Brief an seinen Magister (siehe [[Rugirs Briefe - Session 26 - 09.12.2026]]) und plant, Zauberrollen kopieren zu lassen.
 - **Zion:** Gibt sein Schwert ab; spricht den Khûr korrekt an und erinnert an seinen Dienst mit Sokar. Sein Schatten zittert vor Angst, als Aorathos spricht. Fragt Aspasia nach Sokars Tätowierungen. Feiert ausgiebig und träumt von gesichtslosen Kindern und einem blinzelnden Mond.
 - **Viri:** Stellt sich als Tempelheilerin aus dem Khûrkan Agravak vor, präsentiert das Todgelicht per *Magierhand* und muss es zurücklassen. Erkennt Aorathos als Hochzeitsgast, misstraut ihm und blickt auf die weiße Rose. Bittet den Princeps um das Buch im Bernsteinauge. Betet in Stille zu Ilmater.
 - **Elysia/Lyssa:** Weckt die Gruppe, stellt sich als Tochter von Khios vor, gibt Rugir *Führung* und wacht beim Fest über Zion und Aschefall; schließt sie mit Viri in ihre Zimmer ein.
@@ -130,6 +137,8 @@ Zion erwacht durstig, übergibt sich beinahe auf dem Balkon und schält sich aus
 | [[Aorathos]] | neu – unbekannter Hochzauberer, war auf der Hochzeit |
 | [[Die weiße Rose]] | berührt – Viri misstraut Aorathos |
 | [[Magische Mordwaffe]] | berührt – Rugir nennt dem Khûr den Schmied Zestar aus Rhusion |
+| [[Das Buch aus Khios]] | neu (Nachtrag) – Rugir fragt seinen Magister privat danach |
+| [[Verfälschte Berichte unter Rugirs Namen]] | neu (Nachtrag) – Rugirs private Frage an den Magister |
 
 ## Nächste Schritte
 
@@ -150,4 +159,5 @@ Zion erwacht durstig, übergibt sich beinahe auf dem Balkon und schält sich aus
 - [[Orks & Halborks]] · [[Halblinge]] · [[Tieflinge]] · [[Goliath]] · [[Elfen]] · [[Menschen]] · [[Drachengeborene]]
 - [[Viri]] · [[Elysia]] · [[Rugir]] · [[Sir Aschefall]] · [[Zion]]
 - Quelle: [[Transcript - Session 26 - 09.12.2026]]
+- Handout: [[Rugirs Briefe - Session 26 - 09.12.2026]] — Rugirs Gutachten an das Kuratorium und sein privater Brief an den Magister
 - [[Session 25 - 18.11.2026]]

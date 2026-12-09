@@ -77,3 +77,7 @@ In der Nacht der Rückkehr sieht [[Elysia|Lyssa]] von der [[Cestus]] aus Rhusion
 - Die Gruppe wohnt fünf Tage im [[Pandocheon Cirulalile]].
 
 (Quelle: [[Session 26 - 09.12.2026]])
+
+## Nach Session 26 — Rugirs Briefe aus dem Pandocheon
+
+[[Rugir]] schreibt im [[Pandocheon Cirulalile]] sein Gutachten an das [[Alabaster Kuratorium]] und einen privaten Brief an seinen Magister. Darin: Die Mordklinge stammt vom Schmied **Zestar aus Rhusion**; der Auftraggeber des Mordes wollte einen Krieg zwischen dem [[Khûrkan Agravak]] und Rhusion. (Quelle: [[Rugirs Briefe - Session 26 - 09.12.2026]])

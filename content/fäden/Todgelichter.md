@@ -58,3 +58,9 @@ In [[Session 23 - 28.10.2026]] löscht [[Rugir]] eine der Kerzen per Mage Hand, 
 
 - [ ] Was geschieht mit der Kerze im Zelt des Khûr — und warum interessiert sich Aorathos so dafür?
 - [ ] Besteht eine Verbindung zu den Weisen von Sakardûn?
+
+## Nach Session 26 — Prüfauftrag an das Kuratorium
+
+In seinem Gutachten an das [[Alabaster Kuratorium]] beschreibt [[Rugir]] den Ritualaufbau mit sieben Todgelichtern und bittet, Aorathos' Behauptung über die [[Weisen von Sakardûn]] anhand der Bestände des Kuratoriums zu prüfen. (Quelle: [[Rugirs Briefe - Session 26 - 09.12.2026]])
+
+- [ ] Bestätigen die Akten des Kuratoriums die Verbindung zu Sakardûn?

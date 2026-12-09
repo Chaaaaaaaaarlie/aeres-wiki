@@ -21,8 +21,8 @@ Offene Rätsel, Handlungsfäden, Hinweise und ungeklärte Fragen. Jede Seite hat
 - [[Zions Hunger]] *(Session 26: Schatten zittert vor Aorathos, Traum von gesichtslosen Kindern; Session 25: „Miss Mieze“ trennte Zion und seine Schwester, nimmt sich einen „Teil der Abmachung“; Session 24: das Schwert saugt Flüssigkeit auf; Session 23: Schwert fordernd, Katze zeigt Angst)*
 - [[Ventus]] *(Session 25: Lyssa ruft ihn, als „zwei Wogen“ in ihr ringen; Session 23: Elysia offenbart, dass er buchstäblich in ihr wohnt und mit ihr wahrnimmt)*
 - [[Die Boss hinter den Helfern]] *(Session 26: Khûr verdächtigt das Despotat, Harkas vermutet Hilfe aus der Stadt; Session 23: der Rakshasa „kann nicht getötet werden" und kehrt zurück)*
-- [[Todgelichter]] *(Session 26: laut Aorathos nekromantisch, Weisen von Sakardûn; Kerze beim Khûr zurückgelassen; Session 23: Vision wirkt auch über Mage Hand; eine Kerze als Beweis mitgenommen)*
-- [[Ritual der 13 Stiche]] *(Session 26: Sokars Kerzen-Tätowierung im Dreieck, Briefe bei Aorathos; Session 25: Geheimschrift ist doppelt verschlüsseltes Infernalisch; Session 22: Altar, Blutbecken und Todgelichter)*
+- [[Todgelichter]] *(nach Session 26: Rugir lässt Sakardûn-Behauptung vom Kuratorium prüfen; Session 26: laut Aorathos nekromantisch, Weisen von Sakardûn; Kerze beim Khûr zurückgelassen; Session 23: Vision wirkt auch über Mage Hand; eine Kerze als Beweis mitgenommen)*
+- [[Ritual der 13 Stiche]] *(nach Session 26: Aktenersuchen ans Kuratorium; Session 26: Sokars Kerzen-Tätowierung im Dreieck, Briefe bei Aorathos; Session 25: Geheimschrift ist doppelt verschlüsseltes Infernalisch; Session 22: Altar, Blutbecken und Todgelichter)*
 - [[Die Dunkelheit der Tickbalang-Höhle]] *(Session 24: laut Brief aus Zarat verschwunden)*
 - [[Dolorion]] *(neu/akut, Session 20: der gefallene Engel tritt Viri direkt gegenüber)*
 - [[Mumifiziertes Herz]] *(identifiziert, Session 25: Herz der Vettel Großmutter Zarda, Resistenz gegen nekrotischen Schaden)*
@@ -47,6 +47,8 @@ Offene Rätsel, Handlungsfäden, Hinweise und ungeklärte Fragen. Jede Seite hat
 
 ## Offene Fäden
 
+- [[Das Buch aus Khios]] *(neu, nach Session 26: Rugir fragt seinen Magister privat danach)*
+- [[Verfälschte Berichte unter Rugirs Namen]] *(neu, nach Session 26: Rugirs private Frage an den Magister)*
 - [[Die Lagerhäuser]]
 - [[Artefakte aus dem Arbeitszimmer]] *(neu, Session 25: Sammelseite der identifizierten Funde — Halsberge, Engelsfeder, Tafel von Orion, Pergament)*
 - [[Spiegel zum inneren Ich]] *(neu, Session 25: Kristallkugel zeigt die eigenen Erinnerungen)*

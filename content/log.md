@@ -22,6 +22,17 @@ Format:
 
 ---
 
+## [2026-12-09] ingest | Rugirs Briefe nach Session 26
+
+- Quelle: `.raw/assets/Rugirs Briefe - Session 26 - 09.12.2026.md` (Spieler-Handout, In-Character)
+- Zusammenfassung: [[Rugirs Briefe - Session 26 - 09.12.2026]]
+- Erstellte Seiten: [[Rugirs Briefe - Session 26 - 09.12.2026]], [[Das Buch aus Khios]], [[Verfälschte Berichte unter Rugirs Namen]]
+- Aktualisierte Seiten: [[Session 26 - 09.12.2026]], [[Rugir]], [[Alabaster Kuratorium]], [[Rakshasa]], [[Weisen von Sakardûn]], [[Khûrkan Agravak]], [[Rhusion]], [[Khios]], [[Aorathos]], [[Ritual der 13 Stiche]], [[Todgelichter]], [[Krieg am Himmel]], [[Rugirs wahrer Name]], [[Magische Mordwaffe]], [[Die Boss hinter den Helfern]], [[Offene Fäden]], `fäden/_index.md`, `quellen/_index.md`, `index.md`, `hot.md`, `log.md`
+- Kernerkenntnis: Rugir meldet dem Rat der Kuratoren offiziell den Stand im Fall Sokar Karioka und ersucht um Akten zu Rakshasa, dem Ritual der 13 Stiche und Aorathos (Abschrift behalten); privat und außerhalb des Dienstwegs fragt er seinen Magister nach dem Buch aus Khios und ob je ein Bericht unter seinem Namen mit fremdem Wortlaut vorgelegt wurde.
+- Anmerkung Datenqualität: Briefe geben Rugirs Sicht wieder, keine SL-Aussage. Kleine Abweichungen zur Session (Aorathos „nahm die Schriften an sich", Sakardûn-Zuschreibung fester formuliert, Belagerung als „aufgehoben" statt angekündigt) auf der Quellenseite vermerkt. Name des Magisters nicht genannt. `.raw/` unverändert.
+
+---
+
 ## [2026-12-09] transkript | Session 26 - Im Zelt des Khûr: Beweise, Abzug und die Helden von Rhusion
 
 - Quelle: Craig-Audio `craig-x7gxIioFrnof-Z9LFVKt9uGAp8G0.flac.zip`, WhisperX `large-v3`, 2804 Segmente, ca. 3h 18min, 6 Korrekturen; Rohtranskript unter `.raw/session-transcripts/Session 26 - 09.12.2026.md`

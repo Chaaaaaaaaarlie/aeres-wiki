@@ -51,3 +51,7 @@ Man sagt, selbst die Ruinen in der zerklüfteten Landschaft von Khios seien **ä
 ## Session 26
 
 [[Elysia]] stellt sich dem [[Khûr Mundzuk|Khûr]] als „Elysia Tyrachim, Tochter von Khios" vor. (Quelle: [[Session 26 - 09.12.2026]])
+
+## Nach Session 26 — Das Buch aus Khios
+
+[[Rugir]] fragt seinen Magister in einem privaten Brief nach dem alten Lederbuch aus Khios (Himmelsschiffe mit Tentakeln, Drachen mit Reitern — vermutlich [[Gith]] —, ein dritter Schiffstyp „nicht von dieser Welt"), legt Lyssas Zeichnung bei und vermutet einen Bezug zum [[Der Große Kataklysmus|Kataklysmus]]. Siehe [[Das Buch aus Khios]]. (Quelle: [[Rugirs Briefe - Session 26 - 09.12.2026]])

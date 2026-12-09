@@ -67,3 +67,7 @@ Passend dazu zeigt auch die katzenhafte Gestalt aus [[Zion]]s Albträumen in der
 - [[Aspasia Cortiso]]: *„Wir sind auf das Messer wütend, aber nicht auf die Hand, die es geführt hat."* Sie fragt, was für eine Macht über einen Unhold gebieten könne.
 
 (Quelle: [[Session 26 - 09.12.2026]])
+
+## Nach Session 26 — Rugirs offizielle Einschätzung
+
+[[Rugir]] meldet dem [[Alabaster Kuratorium]]: Der Auftraggeber ist unbekannt, der Rakshasa war nur Werkzeug; Ziel war erkennbar ein Krieg zwischen dem [[Khûrkan Agravak]] und [[Rhusion]]. Den Verdacht des Khûr gegen das Despotat erwähnt er im Gutachten nicht. (Quelle: [[Rugirs Briefe - Session 26 - 09.12.2026]])

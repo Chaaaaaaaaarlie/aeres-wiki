@@ -63,3 +63,7 @@ Die Gruppe tötet in [[Session 22 - 14.10.2026]] den [[Rakshasa-Assassine|Raksha
 ## Session 26 — Vor dem Khûr
 
 [[Rugir]] berichtet [[Khûr Mundzuk]] unter *Zone der Wahrheit*, die Giftklinge, mit der Sokar getötet wurde, stamme vom Schmied **Zestar aus Rhusion**. Die Miene des Khûr verfinstert sich: *„Der Dolch stammt also aus Rhusion."* (Quelle: [[Session 26 - 09.12.2026]])
+
+## Nach Session 26 — Rugirs Vermutung
+
+In seinem Gutachten an das [[Alabaster Kuratorium]] hält [[Rugir]] fest, die Giftklinge von Zestar gleiche den schwarzen Klingen des [[Der Dybbuk|Dybbuk]]-Kults auf Zarat, und **vermutet einen gemeinsamen Pakt**. Das ist Rugirs Hypothese, nicht bestätigt. (Quelle: [[Rugirs Briefe - Session 26 - 09.12.2026]])

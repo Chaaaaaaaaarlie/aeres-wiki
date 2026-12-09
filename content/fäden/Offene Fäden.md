@@ -66,3 +66,12 @@ Priorisierte offene Handlungsstränge:
 - [ ] Fünf Tage als Gäste im [[Pandocheon Cirulalile]].
 
 (Quelle: [[Session 26 - 09.12.2026]])
+
+## Nach Session 26 — Rugirs Briefe
+
+- [ ] Antwort des [[Alabaster Kuratorium]]s auf Rugirs Gutachten und Aktenersuchen (Rakshasa-Vernichtung, [[Ritual der 13 Stiche]], [[Aorathos]]).
+- [ ] [[Todgelichter]]: Prüfung der Sakardûn-Behauptung durch das Kuratorium.
+- [ ] [[Das Buch aus Khios]]: Antwort des Magisters auf den privaten Brief.
+- [ ] [[Verfälschte Berichte unter Rugirs Namen]]: Kam dem Magister je ein Bericht unter Rugirs Namen fremd vor?
+
+(Quelle: [[Rugirs Briefe - Session 26 - 09.12.2026]])

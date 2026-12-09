@@ -116,3 +116,9 @@ In [[Session 25 - 18.11.2026]] setzt sich [[Rugir]] auf der Rückfahrt an die ve
 
 - [ ] Hängt Sokars Kerzen-Tätowierung mit dem Ritual zusammen?
 - [ ] Bekommt die Gruppe die Briefe oder ihren Inhalt je zurück?
+
+## Nach Session 26 — Prüfauftrag an das Kuratorium
+
+[[Rugir]] meldet Sokars Tätowierung (Kerzen in einem Dreieck mit dolchförmigen Strahlen) in seinem Gutachten an das [[Alabaster Kuratorium]] — ein Bezug zum Ritual der 13 Stiche sei zu prüfen — und ersucht um **Akten zum Ritual der 13 Stiche**. Die verschlüsselten Schriften hat laut Rugir [[Aorathos]] zur Entzifferung an sich genommen. (Quelle: [[Rugirs Briefe - Session 26 - 09.12.2026]])
+
+- [ ] Liefert das Kuratorium Akten zum Ritual?

@@ -21,7 +21,7 @@ Vollständiger Katalog aller Wiki-Seiten. Für einzelne Kategorien sind die Dom�
 - [[völker/_index|Völker-Übersicht]] — Völker von Thesparis (20 Seiten)
 - [[gottheiten/_index|Gottheiten-Übersicht]] — Götter & Engel (17 Seiten)
 - [[lore/_index|Lore-Übersicht]] — Welt-Hintergrund (11 Seiten)
-- [[fäden/_index|Fäden-Übersicht]] — offene Handlungsfäden & Hinweise (40 Seiten inkl. Rollups)
+- [[fäden/_index|Fäden-Übersicht]] — offene Handlungsfäden & Hinweise (42 Seiten inkl. Rollups)
 - [[sessions/_index|Sessions-Übersicht]] — Session-Recaps (26 Seiten)
 
 ## Figuren
@@ -82,7 +82,7 @@ Vollständiger Katalog aller Wiki-Seiten. Für einzelne Kategorien sind die Dom�
 
 ## Fäden — Hinweise & Offen
 
-- [[Codierpergament]] · [[Die Lagerhäuser]] · [[Eingeritzte Zeichen]] · [[Fall der Offenbarung]] · [[Falsche Identitäten]] · [[Geruchsspuren]] · [[Infernale Bibliotheks-Forschung]] · [[Karamanth]] · [[Magische Mordwaffe]] · [[Mechanischer Vogel]] · [[Mein Leben als Mensch]] · [[Spiegel zum inneren Ich]] · [[Artefakte aus dem Arbeitszimmer]] · [[Rugirs wahrer Name]] · [[Schwarzer Seidenstoff]] · [[Sprechende Kristallkugel]] · [[Verfluchte Driftkugel]] · [[Verfluchte Schuppenrüstung]]
+- [[Codierpergament]] · [[Die Lagerhäuser]] · [[Eingeritzte Zeichen]] · [[Fall der Offenbarung]] · [[Falsche Identitäten]] · [[Geruchsspuren]] · [[Infernale Bibliotheks-Forschung]] · [[Karamanth]] · [[Magische Mordwaffe]] · [[Mechanischer Vogel]] · [[Mein Leben als Mensch]] · [[Spiegel zum inneren Ich]] · [[Artefakte aus dem Arbeitszimmer]] · [[Rugirs wahrer Name]] · [[Verfälschte Berichte unter Rugirs Namen]] · [[Das Buch aus Khios]] · [[Schwarzer Seidenstoff]] · [[Sprechende Kristallkugel]] · [[Verfluchte Driftkugel]] · [[Verfluchte Schuppenrüstung]]
 
 ## Fäden — Abgeschlossen
 
@@ -99,6 +99,7 @@ Vollständiger Katalog aller Wiki-Seiten. Für einzelne Kategorien sind die Dom�
 ## Quellen
 
 - [[Aeres - Die Welt der schadhaften Mythen]] — Weltkompendium (PDF, 88 S.): Reiche, Orden, Völker, Götter von Thesparis
+- [[Rugirs Briefe - Session 26 - 09.12.2026]] — In-Character-Briefe Rugirs (Gutachten an das Kuratorium, privater Brief an den Magister)
 - [[Transcript - Session 26 - 09.12.2026]] — Craig-Audiotranskript, WhisperX large-v3, 2804 Segmente
 - [[Transcript - Session 25 - 18.11.2026]] — Craig-Audiotranskript, WhisperX large-v3, 2423 Segmente
 - [[Transcript - Session 24 - 04.11.2026]] — Craig-Audiotranskript, WhisperX large-v3, 1723 Segmente

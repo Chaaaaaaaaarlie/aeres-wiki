@@ -38,11 +38,16 @@ aliases: ["Aurathos", "Auratus", "der unbekannte Mensch", "Hochzauberer"]
 
 (Quelle: [[Session 26 - 09.12.2026]])
 
+## Nach Session 26 — In Rugirs Gutachten
+
+[[Rugir]] meldet Aorathos dem [[Alabaster Kuratorium]] als „Hochzauberer", der unter den Würdenträgern auf der Hochzeit war und die verschlüsselten infernalischen Schriften des Rakshasa **zur Entzifferung an sich genommen** habe, und ersucht um Akten über ihn. Laut Rugir schreibt Aorathos die Herstellung der Todgelichter den Weisen von Sakardûn zu. (Quelle: [[Rugirs Briefe - Session 26 - 09.12.2026]])
+
 ## Offene Fragen
 
 - [ ] Wer ist Aorathos, wem dient er — und warum fürchtet Zions Schatten ihn?
 - [ ] Was macht er mit den verschlüsselten Briefen?
 - [ ] Warum war er auf der Hochzeit?
+- [ ] Findet das Kuratorium Akten über ihn?
 
 ## Verknüpfungen
 

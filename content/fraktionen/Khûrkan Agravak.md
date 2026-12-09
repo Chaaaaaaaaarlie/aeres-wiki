@@ -84,3 +84,7 @@ Bei der Rückkehr sieht [[Elysia|Lyssa]] das Belagerungsheer vor den Toren [[Rhu
 - [[Viri]] stellt sich als Tempelheilerin aus dem Khûrkan Agravak vor.
 
 (Quelle: [[Session 26 - 09.12.2026]])
+
+## Nach Session 26 — Rugirs Einschätzung
+
+In seinem Gutachten an das [[Alabaster Kuratorium]] bezeichnet [[Rugir]] Sokar als „Prinz der Khûrkan Agravak". Er hält fest, der unbekannte Auftraggeber des Mordes habe erkennbar einen **Krieg zwischen dem Khûrkan Agravak und Rhusion** gewollt, obwohl Sokar ein Bündnis mit der Stadt anstrebte, und meldet, der Khûr habe die Belagerung aufgehoben. (Quelle: [[Rugirs Briefe - Session 26 - 09.12.2026]])

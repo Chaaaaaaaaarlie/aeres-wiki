@@ -72,3 +72,13 @@ Rugir lehnt ab, zu unterschreiben — auch als der Preis das Leben seiner Gefäh
 ## Session 26
 
 [[Rugir]] stellt sich dem [[Khûr Mundzuk|Khûr]] als Mitglied des Alabaster Kuratoriums vor. (Quelle: [[Session 26 - 09.12.2026]])
+
+## Nach Session 26 — Rugirs Gutachten und der private Brief
+
+Quelle: [[Rugirs Briefe - Session 26 - 09.12.2026]]
+
+- **Dienstweg:** Rugir richtet ein Gutachten zum Fall [[Sokar Karioka]] an den **Rat der Kuratoren** und ersucht um Akten zur **endgültigen Vernichtung von [[Rakshasa]]**, zum **[[Ritual der 13 Stiche]]** und zu **[[Aorathos]]**; außerdem bittet er, die Behauptung zu prüfen, die [[Weisen von Sakardûn]] stellten [[Todgelichter]] her. Er behält eine Abschrift.
+- **Außerhalb des Dienstwegs:** Ein privater Brief an Rugirs (namentlich nicht genannten) **Magister**, mit der Bitte, ihn nicht in die Akten aufzunehmen — Frage nach dem [[Das Buch aus Khios|Buch aus Khios]] und danach, ob je ein Bericht unter Rugirs Namen mit fremdem Wortlaut vorgelegt wurde (siehe [[Verfälschte Berichte unter Rugirs Namen]]).
+- Zeigt: Rugir nutzt das Kuratorium als Wissensquelle, traut aber dem eigenen Berichtsweg nicht mehr uneingeschränkt.
+
+- [ ] Wie reagiert der Rat auf das Gutachten und das Aktenersuchen?

@@ -2,7 +2,7 @@
 type: concept
 title: "Rugirs wahrer Name"
 created: 2026-05-12
-updated: 2026-09-16
+updated: 2026-12-09
 tags: [offen, rugir, identität]
 priorität: mittel
 ---
@@ -57,3 +57,7 @@ Dann legt das Wesen einen Finger auf die Schrift, streicht mit der Kralle darüb
 - [ ] Hat die [[Die Dunkelheit der Tickbalang-Höhle|Macht in der Höhle]] den Namen nur benutzt — oder tatsächlich gelöscht?
 - [ ] Wer hat Rugirs Akte im realen Kuratorium manipuliert?
 - [ ] Was sind die „zwei Herzen" in seiner Brust?
+
+## Nach Session 26 — Frage an den Magister
+
+In einem privaten Brief außerhalb des Dienstwegs fragt [[Rugir]] seinen Magister, ob ihm je ein Bericht unter Rugirs Namen mit fremdem Wortlaut vorgelegt wurde — *„Ich frage nicht ohne Grund."* Eigener Faden: [[Verfälschte Berichte unter Rugirs Namen]]. (Quelle: [[Rugirs Briefe - Session 26 - 09.12.2026]])

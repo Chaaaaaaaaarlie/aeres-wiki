@@ -71,3 +71,7 @@ In [[Session 24 - 04.11.2026]] setzt sich Lyssas Vision fort (Quelle: [[Session 
 - [[Der Große Kataklysmus]]
 - [[Session 23 - 28.10.2026]]
 - [[Session 24 - 04.11.2026]]
+
+## Nach Session 26 — Brief an den Magister
+
+[[Rugir]] hat seinen Magister privat nach dem Buch aus Khios gefragt und Lyssas Zeichnung beigelegt; er vermutet einen Bezug zum Kataklysmus. Eigener Faden: [[Das Buch aus Khios]]. (Quelle: [[Rugirs Briefe - Session 26 - 09.12.2026]])
