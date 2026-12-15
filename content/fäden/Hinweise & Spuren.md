@@ -24,7 +24,7 @@ Zentrale Hinweis-Seiten:
 ## Session 26 — Neue Hinweise
 
 - Sokars Tätowierung: Kerzen in einem Dreieck mit dolchförmigen Strahlen (siehe [[Ritual der 13 Stiche]]).
-- [[Aorathos]] zu den [[Todgelichter|Todgelichtern]]: nekromantisch; [[Weisen von Sakardûn]] als mögliche Hersteller.
+- [[Aoratos]] zu den [[Todgelichter|Todgelichtern]]: nekromantisch; [[Weisen von Sakardûn]] als mögliche Hersteller.
 - [[Harkas]]: Die Frau mit der Glatze hatte womöglich Hilfe aus der Stadt.
 - Von Rugirs zwei Briefen an [[Aspasia Cortiso]] kam nur einer an.
 

@@ -35,7 +35,7 @@
 - [[Dolorion]]
 - [[Kapitänin der Cestus]]
 - [[Khûr Mundzuk]]
-- [[Aorathos]]
+- [[Aoratos]]
 - [[Severian Cortiso]]
 
 ## Aktuelle Fäden
@@ -58,8 +58,8 @@
 - [x] Wer sind die zwei Schemen, die sich der [[Cestus]] nähern? — zwei Verfolger-Dromonen, in der Seeschlacht versenkt
 - [x] Wie kommt die Gruppe in das belagerte [[Rhusion]], dessen Hafen blockiert ist? — von Ork-Dromonen ins Heerlager gebracht, dann mit dem Princeps in die Stadt ([[Belagerung von Rhusion]])
 - [ ] Zieht [[Khûr Mundzuk]] wie angekündigt ab — und richtet sich sein Verdacht gegen das Despotat zu Recht?
-- [ ] Wer ist [[Aorathos]] — und warum zittert Zions Schatten vor ihm?
-- [ ] Was steht in den verschlüsselten Briefen, die Aorathos entschlüsseln will?
+- [ ] Wer ist [[Aoratos]] — und warum zittert Zions Schatten vor ihm?
+- [ ] Was steht in den verschlüsselten Briefen, die Aoratos entschlüsseln will?
 - [ ] Was bedeutet Sokars Tätowierung mit den Kerzen im Dreieck?
 - [ ] Was zeigt Zions Traum von gesichtslosen Kindern und dem blinzelnden Mond?
 - [ ] Gruppennamen finden und die 2.500-Gold-Verfügung des Princeps einlösen

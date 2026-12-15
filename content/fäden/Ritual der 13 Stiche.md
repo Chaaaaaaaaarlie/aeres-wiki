@@ -107,10 +107,10 @@ In [[Session 25 - 18.11.2026]] setzt sich [[Rugir]] auf der Rückfahrt an die ve
 
 - [ ] Was ist der zweite Code innerhalb des Infernalischen?
 
-## Session 26 — Sokars Tätowierung und die Briefe bei Aorathos
+## Session 26 — Sokars Tätowierung und die Briefe bei Aoratos
 
 - [[Aspasia Cortiso]] beschreibt Sokars selbstgestochene Tätowierungen. Eine zeigt **mehrere Kerzen, in einem Dreieck angeordnet, von dem dolchförmige Strahlen ausgehen** — „irgendwas zwischen 10 und 15, vielleicht auch 20". Ob es 13 waren, weiß sie nicht. Mit Rugirs Abzeichnung des Mals (Kreis) stimmt es **nicht** überein. Aspasia skizziert das Tattoo grob in [[Viri]]s Buch. Weitere Tattoos: ein Anker, ein Totenkopf mit gekreuzten Dolchen in Frauengestalt.
-- Die **verschlüsselten infernalischen Briefe** aus der [[Tickbalang-Höhle]] legt [[Rugir]] dem [[Khûr Mundzuk|Khûr]] vor. Der Ork-Schamane kann die Verschlüsselung nicht brechen; [[Aorathos]] will es schaffen, braucht aber Zeit. Die Briefe bleiben zunächst im Zelt des Khûr.
+- Die **verschlüsselten infernalischen Briefe** aus der [[Tickbalang-Höhle]] legt [[Rugir]] dem [[Khûr Mundzuk|Khûr]] vor. Der Ork-Schamane kann die Verschlüsselung nicht brechen; [[Aoratos]] will es schaffen, braucht aber Zeit. Die Briefe bleiben zunächst im Zelt des Khûr.
 
 (Quelle: [[Session 26 - 09.12.2026]])
 
@@ -119,6 +119,6 @@ In [[Session 25 - 18.11.2026]] setzt sich [[Rugir]] auf der Rückfahrt an die ve
 
 ## Nach Session 26 — Prüfauftrag an das Kuratorium
 
-[[Rugir]] meldet Sokars Tätowierung (Kerzen in einem Dreieck mit dolchförmigen Strahlen) in seinem Gutachten an das [[Alabaster Kuratorium]] — ein Bezug zum Ritual der 13 Stiche sei zu prüfen — und ersucht um **Akten zum Ritual der 13 Stiche**. Die verschlüsselten Schriften hat laut Rugir [[Aorathos]] zur Entzifferung an sich genommen. (Quelle: [[Rugirs Briefe - Session 26 - 09.12.2026]])
+[[Rugir]] meldet Sokars Tätowierung (Kerzen in einem Dreieck mit dolchförmigen Strahlen) in seinem Gutachten an das [[Alabaster Kuratorium]] — ein Bezug zum Ritual der 13 Stiche sei zu prüfen — und ersucht um **Akten zum Ritual der 13 Stiche**. Die verschlüsselten Schriften hat laut Rugir [[Aoratos]] zur Entzifferung an sich genommen. (Quelle: [[Rugirs Briefe - Session 26 - 09.12.2026]])
 
 - [ ] Liefert das Kuratorium Akten zum Ritual?

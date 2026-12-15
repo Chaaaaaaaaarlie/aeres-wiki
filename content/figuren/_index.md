@@ -59,4 +59,4 @@ NSCs und SCs der Aeres-Kampagne. Im Frontmatter nach `role` und `entity_type` fi
 - [[Rakshasa-Assassine]] — in Session 22 getötet, soll laut Kristallkugel zurückkehren
 - [[Unbekannte Frau]]
 - [[Falsche Fährte]]
-- [[Aorathos]] — unbekannter „Hochzauberer“ im Zelt des Khûr, Hochzeitsgast; Zions Schatten fürchtet ihn (neu, Session 26)
+- [[Aoratos]] — unbekannter „Hochzauberer“ im Zelt des Khûr, Hochzeitsgast; Zions Schatten fürchtet ihn (neu, Session 26)

@@ -58,6 +58,6 @@ Am selben Morgen trifft ein Brief des Priesters von Zarat (vermutlich [[Calderio
 - [[Dybbuk-Nest]]
 - [[Session 24 - 04.11.2026]]
 
-## Session 26 — Misstrauen gegenüber Aorathos
+## Session 26 — Misstrauen gegenüber Aoratos
 
-Nach der Begegnung mit [[Aorathos]] sagt [[Viri]] in der Kutsche, man solle nicht einfach vertrauen, hebt ihren Mantel und blickt für sich auf die weiße Rose. (Quelle: [[Session 26 - 09.12.2026]])
+Nach der Begegnung mit [[Aoratos]] sagt [[Viri]] in der Kutsche, man solle nicht einfach vertrauen, hebt ihren Mantel und blickt für sich auf die weiße Rose. (Quelle: [[Session 26 - 09.12.2026]])

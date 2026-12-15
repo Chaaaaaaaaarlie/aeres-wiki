@@ -17,7 +17,7 @@ status: complete
 
 Die [[Cestus]] liegt bei Nacht vor dem belagerten [[Rhusion]]; orkische Kriegsgaleeren sperren den Hafen. [[Rugir]] schickt seine Eule mit einem Brief an [[Harkas]] ins Kriegslager. Im Morgennebel kesseln drei schwarze Ork-Dromonen das Schiff ein und befehlen ihm zu folgen. Die Gruppe wird an Land gebracht, muss ihre Waffen und Zauberfoki abgeben und durch ein riesiges Heerlager zum Zelt des **Khûr** geführt — [[Khûr Mundzuk]], Herrscher des [[Khûrkan Agravak]] und Vater von [[Sokar Karioka]] (Quelle: [[Session 26 - 09.12.2026]]).
 
-Dort verhandeln [[Princeps Orpheon von Lutaxa]], [[Harkas]], [[Aspasia Cortiso]], ihr Vater [[Severian Cortiso]], ein Ork-Schamane und ein unbekannter Mensch namens [[Aorathos]] mit dem Khûr. Unter einer *Zone der Wahrheit* legt Rugir die Beweise vor: die Ichor-Phiole des [[Rakshasa-Assassine|Rakshasa]], die verschlüsselten Briefe und — von [[Viri]] per Magierhand präsentiert — eines der [[Todgelichter]]. Aorathos bestätigt die Natur des Rakshasa und der Kerzen und will die Briefe entschlüsseln. Nach einer Beratung erklärt der Khûr den Mörder für überführt, verlangt den Leichnam seines Sohnes und kündigt den **Abzug im Morgengrauen** an. Rugirs Frage „Wem nützt es?" lenkt seinen Verdacht auf das [[Despotat Bukhevala|Despotat]].
+Dort verhandeln [[Princeps Orpheon von Lutaxa]], [[Harkas]], [[Aspasia Cortiso]], ihr Vater [[Severian Cortiso]], ein Ork-Schamane und ein unbekannter Mensch namens [[Aoratos]] mit dem Khûr. Unter einer *Zone der Wahrheit* legt Rugir die Beweise vor: die Ichor-Phiole des [[Rakshasa-Assassine|Rakshasa]], die verschlüsselten Briefe und — von [[Viri]] per Magierhand präsentiert — eines der [[Todgelichter]]. Aoratos bestätigt die Natur des Rakshasa und der Kerzen und will die Briefe entschlüsseln. Nach einer Beratung erklärt der Khûr den Mörder für überführt, verlangt den Leichnam seines Sohnes und kündigt den **Abzug im Morgengrauen** an. Rugirs Frage „Wem nützt es?" lenkt seinen Verdacht auf das [[Despotat Bukhevala|Despotat]].
 
 Zurück in der Stadt feiert Rhusion seine Retter. Der Princeps zahlt statt der versprochenen 1.000 eine Verfügung über **2.500 Gold** aus und lädt die Gruppe für fünf Tage ins [[Pandocheon Cirulalile]] ein. [[Aspasia Cortiso|Aspasia]] beschreibt Sokars Tätowierungen — darunter **Kerzen in einem Dreieck mit dolchförmigen Strahlen**. Nach einer ausgelassenen Feier träumt [[Zion]] von gesichtslosen Kindern in einer fremden Stadt, die auf einen blinzelnden Mond zeigen.
 
@@ -68,13 +68,13 @@ Auf Rugirs Frage berichtet **Harkas**, die Frau mit der Glatze ([[Unbekannte Fra
 
 Aspasia fragt nach den Briefen. Rugir erklärt, sie seien infernalisch und zusätzlich verschlüsselt; er habe den Code nicht knacken können. Severian Cortiso beteuert unterwürfig, niemand in der Stadt würde einen solchen Affront begehen — der Khûr antwortet, seine Worte seien „so süß, dass sie schlecht für die Zähne sind". Viri findet ihn schleimig (Einsicht).
 
-### 6. Aorathos
+### 6. Aoratos
 
 Viri erinnert sich (Geschichte): Der unbekannte Mensch war **auf der Hochzeit** unter den Würdenträgern — nicht auf Seiten der Orks — und damit anwesend, als Sokar getötet wurde. Seine Augen sind blassgrau. Zu den Kerzen sagt er: Es sei verdorbene Magie, die auf **Nekromantie** beruhe und für sehr hochmagische Rituale verwendet werde. *„Man munkelt, dass die [[Weisen von Sakardûn]] sich mit diesen Kerzen auskennen und sie selbst auch zu produzieren imstande sind."* Ihre Herstellung sei mit großem Elend verbunden; sie sollten vernichtet werden. Auf Viris Warnung, sie nicht zu berühren, dankt er spitz für ihre Sorge.
 
-Auf Rugirs Frage nennt er nur seinen Namen: **[[Aorathos]]** — *„und das sollte für euch zurzeit genügen."* Der Khûr fragt, ob die „ewige Flamme von Kosan" nach seinem Sohn getrachtet habe; Aorathos verneint: Ein Unhold in Katzengestalt stamme nicht zwangsläufig aus dem Süden von [[Thesparis]]. Der Schamane kann die Verschlüsselung der Briefe auch mit weiterer Magie nicht brechen. Aorathos: *„Ich denke, mir wird es gelingen. Aber es braucht seine Zeit."*
+Auf Rugirs Frage nennt er nur seinen Namen: **[[Aoratos]]** — *„und das sollte für euch zurzeit genügen."* Der Khûr fragt, ob die „ewige Flamme von Kosan" nach seinem Sohn getrachtet habe; Aoratos verneint: Ein Unhold in Katzengestalt stamme nicht zwangsläufig aus dem Süden von [[Thesparis]]. Der Schamane kann die Verschlüsselung der Briefe auch mit weiterer Magie nicht brechen. Aoratos: *„Ich denke, mir wird es gelingen. Aber es braucht seine Zeit."*
 
-Der Khûr schickt alle hinaus — außer dem Princeps, Aorathos und dem Schamanen. Auch Harkas muss gehen und stürmt wütend aus dem Zelt; Zion erkennt, dass es ihm darum geht, aus dem inneren Kreis ausgeschlossen zu sein. Viri muss ihre einzige Kerze im Zelt zurücklassen.
+Der Khûr schickt alle hinaus — außer dem Princeps, Aoratos und dem Schamanen. Auch Harkas muss gehen und stürmt wütend aus dem Zelt; Zion erkennt, dass es ihm darum geht, aus dem inneren Kreis ausgeschlossen zu sein. Viri muss ihre einzige Kerze im Zelt zurücklassen.
 
 ### 7. Aspasia und Sokars Tätowierungen
 
@@ -86,11 +86,11 @@ Auf Zions und Viris Fragen beschreibt sie Sokars selbstgestochene Tätowierungen
 
 Ein Horn ertönt, die Gruppe wird zurückgeführt. Der Khûr erklärt: Er hätte sich mehr gewünscht, doch die Gruppe habe den Mörder seines Sohnes überführt. Er sei nicht völlig von der Unschuld des Princeps überzeugt, doch der „Hochzauberer" habe ihn überzeugt, dass die Gruppe die Wahrheit sage — solche Gegenstände hätte sie nicht selbst hervorbringen können. Den Schmerz werde er nicht an der Stadt auslassen; er sei allein zu tragen. An den Princeps: Sollte er je erfahren, dass dieser eine Hand im Mord hatte, würden ihn alle Truppen des Synhedrions nicht aufhalten. *„Aber nicht heute. Im Morgengrauen werden wir aufbrechen."*
 
-Rugir wagt eine letzte Frage: Der Rakshasa sei ein Diener gewesen; sein Herr habe gewollt, dass der Khûr genau hier vor den Mauern stehe, im Krieg mit der Stadt, mit der Sokar ein Bündnis schließen wollte — *wem nützt es?* Aorathos korrigiert, Unholde könnten einander dienen, anderen dienen oder selbst Macht ausüben; ein Krieg zwischen der [[Koina]] und dem Khûrkan Agravak wäre aber schrecklich gewesen. Der Khûr ballt die Faust: *„Das Despotat natürlich!"* Aorathos mahnt, keine voreiligen Schlüsse zu ziehen, ob der Schuldige „auf dem basaltfarbenen Thron" sitze; der Khûr will es herausfinden und dann ihre Städte in Flammen setzen. Abgemacht ist: Der Princeps händigt **den Leichnam Sokars** aus, der Khûr lässt die Stadt in Ruhe. Beim Hinausgehen hört Rugir ihn auf Orkisch lachen: *„Zwei Lacher hat er mir entlockt, dieser kleine, garstige Mann. Ich mag ihn."*
+Rugir wagt eine letzte Frage: Der Rakshasa sei ein Diener gewesen; sein Herr habe gewollt, dass der Khûr genau hier vor den Mauern stehe, im Krieg mit der Stadt, mit der Sokar ein Bündnis schließen wollte — *wem nützt es?* Aoratos korrigiert, Unholde könnten einander dienen, anderen dienen oder selbst Macht ausüben; ein Krieg zwischen der [[Koina]] und dem Khûrkan Agravak wäre aber schrecklich gewesen. Der Khûr ballt die Faust: *„Das Despotat natürlich!"* Aoratos mahnt, keine voreiligen Schlüsse zu ziehen, ob der Schuldige „auf dem basaltfarbenen Thron" sitze; der Khûr will es herausfinden und dann ihre Städte in Flammen setzen. Abgemacht ist: Der Princeps händigt **den Leichnam Sokars** aus, der Khûr lässt die Stadt in Ruhe. Beim Hinausgehen hört Rugir ihn auf Orkisch lachen: *„Zwei Lacher hat er mir entlockt, dieser kleine, garstige Mann. Ich mag ihn."*
 
 ### 9. Helden von Rhusion
 
-In drei Kutschen geht es zurück in die Stadt; die Gruppe erhält ihre Ausrüstung zurück. Unterwegs fragt Lyssa Aschefall nach Aorathos — er hat ihn höchstens einmal gesehen, das sei einige Gehaltsklassen über ihm gewesen. Viri betont, irgendetwas an der Situation habe ihr nicht gefallen, und blickt verstohlen auf [[Die weiße Rose]]. Zion: Wenn selbst sein Schatten erbebe, habe man es mit „ganz großen Rängen" zu tun.
+In drei Kutschen geht es zurück in die Stadt; die Gruppe erhält ihre Ausrüstung zurück. Unterwegs fragt Lyssa Aschefall nach Aoratos — er hat ihn höchstens einmal gesehen, das sei einige Gehaltsklassen über ihm gewesen. Viri betont, irgendetwas an der Situation habe ihr nicht gefallen, und blickt verstohlen auf [[Die weiße Rose]]. Zion: Wenn selbst sein Schatten erbebe, habe man es mit „ganz großen Rängen" zu tun.
 
 In seinen Gemächern zieht der Princeps eine teure bernsteinfarbene Spirituose aus einer Halbkugel-Darstellung von Thesparis und stößt an: *„Ihr habt diese Stadt gerettet."* Zion trinkt erst, als der Princeps getrunken hat. Statt der versprochenen 1.000 Gold stellt er eine **Verfügung über 2.500 Gold** aus und fragt nach einem Gruppennamen (noch offen). Die Gruppe darf fünf Tage im teuersten Etablissement der Stadt wohnen. Über Verwandtschaft sagt er, er hasse seine eigene; zum Glück habe er seine Schwester woanders hin verheiraten können — Lyssa wirft ihm einen scharfen Blick zu. Viri bittet um das Buch im [[Bernsteinauge]]; er will sehen, was er tun kann.
 
@@ -114,14 +114,14 @@ Zion erwacht durstig, übergibt sich beinahe auf dem Balkon und schält sich aus
 
 Nach der Session reicht Rugirs Spieler die nachts im Pandocheon geschriebenen Briefe ein ([[Rugirs Briefe - Session 26 - 09.12.2026]]):
 
-1. **Gutachten an den Rat der Kuratoren** des [[Alabaster Kuratorium]]s zum Fall Sokar Karioka — Täter (Rakshasa, vorläufig tot), Tatwaffe (Zestar, vermuteter Pakt mit dem Dybbuk-Kult), unbekannter Auftraggeber mit dem Ziel eines Kriegs, [[Todgelichter]], Sokars Tätowierung, [[Aorathos]], Urteil des Khûr. Rugir ersucht um Akten zu Rakshasa, dem [[Ritual der 13 Stiche]] und Aorathos und behält eine Abschrift.
+1. **Gutachten an den Rat der Kuratoren** des [[Alabaster Kuratorium]]s zum Fall Sokar Karioka — Täter (Rakshasa, vorläufig tot), Tatwaffe (Zestar, vermuteter Pakt mit dem Dybbuk-Kult), unbekannter Auftraggeber mit dem Ziel eines Kriegs, [[Todgelichter]], Sokars Tätowierung, [[Aoratos]], Urteil des Khûr. Rugir ersucht um Akten zu Rakshasa, dem [[Ritual der 13 Stiche]] und Aoratos und behält eine Abschrift.
 2. **Privater Brief an seinen Magister**, ausdrücklich **außerhalb des Dienstwegs** und nicht für die Akten: Frage nach dem [[Das Buch aus Khios|Buch aus Khios]] (mit Lyssas Zeichnung) und danach, ob dem Magister je ein Bericht unter Rugirs Namen mit fremdem Wortlaut vorgelegt wurde (siehe [[Verfälschte Berichte unter Rugirs Namen]]).
 
 ## Charakterentwicklungen
 
 - **Rugir:** Schickt die Eule mit dem Brief an Harkas, setzt den offiziellen Weg durch, gibt widerwillig Zauberbuch und Stab ab. Führt unter der *Zone der Wahrheit* die Beweisführung, stellt die Frage „Wem nützt es?" und bringt den Khûr zweimal zum Lachen. Schreibt nachts ein Gutachten an das Kuratorium und einen privaten Brief an seinen Magister (siehe [[Rugirs Briefe - Session 26 - 09.12.2026]]) und plant, Zauberrollen kopieren zu lassen.
-- **Zion:** Gibt sein Schwert ab; spricht den Khûr korrekt an und erinnert an seinen Dienst mit Sokar. Sein Schatten zittert vor Angst, als Aorathos spricht. Fragt Aspasia nach Sokars Tätowierungen. Feiert ausgiebig und träumt von gesichtslosen Kindern und einem blinzelnden Mond.
-- **Viri:** Stellt sich als Tempelheilerin aus dem Khûrkan Agravak vor, präsentiert das Todgelicht per *Magierhand* und muss es zurücklassen. Erkennt Aorathos als Hochzeitsgast, misstraut ihm und blickt auf die weiße Rose. Bittet den Princeps um das Buch im Bernsteinauge. Betet in Stille zu Ilmater.
+- **Zion:** Gibt sein Schwert ab; spricht den Khûr korrekt an und erinnert an seinen Dienst mit Sokar. Sein Schatten zittert vor Angst, als Aoratos spricht. Fragt Aspasia nach Sokars Tätowierungen. Feiert ausgiebig und träumt von gesichtslosen Kindern und einem blinzelnden Mond.
+- **Viri:** Stellt sich als Tempelheilerin aus dem Khûrkan Agravak vor, präsentiert das Todgelicht per *Magierhand* und muss es zurücklassen. Erkennt Aoratos als Hochzeitsgast, misstraut ihm und blickt auf die weiße Rose. Bittet den Princeps um das Buch im Bernsteinauge. Betet in Stille zu Ilmater.
 - **Elysia/Lyssa:** Weckt die Gruppe, stellt sich als Tochter von Khios vor, gibt Rugir *Führung* und wacht beim Fest über Zion und Aschefall; schließt sie mit Viri in ihre Zimmer ein.
 - **Sir Aschefall:** Sichtet die Dromonen, stellt sich als Mietschwert des Princeps vor; der Khûr nennt ihn „den Drachengeborenen". Baut eine Halblingspyramide und schafft es betrunken aufs Zimmer.
 
@@ -131,19 +131,19 @@ Nach der Session reicht Rugirs Spieler die nachts im Pandocheon geschriebenen Br
 |---|---|
 | [[Belagerung von Rhusion]] | weitgehend gelöst – Khûr kündigt Abzug im Morgengrauen an, Leichnam Sokars wird übergeben |
 | [[Die Boss hinter den Helfern]] | fortgeschritten – Khûr verdächtigt das Despotat; Harkas vermutet Hilfe aus der Stadt |
-| [[Ritual der 13 Stiche]] | neuer Hinweis – Sokars Tätowierung: Kerzen im Dreieck mit dolchförmigen Strahlen; Briefe bei Aorathos |
-| [[Todgelichter]] | neuer Hinweis – laut Aorathos nekromantisch; Weisen von Sakardûn sollen sie herstellen können; Kerze im Zelt zurückgelassen |
-| [[Zions Hunger]] | fortgeschritten – Schatten fürchtet Aorathos; das Schwert beschwert sich; Traum von gesichtslosen Kindern |
-| [[Aorathos]] | neu – unbekannter Hochzauberer, war auf der Hochzeit |
-| [[Die weiße Rose]] | berührt – Viri misstraut Aorathos |
+| [[Ritual der 13 Stiche]] | neuer Hinweis – Sokars Tätowierung: Kerzen im Dreieck mit dolchförmigen Strahlen; Briefe bei Aoratos |
+| [[Todgelichter]] | neuer Hinweis – laut Aoratos nekromantisch; Weisen von Sakardûn sollen sie herstellen können; Kerze im Zelt zurückgelassen |
+| [[Zions Hunger]] | fortgeschritten – Schatten fürchtet Aoratos; das Schwert beschwert sich; Traum von gesichtslosen Kindern |
+| [[Aoratos]] | neu – unbekannter Hochzauberer, war auf der Hochzeit |
+| [[Die weiße Rose]] | berührt – Viri misstraut Aoratos |
 | [[Magische Mordwaffe]] | berührt – Rugir nennt dem Khûr den Schmied Zestar aus Rhusion |
 | [[Das Buch aus Khios]] | neu (Nachtrag) – Rugir fragt seinen Magister privat danach |
 | [[Verfälschte Berichte unter Rugirs Namen]] | neu (Nachtrag) – Rugirs private Frage an den Magister |
 
 ## Nächste Schritte
 
-- Klären, ob der Khûr wirklich abzieht — und was aus den Briefen bei Aorathos wird.
-- Herausfinden, wer Aorathos ist und warum Zions Schatten ihn fürchtet.
+- Klären, ob der Khûr wirklich abzieht — und was aus den Briefen bei Aoratos wird.
+- Herausfinden, wer Aoratos ist und warum Zions Schatten ihn fürchtet.
 - Sokars Tätowierung mit dem Mal der 13 Stiche abgleichen.
 - 2.500-Gold-Verfügung einlösen, einen Gruppennamen finden, Viris Buch im Bernsteinauge.
 - Zauberrollen kopieren lassen (Rugir); fünf Tage im Pandocheon.
@@ -153,7 +153,7 @@ Nach der Session reicht Rugirs Spieler die nachts im Pandocheon geschriebenen Br
 
 - [[Rhusion]] · [[Cestus]] · [[Pandocheon Cirulalile]] · [[Hospiz St. Haramador]] · [[Bernsteinauge]] · [[Thesparis]] · [[Salzhund]] · [[Daskirion]]
 - [[Belagerung von Rhusion]] · [[Die Boss hinter den Helfern]] · [[Ritual der 13 Stiche]] · [[Todgelichter]] · [[Zions Hunger]] · [[Die weiße Rose]] · [[Magische Mordwaffe]] · [[Infernale Bibliotheks-Forschung]] · [[Offene Fäden]] · [[Verdächtige]] · [[Politik & Fraktionen]] · [[Hinweise & Spuren]]
-- [[Khûr Mundzuk]] · [[Aorathos]] · [[Severian Cortiso]] · [[Harkas]] · [[Aspasia Cortiso]] · [[Princeps Orpheon von Lutaxa]] · [[Sokar Karioka]] · [[Kapitänin der Cestus]] · [[Rakshasa-Assassine]] · [[Unbekannte Frau]]
+- [[Khûr Mundzuk]] · [[Aoratos]] · [[Severian Cortiso]] · [[Harkas]] · [[Aspasia Cortiso]] · [[Princeps Orpheon von Lutaxa]] · [[Sokar Karioka]] · [[Kapitänin der Cestus]] · [[Rakshasa-Assassine]] · [[Unbekannte Frau]]
 - [[Khûrkan Agravak]] · [[Koina]] · [[Despotat Bukhevala]] · [[Haus Cortiso]] · [[Alabaster Kuratorium]] · [[Khios]] · [[Weisen von Sakardûn]] · [[Petrasileia]]
 - [[Rakshasa]] · [[Ilmater]]
 - [[Orks & Halborks]] · [[Halblinge]] · [[Tieflinge]] · [[Goliath]] · [[Elfen]] · [[Menschen]] · [[Drachengeborene]]

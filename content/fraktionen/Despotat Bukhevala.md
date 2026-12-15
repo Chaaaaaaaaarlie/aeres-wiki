@@ -55,4 +55,4 @@ In [[Session 25 - 18.11.2026]] verfolgen zwei gerüderte Kriegsschiffe die [[Ces
 
 ## Session 26 — Verdacht des Khûr
 
-Auf [[Rugir]]s Frage, wem ein Krieg zwischen Koina und Khûrkan Agravak nütze, ruft [[Khûr Mundzuk]]: *„Das Despotat natürlich!"* [[Aorathos]] mahnt, nicht voreilig zu schließen, dass der Schuldige „auf dem basaltfarbenen Thron" sitze. Der Khûr will es herausfinden und dann die Städte des Despotats in Flammen setzen. (Quelle: [[Session 26 - 09.12.2026]])
+Auf [[Rugir]]s Frage, wem ein Krieg zwischen Koina und Khûrkan Agravak nütze, ruft [[Khûr Mundzuk]]: *„Das Despotat natürlich!"* [[Aoratos]] mahnt, nicht voreilig zu schließen, dass der Schuldige „auf dem basaltfarbenen Thron" sitze. Der Khûr will es herausfinden und dann die Städte des Despotats in Flammen setzen. (Quelle: [[Session 26 - 09.12.2026]])

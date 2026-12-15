@@ -176,7 +176,7 @@ Aschefall wird in [[Session 11 - 03.06.2026]] eingeführt und ist der **künftig
 
 - Sichtet als Erster die drei orkischen Dromonen im Morgennebel.
 - Stellt sich dem Khûr als „lediglich ein Mietschwert" vor, vom Princeps zur Verfügung gestellt; der Khûr nennt ihn „den Drachengeborenen".
-- Kennt [[Aorathos]] höchstens vom Sehen.
+- Kennt [[Aoratos]] höchstens vom Sehen.
 - Baut im [[Pandocheon Cirulalile]] eine Halblingspyramide, schafft es betrunken in voller Rüstung ins Bett und wird eingeschlossen.
 
 (Quelle: [[Session 26 - 09.12.2026]])

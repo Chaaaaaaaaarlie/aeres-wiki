@@ -37,7 +37,7 @@ status: aktiv
 
 ## Session 26 — Unter Beobachtung
 
-- [[Aorathos]] — unbekannter „Hochzauberer" im Zelt des Khûr, war auf der Hochzeit anwesend; Zions Schatten fürchtet ihn, Viri und Lyssa misstrauen ihm. Kein Beweis für eine Beteiligung.
+- [[Aoratos]] — unbekannter „Hochzauberer" im Zelt des Khûr, war auf der Hochzeit anwesend; Zions Schatten fürchtet ihn, Viri und Lyssa misstrauen ihm. Kein Beweis für eine Beteiligung.
 - [[Princeps Orpheon von Lutaxa]] — [[Harkas]] und der [[Khûr Mundzuk|Khûr]] halten eine Verwicklung für möglich; die Gruppe fand keine Hinweise, kann sie aber nicht ausschließen.
 - [[Despotat Bukhevala]] — vom Khûr als Nutznießer verdächtigt (unbewiesen).
 

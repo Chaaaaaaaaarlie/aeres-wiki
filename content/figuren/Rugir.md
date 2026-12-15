@@ -255,7 +255,7 @@ Kein direkter Treffer auf die **7 Kerzen** oder die **13 Stiche**. Spezialist f�
 
 Rugirs Wortlaut liegt vor ([[Rugirs Briefe - Session 26 - 09.12.2026]]):
 
-- **Gutachten an den Rat der Kuratoren** (dienstlich, gezeichnet „Rugir, Feldforscher, Sonn Faern"): Täter Rakshasa in Tabaxi-Gestalt, nicht endgültig vernichtet; Giftklinge von Zestar, Vermutung eines gemeinsamen Pakts mit dem Dybbuk-Kult; Auftraggeber unbekannt, Ziel ein Krieg zwischen Khûrkan Agravak und Rhusion; Todgelichter und Sakardûn-Behauptung zur Prüfung; Sokars Tätowierung; Aorathos. Ersucht um Akten zur endgültigen Vernichtung von Rakshasa, zum Ritual der 13 Stiche und zu Aorathos. **Behält eine Abschrift.**
+- **Gutachten an den Rat der Kuratoren** (dienstlich, gezeichnet „Rugir, Feldforscher, Sonn Faern"): Täter Rakshasa in Tabaxi-Gestalt, nicht endgültig vernichtet; Giftklinge von Zestar, Vermutung eines gemeinsamen Pakts mit dem Dybbuk-Kult; Auftraggeber unbekannt, Ziel ein Krieg zwischen Khûrkan Agravak und Rhusion; Todgelichter und Sakardûn-Behauptung zur Prüfung; Sokars Tätowierung; Aoratos. Ersucht um Akten zur endgültigen Vernichtung von Rakshasa, zum Ritual der 13 Stiche und zu Aoratos. **Behält eine Abschrift.**
 - **Privater Brief an seinen Magister** — ausdrücklich außerhalb des Dienstwegs, nicht für die Akten: Frage nach dem [[Das Buch aus Khios|Buch aus Khios]] (mit Lyssas Zeichnung, vermuteter Kataklysmus-Bezug) und ob dem Magister je ein Bericht unter Rugirs Namen mit fremdem Wortlaut vorgelegt wurde — *„Ich frage nicht ohne Grund."* (siehe [[Verfälschte Berichte unter Rugirs Namen]])
 - Neue offene Fragen:
   - [ ] Antwortet das Kuratorium auf das Aktenersuchen — und der Magister auf den privaten Brief?

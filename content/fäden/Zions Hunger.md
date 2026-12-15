@@ -227,13 +227,13 @@ In [[Session 25 - 18.11.2026]] spricht Zion erstmals offen vor der Gruppe über 
 - [ ] Wer sprach durch Zion mit dem Schwert — und in welcher Sprache?
 - [ ] Wer hat Lyssas Geist abgewehrt: das Schwert, die Katze oder etwas Drittes?
 
-## Session 26 — Der Schatten fürchtet Aorathos, das Schwert schmollt
+## Session 26 — Der Schatten fürchtet Aoratos, das Schwert schmollt
 
-- Im Zelt des [[Khûr Mundzuk|Khûr]] zittert Zions Schatten, versteckt sich hinter ihm im Schatten der anderen und **flimmert** — so angsterfüllt und klein hat Zion ihn noch nie gesehen. Das Flimmern beginnt, als [[Aorathos]] spricht; alle anderen Schatten im Zelt sind unauffällig. Erst an den Feuern draußen sieht Zion ihn wieder. Zion: *„Wenn selbst mein Schatten erbebt, haben wir mit ganz großen Rängen zu tun."*
+- Im Zelt des [[Khûr Mundzuk|Khûr]] zittert Zions Schatten, versteckt sich hinter ihm im Schatten der anderen und **flimmert** — so angsterfüllt und klein hat Zion ihn noch nie gesehen. Das Flimmern beginnt, als [[Aoratos]] spricht; alle anderen Schatten im Zelt sind unauffällig. Erst an den Feuern draußen sieht Zion ihn wieder. Zion: *„Wenn selbst mein Schatten erbebt, haben wir mit ganz großen Rängen zu tun."*
 - Zions Schwert (Warbound-Bindung) wird im Boot abgegeben. Beim Princeps spricht es zu ihm: *„Mit dir rede ich nicht. Sie waren überhaupt nicht lustig. Du hast mir Spaß versprochen, und ich habe kein bisschen Blut gehabt, nur Schweiß, und das schmeckt so erbärmlich."*
 - **Traum:** Nach der Feier steht Zion auf einem Boden, der Fäden zieht, zwischen **gesichtslosen Kindern** (Hörner, spitze Ohren, brennende oder steinerne Haut, Schuppen) in einer fremden Stadt mit Palmen, Kuppeln, Türmen und **Elefantenbildern**. Die Kinder umringen ihn und zeigen auf den **Mond**, dessen Wolken ein blinzelndes Auge formen. Er erwacht mit den schlimmsten Kopfschmerzen seines Lebens.
 
 (Quelle: [[Session 26 - 09.12.2026]])
 
-- [ ] Warum fürchtet der Schatten Aorathos?
+- [ ] Warum fürchtet der Schatten Aoratos?
 - [ ] Wo liegt die Stadt aus dem Traum, und wer sind die gesichtslosen Kinder?

@@ -255,7 +255,7 @@ In [[Session 9 - 15.04.2026]]: Als [[Chloro Verde]]s Schatten länger wird, **ve
 
 - Bewacht nachts das Schiff, bevor Lyssa alle weckt. Erkennt (Einsicht), dass die Kapitänin der Cestus Erfahrung mit Blockaden und Schmuggel hat.
 - Gibt im Boot sein Schwert ab, obwohl er es per Warbound zurückrufen könnte. Nennt im Zelt seinen Namen in Soldatenmanier und erinnert daran, mit Sokar auf dem Schlachtfeld gedient zu haben; kennt den Titel „Khûr" aus Sokars Söldnertruppe.
-- Sein **Schatten** zittert und flimmert vor Angst, als [[Aorathos]] spricht (siehe [[Zions Hunger]]); er fragt nach Augenfarbe (blassgrau) und Geruch.
+- Sein **Schatten** zittert und flimmert vor Angst, als [[Aoratos]] spricht (siehe [[Zions Hunger]]); er fragt nach Augenfarbe (blassgrau) und Geruch.
 - Fragt [[Aspasia Cortiso]] nach Sokars Tätowierungen.
 - Trinkt beim Princeps erst, als dieser getrunken hat; das Schwert beschwert sich, es habe kein Blut bekommen.
 - Feiert im [[Pandocheon Cirulalile]] ausgiebig, wird von Lyssa und Viri eingeschlossen, träumt von gesichtslosen Kindern und einem blinzelnden Mond und erwacht mit heftigen Kopfschmerzen.

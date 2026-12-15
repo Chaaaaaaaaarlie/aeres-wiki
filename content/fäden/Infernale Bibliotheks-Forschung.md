@@ -66,4 +66,4 @@ In [[Session 25 - 18.11.2026]] erkennt [[Rugir]] die verschlüsselten Schriften 
 
 ## Session 26 — Briefe aus der Hand gegeben
 
-Die doppelt verschlüsselten infernalischen Briefe liegen nach der Verhandlung im Zelt von [[Khûr Mundzuk]]; [[Aorathos]] will sie entschlüsseln. Rugirs geplante Recherche in der Bibliothek ist damit vorerst ohne die Originale. Rugir will am nächsten Tag einen Laden suchen, in dem man Zauberrollen kopieren kann. (Quelle: [[Session 26 - 09.12.2026]])
+Die doppelt verschlüsselten infernalischen Briefe liegen nach der Verhandlung im Zelt von [[Khûr Mundzuk]]; [[Aoratos]] will sie entschlüsseln. Rugirs geplante Recherche in der Bibliothek ist damit vorerst ohne die Originale. Rugir will am nächsten Tag einen Laden suchen, in dem man Zauberrollen kopieren kann. (Quelle: [[Session 26 - 09.12.2026]])

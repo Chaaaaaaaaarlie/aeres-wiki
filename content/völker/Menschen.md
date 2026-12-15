@@ -69,4 +69,4 @@ Das Drachenbuch [[Mein Leben als Mensch]] ([[Session 25 - 18.11.2026]]) beschrei
 
 ## Session 26
 
-Der rätselhafte Mensch [[Aorathos]] berät den Ork-Khûr; [[Severian Cortiso]] vertritt das Haus Cortiso bei der Verhandlung. (Quelle: [[Session 26 - 09.12.2026]])
+Der rätselhafte Mensch [[Aoratos]] berät den Ork-Khûr; [[Severian Cortiso]] vertritt das Haus Cortiso bei der Verhandlung. (Quelle: [[Session 26 - 09.12.2026]])

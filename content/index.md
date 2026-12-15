@@ -45,7 +45,7 @@ Vollständiger Katalog aller Wiki-Seiten. Für einzelne Kategorien sind die Dom�
 
 ### NSCs — Verdächtige
 
-- [[Aorathos]] · [[Falsche Fährte]] · [[Fanatischer Attentäter]] · [[Rakshasa-Assassine]] · [[Unbekannte Frau]]
+- [[Aoratos]] · [[Falsche Fährte]] · [[Fanatischer Attentäter]] · [[Rakshasa-Assassine]] · [[Unbekannte Frau]]
 
 ## Orte
 

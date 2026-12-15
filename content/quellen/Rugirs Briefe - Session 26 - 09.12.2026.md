@@ -18,7 +18,7 @@ url:
 confidence: medium
 key_claims:
   - "Gutachten an den Rat der Kuratoren: Täter war ein Rakshasa in Tabaxi-Gestalt, Auftraggeber unbekannt, Ziel war ein Krieg zwischen Khûrkan Agravak und Rhusion"
-  - "Rugir ersucht das Kuratorium um Akten zur endgültigen Vernichtung von Rakshasa, zum Ritual der 13 Stiche und zu Aorathos"
+  - "Rugir ersucht das Kuratorium um Akten zur endgültigen Vernichtung von Rakshasa, zum Ritual der 13 Stiche und zu Aoratos"
   - "Privater Brief an den Magister: altes Buch in Khios (Himmelsschiffe, Gith, Kataklysmus?) und Verdacht auf fremde Berichte unter Rugirs Namen"
 related:
   - "[[Session 26 - 09.12.2026]]"
@@ -43,10 +43,10 @@ Rugir meldet den Ermittlungsstand in sieben Punkten:
 3. **Auftraggeber:** unbekannt; der Rakshasa war nur ausführendes Werkzeug. Ziel war erkennbar ein **Krieg zwischen dem [[Khûrkan Agravak]] und Rhusion**, obwohl Sokar ein Bündnis mit der Stadt anstrebte (siehe [[Die Boss hinter den Helfern]]).
 4. **[[Todgelichter]]:** Ritualaufbau mit sieben Todgelichtern „im Arbeitsraum des Täters", Kerzen aus dem Fett von auf einem entweihten Altar Getöteten. Ein anwesender Hochzauberer schreibe ihre Herstellung den [[Weisen von Sakardûn]] zu — Rugir bittet um Prüfung anhand der Bestände des Kuratoriums.
 5. **Symbolik:** Sokars Tätowierung — Kerzen in einem Dreieck mit dolchförmigen Strahlen; Bezug zum [[Ritual der 13 Stiche]] sei zu prüfen.
-6. **Person:** Der Hochzauberer nennt sich [[Aorathos]], war unter den Würdenträgern auf der Hochzeit und hat die verschlüsselten infernalischen Schriften des Rakshasa zur Entzifferung an sich genommen.
+6. **Person:** Der Hochzauberer nennt sich [[Aoratos]], war unter den Würdenträgern auf der Hochzeit und hat die verschlüsselten infernalischen Schriften des Rakshasa zur Entzifferung an sich genommen.
 7. **Lage:** Beweise vor [[Khûr Mundzuk]] vorgelegt, *Zone der Wahrheit* bestätigte Rugirs Aussagen; der Khûr erklärt den Mörder für überführt und hebt die [[Belagerung von Rhusion]] auf.
 
-**Ersuchen an das Kuratorium:** Akten zur **endgültigen Vernichtung von Rakshasa**, zum **Ritual der 13 Stiche** und zu **Aorathos**.
+**Ersuchen an das Kuratorium:** Akten zur **endgültigen Vernichtung von Rakshasa**, zum **Ritual der 13 Stiche** und zu **Aoratos**.
 
 **Schlusssatz:** *„Eine Abschrift dieses Berichts verbleibt bei mir."* — im Licht von Brief 2 offenbar eine bewusste Absicherung gegen nachträgliche Veränderung.
 
@@ -60,22 +60,22 @@ Rugir meldet den Ermittlungsstand in sieben Punkten:
 
 ## Abgleich mit dem Session-Geschehen
 
-- **Briefe bei Aorathos:** Laut [[Session 26 - 09.12.2026]] bleiben die Briefe zunächst im Zelt des Khûr, Aorathos will sie entschlüsseln. Rugir schreibt, Aorathos habe sie „an sich genommen" — vereinbar, aber nur Rugirs Darstellung.
+- **Briefe bei Aoratos:** Laut [[Session 26 - 09.12.2026]] bleiben die Briefe zunächst im Zelt des Khûr, Aoratos will sie entschlüsseln. Rugir schreibt, Aoratos habe sie „an sich genommen" — vereinbar, aber nur Rugirs Darstellung.
 - **Ort der Todgelichter:** Im Wiki liegen die Kerzen im entweihten Altarraum neben dem Arbeitszimmer ([[Session 22 - 14.10.2026]]); Rugir fasst das als „Arbeitsraum des Täters" zusammen.
-- **Weisen von Sakardûn:** Aorathos sagte nur, *man munkle*, die Weisen kennten sich mit den Kerzen aus und könnten sie herstellen; Rugirs Formulierung („schreibt ihre Herstellung … zu") ist etwas fester. Rugir bittet selbst um Prüfung.
+- **Weisen von Sakardûn:** Aoratos sagte nur, *man munkle*, die Weisen kennten sich mit den Kerzen aus und könnten sie herstellen; Rugirs Formulierung („schreibt ihre Herstellung … zu") ist etwas fester. Rugir bittet selbst um Prüfung.
 - **Belagerung:** Der Brief meldet die Aufhebung der Belagerung; in der Session ist der Abzug für das Morgengrauen **angekündigt**, aber noch nicht vollzogen.
 - **Was Rugir weglässt:** Im Gutachten fehlen u. a. der Verdacht gegen das [[Despotat Bukhevala|Despotat]], Harkas' Andeutung über Hilfe aus der Stadt, die [[Artefakte aus dem Arbeitszimmer]] und das [[Nautilus-Bioschiff]]. Ob das Absicht ist, bleibt offen.
 
 ## Kernaussagen
 
 - Rugir legt sich offiziell fest: **Täter tot (vorläufig), Auftraggeber unbekannt, Ziel Krieg zwischen Khûrkan Agravak und Rhusion.**
-- Er bringt [[Aorathos]] aktiv beim Kuratorium ins Spiel und fordert Akten über ihn an.
+- Er bringt [[Aoratos]] aktiv beim Kuratorium ins Spiel und fordert Akten über ihn an.
 - Er misstraut dem eigenen Berichtsweg: Abschrift behalten, privater Kanal zum Magister, Frage nach Berichten mit fremdem Wortlaut.
 
 ## Abgeleitete Seiten
 
 - [[Das Buch aus Khios]], [[Verfälschte Berichte unter Rugirs Namen]] (neu)
-- [[Session 26 - 09.12.2026]], [[Rugir]], [[Alabaster Kuratorium]], [[Rakshasa]], [[Weisen von Sakardûn]], [[Khûrkan Agravak]], [[Rhusion]], [[Khios]], [[Aorathos]] (aktualisiert)
+- [[Session 26 - 09.12.2026]], [[Rugir]], [[Alabaster Kuratorium]], [[Rakshasa]], [[Weisen von Sakardûn]], [[Khûrkan Agravak]], [[Rhusion]], [[Khios]], [[Aoratos]] (aktualisiert)
 - [[Ritual der 13 Stiche]], [[Todgelichter]], [[Krieg am Himmel]], [[Rugirs wahrer Name]], [[Magische Mordwaffe]], [[Die Boss hinter den Helfern]], [[Offene Fäden]] (aktualisiert)
 
 ## Verknüpfungen

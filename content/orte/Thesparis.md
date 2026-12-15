@@ -82,4 +82,4 @@ In [[Session 25 - 18.11.2026]] begegnet die Gruppe auf See einem Riesen; [[Rugir
 
 ## Session 26
 
-Der Princeps verwahrt seine Spirituosen in einer Halbkugel-Darstellung von Thesparis. [[Aorathos]] meint, ein Rakshasa stamme nicht zwangsläufig aus dem Süden von Thesparis. (Quelle: [[Session 26 - 09.12.2026]])
+Der Princeps verwahrt seine Spirituosen in einer Halbkugel-Darstellung von Thesparis. [[Aoratos]] meint, ein Rakshasa stamme nicht zwangsläufig aus dem Süden von Thesparis. (Quelle: [[Session 26 - 09.12.2026]])

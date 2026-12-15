@@ -1,6 +1,6 @@
 ---
 type: entity
-title: "Aorathos"
+title: "Aoratos"
 created: 2026-12-09
 updated: 2026-12-09
 tags: [nsc, mensch, zauberer, verdaechtig, raetselhaft]
@@ -9,11 +9,11 @@ entity_type: suspect
 aliases: ["Aurathos", "Auratus", "der unbekannte Mensch", "Hochzauberer"]
 ---
 
-# Aorathos
+# Aoratos
 
 **Unbekannter Mensch** im Zelt des [[Khûr Mundzuk|Khûr]] · vom Khûr als „Hochzauberer" bezeichnet · Schreibweise des Namens unsicher.
 
-> *„Mein Name ist Aorathos, und das sollte für euch zurzeit genügen."*
+> *„Mein Name ist Aoratos, und das sollte für euch zurzeit genügen."*
 
 ## Erscheinung & Auftreten
 
@@ -32,7 +32,7 @@ aliases: ["Aurathos", "Auratus", "der unbekannte Mensch", "Hochzauberer"]
 
 ## Beobachtungen der Gruppe
 
-- **[[Zion]]s Schatten** zittert, versteckt sich und flimmert, als Aorathos spricht — so angsterfüllt hat Zion ihn noch nie gesehen. Andere Schatten im Zelt sind unauffällig (siehe [[Zions Hunger]]).
+- **[[Zion]]s Schatten** zittert, versteckt sich und flimmert, als Aoratos spricht — so angsterfüllt hat Zion ihn noch nie gesehen. Andere Schatten im Zelt sind unauffällig (siehe [[Zions Hunger]]).
 - Er starrt auf das Todgelicht, als Viri es präsentiert (Einsicht von Rugir, Elysia und Viri).
 - Viri misstraut ihm und blickt danach auf [[Die weiße Rose]]; Lyssa vergleicht seine Art zu sprechen mit einer Schlange. [[Sir Aschefall]] kennt ihn höchstens vom Sehen.
 
@@ -40,11 +40,11 @@ aliases: ["Aurathos", "Auratus", "der unbekannte Mensch", "Hochzauberer"]
 
 ## Nach Session 26 — In Rugirs Gutachten
 
-[[Rugir]] meldet Aorathos dem [[Alabaster Kuratorium]] als „Hochzauberer", der unter den Würdenträgern auf der Hochzeit war und die verschlüsselten infernalischen Schriften des Rakshasa **zur Entzifferung an sich genommen** habe, und ersucht um Akten über ihn. Laut Rugir schreibt Aorathos die Herstellung der Todgelichter den Weisen von Sakardûn zu. (Quelle: [[Rugirs Briefe - Session 26 - 09.12.2026]])
+[[Rugir]] meldet Aoratos dem [[Alabaster Kuratorium]] als „Hochzauberer", der unter den Würdenträgern auf der Hochzeit war und die verschlüsselten infernalischen Schriften des Rakshasa **zur Entzifferung an sich genommen** habe, und ersucht um Akten über ihn. Laut Rugir schreibt Aoratos die Herstellung der Todgelichter den Weisen von Sakardûn zu. (Quelle: [[Rugirs Briefe - Session 26 - 09.12.2026]])
 
 ## Offene Fragen
 
-- [ ] Wer ist Aorathos, wem dient er — und warum fürchtet Zions Schatten ihn?
+- [ ] Wer ist Aoratos, wem dient er — und warum fürchtet Zions Schatten ihn?
 - [ ] Was macht er mit den verschlüsselten Briefen?
 - [ ] Warum war er auf der Hochzeit?
 - [ ] Findet das Kuratorium Akten über ihn?

@@ -39,4 +39,4 @@ Misstrauisch gegenüber Müßiggang. Hat Rubik-Cube-artiges Wissensspeichersyste
 
 ## Session 26
 
-Die verschlüsselten infernalischen Briefe, die [[Rugir]] mithilfe der Bibliothek entschlüsseln wollte, liegen nach der Verhandlung bei [[Khûr Mundzuk]]; [[Aorathos]] will sie entschlüsseln. (Quelle: [[Session 26 - 09.12.2026]])
+Die verschlüsselten infernalischen Briefe, die [[Rugir]] mithilfe der Bibliothek entschlüsseln wollte, liegen nach der Verhandlung bei [[Khûr Mundzuk]]; [[Aoratos]] will sie entschlüsseln. (Quelle: [[Session 26 - 09.12.2026]])

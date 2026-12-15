@@ -49,8 +49,8 @@ Sakardûn ist eine **oligarchische Magokratie** im [[Südliches Thesparis|südli
 
 ## Session 26 — Todgelichter
 
-Laut [[Aorathos]] munkelt man, die Weisen von Sakardûn kennten sich mit [[Todgelichter|Todgelichtern]] aus und könnten sie selbst herstellen; ob nur sie dieses Wissen besitzen, vermag er nicht zu sagen. (Quelle: [[Session 26 - 09.12.2026]])
+Laut [[Aoratos]] munkelt man, die Weisen von Sakardûn kennten sich mit [[Todgelichter|Todgelichtern]] aus und könnten sie selbst herstellen; ob nur sie dieses Wissen besitzen, vermag er nicht zu sagen. (Quelle: [[Session 26 - 09.12.2026]])
 
 ## Nach Session 26 — Prüfauftrag an das Kuratorium
 
-[[Rugir]] gibt Aorathos' Aussage in seinem Gutachten an das [[Alabaster Kuratorium]] weiter und bittet, sie anhand der Bestände des Kuratoriums zu prüfen. Die Verbindung der Weisen zu den Todgelichtern bleibt damit **unbestätigt**. (Quelle: [[Rugirs Briefe - Session 26 - 09.12.2026]])
+[[Rugir]] gibt Aoratos' Aussage in seinem Gutachten an das [[Alabaster Kuratorium]] weiter und bittet, sie anhand der Bestände des Kuratoriums zu prüfen. Die Verbindung der Weisen zu den Todgelichtern bleibt damit **unbestätigt**. (Quelle: [[Rugirs Briefe - Session 26 - 09.12.2026]])

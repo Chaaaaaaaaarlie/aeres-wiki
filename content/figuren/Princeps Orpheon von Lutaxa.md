@@ -46,7 +46,7 @@ Die Gruppe betritt die **Valeria-Zitadelle** per **Passwort** (für den Notfall 
 ## Session 26 — Verhandlung, Rettung, Belohnung
 
 - Verhandelt im Zelt des [[Khûr Mundzuk|Khûr]]: *„Das Ultimatum des Synhedrions steht."* Präsentiert die Gruppe als „Entsatz" und schwitzt sichtlich bei ihrer Vorstellung.
-- Wird vom Ork-Schamanen gerügt, als er über die *Zone der Wahrheit* spricht. Bleibt mit Khûr, [[Aorathos]] und Schamanen zur Beratung.
+- Wird vom Ork-Schamanen gerügt, als er über die *Zone der Wahrheit* spricht. Bleibt mit Khûr, [[Aoratos]] und Schamanen zur Beratung.
 - Muss den Leichnam Sokars übergeben; der Khûr droht ihm für den Fall einer Mitschuld. Harkas verdächtigt ihn vage.
 - In seinen Gemächern: Spirituose aus einem Thesparis-Globus, Dank („Ihr habt diese Stadt gerettet"), **Verfügung über 2.500 Gold** statt der versprochenen 1.000, fünf Tage im [[Pandocheon Cirulalile]]. Fragt nach einem Gruppennamen.
 - Hasst seine Verwandtschaft und hat seine Schwester „woanders hin verheiratet". Will sich um Viris Buch kümmern.

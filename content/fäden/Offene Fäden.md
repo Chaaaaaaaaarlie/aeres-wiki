@@ -59,9 +59,9 @@ Priorisierte offene Handlungsstränge:
 
 - [x] [[Belagerung von Rhusion]]: Hafenblockade durch Ork-Galeeren; Verhandlung im Heerlager — der Khûr kündigt den Abzug im Morgengrauen an.
 - [ ] Zieht das Heer wirklich ab — und richtet sich der Zorn des [[Khûr Mundzuk|Khûr]] gegen das [[Despotat Bukhevala|Despotat]]?
-- [ ] Wer ist [[Aorathos]], und was wird aus den verschlüsselten Briefen in seiner Hand?
+- [ ] Wer ist [[Aoratos]], und was wird aus den verschlüsselten Briefen in seiner Hand?
 - [ ] Sokars Kerzen-Tätowierung mit dem [[Ritual der 13 Stiche]] abgleichen.
-- [ ] [[Zions Hunger]]: Warum fürchtet der Schatten Aorathos? Was bedeutet der Traum von gesichtslosen Kindern und dem blinzelnden Mond?
+- [ ] [[Zions Hunger]]: Warum fürchtet der Schatten Aoratos? Was bedeutet der Traum von gesichtslosen Kindern und dem blinzelnden Mond?
 - [ ] 2.500-Gold-Verfügung einlösen; Gruppennamen finden; Viris Buch im [[Bernsteinauge]] (der Princeps will sich kümmern).
 - [ ] Fünf Tage als Gäste im [[Pandocheon Cirulalile]].
 
@@ -69,7 +69,7 @@ Priorisierte offene Handlungsstränge:
 
 ## Nach Session 26 — Rugirs Briefe
 
-- [ ] Antwort des [[Alabaster Kuratorium]]s auf Rugirs Gutachten und Aktenersuchen (Rakshasa-Vernichtung, [[Ritual der 13 Stiche]], [[Aorathos]]).
+- [ ] Antwort des [[Alabaster Kuratorium]]s auf Rugirs Gutachten und Aktenersuchen (Rakshasa-Vernichtung, [[Ritual der 13 Stiche]], [[Aoratos]]).
 - [ ] [[Todgelichter]]: Prüfung der Sakardûn-Behauptung durch das Kuratorium.
 - [ ] [[Das Buch aus Khios]]: Antwort des Magisters auf den privaten Brief.
 - [ ] [[Verfälschte Berichte unter Rugirs Namen]]: Kam dem Magister je ein Bericht unter Rugirs Namen fremd vor?

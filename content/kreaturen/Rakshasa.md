@@ -59,9 +59,9 @@ Damit bleibt offen, ob **Jai vom [[Tigerauge]]** (ebenfalls mit umgedrehten Hän
 - [[Infernale Bibliotheks-Forschung]]
 - [[Rakshasa-Assassine]]
 
-## Session 26 — Aorathos' Beschreibung
+## Session 26 — Aoratos' Beschreibung
 
-[[Aorathos]] erklärt dem [[Khûr Mundzuk|Khûr]]: Rakshasa sind Unholde, meist mit **felinem Kopf** und **verkehrt herum angesetzten Händen**; sie intrigieren bevorzugt aus dem Schatten, reißen Macht an sich und sind schwer aufzufinden. Ein Rakshasa stamme nicht zwangsläufig aus dem Süden von Thesparis, auch wenn er sich dort leichter verstecken könne. Unholde könnten einander dienen, anderen dienen oder selbst Macht ausüben. Der Ork-Schamane bestätigt die Ichor-Probe per Magie. (Quelle: [[Session 26 - 09.12.2026]])
+[[Aoratos]] erklärt dem [[Khûr Mundzuk|Khûr]]: Rakshasa sind Unholde, meist mit **felinem Kopf** und **verkehrt herum angesetzten Händen**; sie intrigieren bevorzugt aus dem Schatten, reißen Macht an sich und sind schwer aufzufinden. Ein Rakshasa stamme nicht zwangsläufig aus dem Süden von Thesparis, auch wenn er sich dort leichter verstecken könne. Unholde könnten einander dienen, anderen dienen oder selbst Macht ausüben. Der Ork-Schamane bestätigt die Ichor-Probe per Magie. (Quelle: [[Session 26 - 09.12.2026]])
 
 ## Nach Session 26 — Rugirs Aktenersuchen
 

@@ -37,7 +37,7 @@ In der zweiten Nacht der Rückreise geht [[Elysia|Lyssa]] an Deck und sieht in d
 
 - Orkische **Kriegsgaleeren** sperren den Hafen; vor der Stadt stehen Tribocke, Belagerungstürme und Kriegsbestien. Die Stadt ist vollständig abgeriegelt.
 - Drei schwarze Ork-Dromonen geleiten die [[Cestus]] an der Stadt vorbei; die Gruppe wird entwaffnet ins Heerlager gebracht — ein Heer, wie es keiner von ihnen je gesehen hat.
-- Im Zelt des [[Khûr Mundzuk|Khûr]] verhandeln der [[Princeps Orpheon von Lutaxa|Princeps]] („Das Ultimatum des Synhedrions steht. Wir werden uns nicht erpressen lassen."), [[Harkas]], [[Aspasia Cortiso]], [[Severian Cortiso]], ein Ork-Schamane und [[Aorathos]].
+- Im Zelt des [[Khûr Mundzuk|Khûr]] verhandeln der [[Princeps Orpheon von Lutaxa|Princeps]] („Das Ultimatum des Synhedrions steht. Wir werden uns nicht erpressen lassen."), [[Harkas]], [[Aspasia Cortiso]], [[Severian Cortiso]], ein Ork-Schamane und [[Aoratos]].
 - Nach Vorlage der Beweise erklärt der Khûr den Mörder für überführt: **Abzug im Morgengrauen** gegen Übergabe des **Leichnams Sokars**. Er droht dem Princeps für den Fall, dass dieser eine Hand im Mord hatte, und richtet seinen Verdacht auf das [[Despotat Bukhevala|Despotat]].
 - Rhusion feiert die Gruppe als Retter; Bürger verbreiten die Nachricht mit Töpfeschlagen, nachts ist Feuerwerk zu hören.
 
