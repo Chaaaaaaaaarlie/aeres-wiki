@@ -13,6 +13,7 @@ Zusammenfassungen des Rohmaterials aus `.raw/` — Session-Audio-Transkripte, Ha
 
 ## Session-Quellen
 
+- [[Transcript - Session 27 - 15.12.2026]] — Craig-Audiotranskript, WhisperX large-v3, 2899 Segmente
 - [[Transcript - Session 26 - 09.12.2026]] — Craig-Audiotranskript, WhisperX large-v3, 2804 Segmente
 - [[Transcript - Session 25 - 18.11.2026]] — Craig-Audiotranskript, WhisperX large-v3, 2423 Segmente
 - [[Transcript - Session 24 - 04.11.2026]] — Craig-Audiotranskript, WhisperX large-v3, 1723 Segmente

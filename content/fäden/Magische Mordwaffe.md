@@ -2,7 +2,7 @@
 type: concept
 title: "Magische Mordwaffe"
 created: 2026-05-12
-updated: 2026-12-09
+updated: 2026-12-15
 tags: [hinweis, forensisch, illusionsmagie]
 status: täter identifiziert und tot – ursprung der waffe weiterhin offen
 ---
@@ -67,3 +67,7 @@ Die Gruppe tötet in [[Session 22 - 14.10.2026]] den [[Rakshasa-Assassine|Raksha
 ## Nach Session 26 — Rugirs Vermutung
 
 In seinem Gutachten an das [[Alabaster Kuratorium]] hält [[Rugir]] fest, die Giftklinge von Zestar gleiche den schwarzen Klingen des [[Der Dybbuk|Dybbuk]]-Kults auf Zarat, und **vermutet einen gemeinsamen Pakt**. Das ist Rugirs Hypothese, nicht bestätigt. (Quelle: [[Rugirs Briefe - Session 26 - 09.12.2026]])
+
+## Session 27
+
+[[Harkas]] hat über den Schmied nichts herausgefunden — während der Belagerung wären Nachfragen aufgefallen —, will aber seine Augen und Ohren darauf ansetzen. Rugir grübelt weiter über den Schmied. (Quelle: [[Session 27 - 15.12.2026]])

@@ -84,3 +84,7 @@ Vereint, so glauben die Sucher, kehre er nicht als Gott zurück, sondern als **B
 - [[Rhusion]]
 - [[Aeres - Die Welt der schadhaften Mythen]]
 - [[Das Buch der ungeweinten Tränen]] · [[Zwei Reigen im Himmel]] · [[Dolorion]] · [[Celestials]]
+
+## Session 27
+
+[[Viri]] liest im [[Das Buch der ungeweinten Tränen|Buch der ungeweinten Tränen]] vom Apokrator. Sie hat den Namen seit ihrer Ankunft in Rhusion gehört, auch als Namen eines Ortes in der Stadt, ist sich aber nicht sicher, je von einem Gott dieses Namens gehört zu haben. (Quelle: [[Session 27 - 15.12.2026]])

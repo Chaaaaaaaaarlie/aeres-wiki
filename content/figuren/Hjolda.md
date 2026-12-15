@@ -2,7 +2,7 @@
 type: entity
 title: "Hjolda"
 created: 2026-05-12
-updated: 2026-11-09
+updated: 2026-12-15
 tags: [charakter, nsc, ehemaliger-spielercharakter]
 klasse: Waldläuferin
 herkunft: Irmethalas / Khazerai
@@ -84,3 +84,7 @@ Die Fink-Statue **vor dem Hypodrom** verursacht bei Hjolda jedes Mal ein unangen
 - [[Rakshasa-Assassine]]
 - [[Kalazar-Statue]]
 - [[Session 11 - 03.06.2026]]
+
+## Session 27
+
+[[Viri]] denkt beim Morgen im Pandocheon an Hjolda, die „wie vom Erdboden verschluckt" ist. (Quelle: [[Session 27 - 15.12.2026]])

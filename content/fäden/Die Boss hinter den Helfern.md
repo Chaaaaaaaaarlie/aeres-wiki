@@ -2,7 +2,7 @@
 type: concept
 title: "Die Boss hinter den Helfern"
 created: 2026-05-12
-updated: 2026-12-09
+updated: 2026-12-15
 tags: [offen-faden, rhusion, assassine, rakshasa]
 status: aufgelöst – Boss tot (Session 11), Hintermacht offen
 ---
@@ -71,3 +71,7 @@ Passend dazu zeigt auch die katzenhafte Gestalt aus [[Zion]]s Albträumen in der
 ## Nach Session 26 — Rugirs offizielle Einschätzung
 
 [[Rugir]] meldet dem [[Alabaster Kuratorium]]: Der Auftraggeber ist unbekannt, der Rakshasa war nur Werkzeug; Ziel war erkennbar ein Krieg zwischen dem [[Khûrkan Agravak]] und [[Rhusion]]. Den Verdacht des Khûr gegen das Despotat erwähnt er im Gutachten nicht. (Quelle: [[Rugirs Briefe - Session 26 - 09.12.2026]])
+
+## Session 27
+
+Die Gruppe beschließt, weiter nach dem Auftraggeber des Rakshasa zu suchen. [[Harkas]] teilt die Sorge: *„Nur weil das Schwert gebogen ist, heißt nicht, dass die ausführende Hand abgeschlagen wurde."* Er lässt Rugir die kodierten Instruktionen parallel zu [[Aoratos]] entschlüsseln. (Quelle: [[Session 27 - 15.12.2026]])

@@ -2,7 +2,7 @@
 type: entity
 title: "Khios"
 created: 2026-11-08
-updated: 2026-12-09
+updated: 2026-12-15
 tags: [aeres, weltkompendium, fraktion, nation, süden, wüste, sphinx, djinn]
 status: aktiv
 entity_type: nation
@@ -55,3 +55,7 @@ Man sagt, selbst die Ruinen in der zerklüfteten Landschaft von Khios seien **ä
 ## Nach Session 26 — Das Buch aus Khios
 
 [[Rugir]] fragt seinen Magister in einem privaten Brief nach dem alten Lederbuch aus Khios (Himmelsschiffe mit Tentakeln, Drachen mit Reitern — vermutlich [[Gith]] —, ein dritter Schiffstyp „nicht von dieser Welt"), legt Lyssas Zeichnung bei und vermutet einen Bezug zum [[Der Große Kataklysmus|Kataklysmus]]. Siehe [[Das Buch aus Khios]]. (Quelle: [[Rugirs Briefe - Session 26 - 09.12.2026]])
+
+## Session 27
+
+Lyssa sieht im Traum die Sterne, die ihr seit der Kindheit den Weg durch Khios weisen; die Sichel von Menes zeigt ihr die Sternbilder genau so, wie sie sie aus Khios kennt — und dazu fremde. Der Händler des [[Bernsteinauge]]s nennt sie „Tochter der Wüste". (Quelle: [[Session 27 - 15.12.2026]])

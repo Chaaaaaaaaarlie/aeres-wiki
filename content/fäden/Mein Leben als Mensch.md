@@ -2,9 +2,9 @@
 type: faden
 title: "Mein Leben als Mensch"
 created: 2026-11-18
-updated: 2026-11-18
+updated: 2026-12-15
 tags: [faden, buch, drache, drachengeborene, zion, aschefall, offen]
-status: open
+status: closed
 priorität: mittel
 ---
 
@@ -45,3 +45,7 @@ Ein in **Drakonisch** verfasstes Buch, das [[Zion]] in [[Session 23 - 28.10.2026
 - [[Artefakte aus dem Arbeitszimmer]] · [[Murmel mit dem Drachenauge]]
 - [[Tickbalang-Höhle]] · [[Chloro Verde]]
 - [[Session 23 - 28.10.2026]] · [[Session 25 - 18.11.2026]]
+
+## Session 27 — Verkauft
+
+Rugir verkauft das Buch im [[Bernsteinauge]] für **50 Gold**; der Händler bestimmt es als dritte Ausgabe. Rugirs Argument, das Buch verrate, wer die Menschen beobachte, beeindruckt ihn nicht. (Quelle: [[Session 27 - 15.12.2026]])

@@ -2,7 +2,7 @@
 type: entity
 title: "Harkas"
 created: 2026-05-12
-updated: 2026-12-09
+updated: 2026-12-15
 tags: [nsc, gefaehrlich, sokar-bruder]
 ---
 
@@ -80,3 +80,13 @@ In [[Session 11 - 03.06.2026]] kämpft Harkas an vorderster Front:
 - Wird vom Vater aus der engen Beratung ausgeschlossen, ringt um Fassung und stürmt wütend aus dem Zelt; Zion erkennt, dass ihn der Ausschluss kränkt.
 
 (Quelle: [[Session 26 - 09.12.2026]])
+
+## Session 27 — Besuch über den Balkon
+
+Nachts tritt Harkas über den Balkon in [[Rugir]]s Zimmer im [[Pandocheon Cirulalile]]: *„Seid ihr allein? In meinen Augen seid ihr der Einzige aus eurer Gruppe mit Grips."* Er übergibt eine **Abschrift der kodierten Instruktionen** aus dem Besitz des Rakshasa — das Original konnte er nicht unauffällig mitnehmen — und will eine Zweitmeinung ohne Eigeninteressen. Für einen Moment zeigt er etwas, das Rugir noch nie an ihm gesehen hat: **Verunsicherung**.
+
+- *„Ich vertraue niemandem."* — auch [[Aoratos]] nicht, einem Zauberer mit Ansehen im Imperium, in den Königreichen, im Despotat (das Wort spuckt er aus) und bei seinem Vater.
+- *„Nur weil das Schwert gebogen ist, heißt nicht, dass die ausführende Hand abgeschlagen wurde."* Sein Vater müsse an vielen Orten Feuer löschen; Harkas will den Mord an [[Sokar Karioka]] nicht ungesühnt lassen.
+- Über den Schmied (siehe [[Magische Mordwaffe]]) weiß er nichts; Nachfragen während der Belagerung wären aufgefallen. Er will seine Augen und Ohren darauf ansetzen. *„Wir werden uns wiedersehen."*
+- Er verschwindet über den Balkon (vermutlich per Flugzauber oder Ausrüstung).
+(Quelle: [[Session 27 - 15.12.2026]])

@@ -16,7 +16,7 @@ Welt-Hintergrund, Geschichte, Religions-Überblicke und große Konzepte, die sic
 - [[Welt & Hintergrund]]
 - [[Der Große Kataklysmus]] — offizielle Geschichtsschreibung ergänzt (Session 24)
 - [[Apokrator]] — Titel, Name Predatheon und „Usurpator" laut Buch der ungeweinten Tränen ergänzt
-- [[Das Buch der ungeweinten Tränen]] — neu: In-World-Visionsschrift über Dolorion, den Apokrator und die Celestials (Kap. III–IV)
+- [[Das Buch der ungeweinten Tränen]] — In-World-Visionsschrift über Dolorion, den Apokrator und die Celestials (Kap. III–IV); in Session 27 von Viri im erworbenen Sammelband gelesen
 - [[Karamanth]]
 - [[Geld und Währungen]]
 - [[Zeitrechnung]]
@@ -30,4 +30,4 @@ Welt-Hintergrund, Geschichte, Religions-Überblicke und große Konzepte, die sic
 
 ## Stadt-Übersichten
 
-- [[Rhusion]] — in Session 25 belagert und blockiert; in Session 26 durch die Verhandlung mit dem Khûr gerettet
+- [[Rhusion]] — in Session 25 belagert und blockiert; in Session 26 durch die Verhandlung mit dem Khûr gerettet; in Session 27 ziehen die Orks ab

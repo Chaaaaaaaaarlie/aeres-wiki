@@ -2,7 +2,7 @@
 type: faden
 title: "Sprechende Kristallkugel"
 created: 2026-07-08
-updated: 2026-11-04
+updated: 2026-12-15
 tags: [faden, artefakt, fae-verdacht, zarat, offen, ixtra]
 status: open
 priorität: mittel
@@ -108,3 +108,7 @@ Lyssa hält die Lektion für gelungen: Ixtra quengele deutlich weniger und könn
 - [ ] Was meinte der Tortle mit „seine Familie endlich gefunden" — und was hatte Ixtra ihm erzählt?
 - [ ] Was verursacht das Kratzen von innen?
 - [ ] Soll die Gruppe Ixtra befreien — und was würde dabei freigelassen?
+
+## Session 27 — Ein richtiger Junge
+
+Ixtra hängt an Elysias Gürtel. Er stellt nun Fragen, ohne gegen die Kugel zu pochen oder sich wehzutun (*„Ist das eine Fangfrage?"*, *„Ich bin jetzt ein richtiger Junge."*) und sagt: *„Ihr seid die ersten Leute, mit denen ich seit langem geredet habe."* Die Gruppe will ihn dem Händler des [[Bernsteinauge]]s nicht verkaufen. (Quelle: [[Session 27 - 15.12.2026]])

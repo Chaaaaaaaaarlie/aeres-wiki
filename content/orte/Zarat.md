@@ -2,7 +2,7 @@
 type: entity
 title: "Zarat"
 created: 2026-06-04
-updated: 2026-11-18
+updated: 2026-12-15
 tags: [ort, insel, ziel, assassine, seucheninsel]
 status: verlassen – Gruppe abgereist (Session 23); Viri lebenslang verbannt (Session 24)
 ---
@@ -124,3 +124,7 @@ In [[Session 24 - 04.11.2026]] erreicht die Gruppe auf der [[Cestus]] eine Antwo
 ## Session 25 — Der Ruf der Insel
 
 In [[Session 25 - 18.11.2026]] verfolgen zwei Dromonen die [[Cestus]] auf der Rückfahrt von Zarat bis zum eigenen Untergang; der Spielleiter kommentiert: *„Ihr habt potenziell die Pest an Bord. Diese Inseln gibt es nicht ohne Grund."* Die Schiffbrüchigen ertrinken lieber, als an Bord zu kommen. Die [[Kapitänin der Cestus|Kapitänin]] bezweifelt, dass Magie die Seuche heilen kann — sonst gäbe es die Insel nicht. Die Gruppe ist nach rund vier Tagen auf See ohne Krankheitsanzeichen. (Quelle: [[Session 25 - 18.11.2026]])
+
+## Session 27
+
+Viri fürchtet, dass das [[Hospiz St. Haramador]] in Rhusion von ihrem lebenslangen Bann von Zarat wissen könnte. (Quelle: [[Session 27 - 15.12.2026]])

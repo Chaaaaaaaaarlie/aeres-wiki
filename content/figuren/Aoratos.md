@@ -2,7 +2,7 @@
 type: entity
 title: "Aoratos"
 created: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-15
 tags: [nsc, mensch, zauberer, verdaechtig, raetselhaft]
 status: aktiv – Identität unbekannt
 entity_type: suspect
@@ -55,3 +55,11 @@ aliases: ["Aurathos", "Auratus", "der unbekannte Mensch", "Hochzauberer"]
 - [[Todgelichter]] · [[Ritual der 13 Stiche]] · [[Rakshasa]] · [[Die Boss hinter den Helfern]]
 - [[Zions Hunger]] · [[Die weiße Rose]] · [[Verdächtige]] · [[Menschen]]
 - [[Session 26 - 09.12.2026]]
+
+## Session 27 — Harkas' Misstrauen
+
+- [[Rugir]] findet Aoratos „nicht ganz geheuer"; auch [[Viri]] hält ihn für seltsam.
+- [[Harkas]] beschreibt ihn als **mächtigen Zauberer**, der viel Ansehen genießt — im Imperium, in den Königreichen, im Despotat und bei seinem Vater, dem Khûr. Harkas traut Magiern mit eigenen Interessen nicht und lässt die kodierten Instruktionen deshalb zusätzlich von Rugir entschlüsseln: *„Der Querschnitt aller Ergebnisse wird zeigen, wer die Wahrheit spricht."*
+- Das [[Tigerauge]] ist hastig verlassen. [[Zion]] vermutet, der Händler sei vor Aoratos geflohen — in Aoratos' Nähe habe sich sein Schatten so klein gemacht wie nie. Belegt ist das nicht.
+- Rugir fragt sich, ob Aoratos mit dem Khûr abgezogen oder noch in [[Rhusion]] ist. Die Gruppe will in der Bibliothek des Didaskaleions und im [[Hospiz St. Haramador]] nach ihm fragen.
+(Quelle: [[Session 27 - 15.12.2026]])

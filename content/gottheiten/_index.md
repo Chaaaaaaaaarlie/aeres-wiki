@@ -12,12 +12,12 @@ tags:
 Götter, die in Aeres verehrt (oder gefürchtet) werden. Für die breitere Pantheon-Übersicht: [[Götter & Tempel]].
 
 - [[Gottheiten der Menschen]]
-- [[Ilmater]] — Viris Gott; „Urtempel“ in der Tickbalang-Höhle befreit (Session 24); Viris Dankgebet (Session 26)
-- [[Mystra]]
+- [[Ilmater]] — Viris Gott; „Urtempel“ in der Tickbalang-Höhle befreit (Session 24); Viris Dankgebet (Session 26); Viri ringt mit dem Leid, das sie antreibt (Session 27)
+- [[Mystra]] — Gruppe will in der Bibliothek ihres Didaskaleions nach Aoratos forschen (Session 27)
 
 ## Gefallene und Engel
 
-- [[Dolorion]] — gefallener Engel Ilmaters; „Geliebter unter den Dienern des Gebundenen“ im [[Das Buch der ungeweinten Tränen|Buch der ungeweinten Tränen]]
+- [[Dolorion]] — gefallener Engel Ilmaters; „Geliebter unter den Dienern des Gebundenen“ im [[Das Buch der ungeweinten Tränen|Buch der ungeweinten Tränen]], das Viri in Session 27 liest
 - [[Gefallener Engel]] (Faden) — Gerät mit Engels-Hirnmasse, in Session 25 als „Geisterfalle für Engel“ identifiziert; dazu eine in den neuen Höllen gerupfte Engelsfeder ([[Artefakte aus dem Arbeitszimmer]])
 
 ## Pantheons (Weltkompendium)

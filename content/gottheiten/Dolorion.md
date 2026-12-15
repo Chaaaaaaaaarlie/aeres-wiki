@@ -91,3 +91,7 @@ Ixtra ([[Sprechende Kristallkugel]]) sagte auf die Frage nach „dem gefallenen 
 - [[Session 7 - 08.03.2026]]
 - [[Session 20 - 16.09.2026]]
 - [[Das Buch der ungeweinten Tränen]] · [[Prophezeiung der Tochter mit dem Licht der Leuchte]] · [[Zwei Reigen im Himmel]] · [[Apokrator]] · [[Celestials]]
+
+## Session 27
+
+[[Viri]] liest Kapitel III und IV des [[Das Buch der ungeweinten Tränen|Buchs der ungeweinten Tränen]], in denen Dolorion die Leuchte löscht und den Kniefall vor dem [[Apokrator]] verweigert. (Quelle: [[Session 27 - 15.12.2026]])

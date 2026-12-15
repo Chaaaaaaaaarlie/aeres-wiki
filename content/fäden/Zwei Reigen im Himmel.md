@@ -43,3 +43,7 @@ sources: ["[[Das Buch der ungeweinten Tränen - Kapitel III-IV - 15.12.2026]]"]
 - [[fäden/_index|Fäden-Übersicht]]
 - [[Das Buch der ungeweinten Tränen]] · [[Das Buch der ungeweinten Tränen - Kapitel III-IV - 15.12.2026]]
 - [[Apokrator]] · [[Dolorion]] · [[Celestials]] · [[Ilmater]] · [[Der Große Kataklysmus]] · [[Arkontische Scherbe]]
+
+## Session 27
+
+Viri liest Kapitel IV und bleibt verwirrt zurück. Den Namen [[Apokrator]] kennt sie aus Rhusion, auch als Ortsnamen; von einem Gott dieses Namens weiß sie nichts. (Quelle: [[Session 27 - 15.12.2026]])

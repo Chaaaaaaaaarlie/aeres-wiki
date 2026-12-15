@@ -2,7 +2,7 @@
 type: entity
 title: "Bernsteinauge"
 created: 2026-05-12
-updated: 2026-12-09
+updated: 2026-12-15
 tags: [ort, unterwelt, riskant, aktiv]
 status: aktiv
 ---
@@ -97,3 +97,15 @@ Auf der Rückfahrt plant die Gruppe in [[Session 25 - 18.11.2026]], die gefährl
 ## Session 26
 
 [[Viri]] bittet den [[Princeps Orpheon von Lutaxa|Princeps]] um das Buch aus dem Bernsteinauge; er will sehen, was er tun kann — ohne dass sie ihm sagen musste, wo es liegt. (Quelle: [[Session 26 - 09.12.2026]])
+
+## Session 27 — Der große Tausch
+
+Der Händler begrüßt die „Helden von Rhusion" — dass die Gruppe den Rakshasa erlegt hat, kann er sich zusammenreimen.
+
+- **Verkauf:** [[Mein Leben als Mensch]] (dritte Ausgabe) für 50 Gold, die [[Verfluchte Schuppenrüstung]] für 400 Gold, dazu zwei Quecksilberphiolen.
+- **Tausch für die Halskrause aus fremdartigem Leder:** ein **Homunkulus**, dem der Händler auf Infernalisch Befehle gibt, bringt eine Schatulle. Viri erhält die **Träne der Leidenden** (Blutfiole), Elysia wählt die **Sichel von Menes** statt eines Illusions-Kartendecks mit 34 Karten.
+- [[Viri]] erhält endlich **ihr reserviertes Buch** (von Zion „das Engelsbuch" genannt, 100 Gold); darin steht [[Das Buch der ungeweinten Tränen]].
+- Zum Zahnrad (Kreiszeichen der Zwergenmutter): Sein Lieferant beteuere weiter, es sei ein Kultgegenstand; Rugir spürt, dass der Händler nicht alles sagt.
+- Der Schutz des Bernsteinauges gilt im Zusammenhang mit dem [[Tigerauge]], nicht gegenüber [[Chloro Verde]].
+- Die Gruppe geht zufrieden — der Händler wirkt noch zufriedener. Ob die Restschuld für den Bag of Holding beglichen wurde, bleibt unklar.
+(Quelle: [[Session 27 - 15.12.2026]])

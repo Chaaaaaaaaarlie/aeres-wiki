@@ -53,3 +53,7 @@ Am 15.12.2026 erhielt die Gruppe als Handout Kapitel III–IV des [[Das Buch der
 **Der Text stützt keine Verbindung zum Buch aus Khios:** Er ist lesbar, enthält keine Bilder, nennt weder Khios noch Nautilus-Schiffe, Drachenreiter oder einen dritten Schiffstyp und gibt keine Herkunft an. Deshalb **nicht verknüpft**, nur als Frage notiert.
 
 - [ ] Gibt es eine Verbindung zwischen dem Buch aus Khios und dem Buch der ungeweinten Tränen?
+
+## Session 27
+
+[[Elysia]] nennt beim Frühstück die Schiffe und Zeichnungen aus diesem Buch als einen Grund, mit der Gruppe weiterzureisen. Rugirs Brief an den Magister ist zur Post gegeben; Antworten sind erst in Tagen zu erwarten. (Quelle: [[Session 27 - 15.12.2026]])

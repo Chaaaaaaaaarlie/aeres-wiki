@@ -2,9 +2,9 @@
 type: faden
 title: "Belagerung von Rhusion"
 created: 2026-11-18
-updated: 2026-12-09
+updated: 2026-12-15
 tags: [faden, rhusion, belagerung, krieg, khurkan-agravak, offen]
-status: open
+status: resolved
 priorität: mittel
 ---
 
@@ -48,3 +48,7 @@ In der zweiten Nacht der Rückreise geht [[Elysia|Lyssa]] an Deck und sieht in d
 - [x] Wer blockiert den Hafen? → orkische Kriegsgaleeren des Khûrkan Agravak
 - [ ] Zieht das Heer tatsächlich ab?
 - [ ] Richtet sich der Zorn des Khûr nun gegen das Despotat — droht ein neuer Krieg?
+
+## Session 27 — Abzug
+
+Der [[Khûr Mundzuk|Khûr]] ist mit Sokars Leichnam bereits abgereist; seine niederen Kommandeure organisieren den Abzug der Zehntausenden. Die Checkpoints in der Stadt gibt es nicht mehr. Der Faden gilt damit als gelöst. (Quelle: [[Session 27 - 15.12.2026]])

@@ -56,3 +56,7 @@ sources: ["[[Das Buch der ungeweinten Tränen - Kapitel III-IV - 15.12.2026]]"]
 - [[fäden/_index|Fäden-Übersicht]]
 - [[Das Buch der ungeweinten Tränen]] · [[Das Buch der ungeweinten Tränen - Kapitel III-IV - 15.12.2026]]
 - [[Dolorion]] · [[Ilmater]] · [[Celestials]] · [[Viri]] · [[Die weiße Rose]] · [[Fall der Offenbarung]]
+
+## Session 27
+
+Viri liest die Prophezeiung selbst. Sie sieht Parallelen zu ihrem Leben, **denkt aber nicht, dass von ihr die Rede ist**. (Quelle: [[Session 27 - 15.12.2026]])

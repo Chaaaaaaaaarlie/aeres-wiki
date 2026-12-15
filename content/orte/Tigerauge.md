@@ -2,7 +2,7 @@
 type: entity
 title: "Tigerauge"
 created: 2026-05-12
-updated: 2026-11-09
+updated: 2026-12-15
 tags: [ort, schwarzmarkt, aktiv]
 status: aktiv
 ---
@@ -105,3 +105,12 @@ Konsequenz: Jai bleibt vorerst unangetastet, aber unter scharfer Beobachtung.
 - [[Halbling-Wahrsagerin]] – hat unabhängig auf Tigerauge hingewiesen
 - [[Falsche Identitäten]]
 - [[Hafensabotage]]
+
+## Session 27 — Verlassen
+
+[[Zion]], [[Elysia]] und [[Viri]] wollen den Händler nach [[Aoratos]] fragen. Das Haus steht noch, ist aber verschlossen und dunkel. Viri öffnet das Schloss beim zweiten Versuch.
+
+- Der Laden ist **ausgeräumt und hastig verlassen**: umgefallener Schriftrollenständer, ungereinigte Asche in der Feuerschale, Geruch von kalter Asche und Gewürzen, keine Papiere, kein Geld, Schleifspuren einer Truhe über den Tresen.
+- Am Treppenaufgang zu den privaten Gemächern steht ein **ausgestopfter Tabaxi** (Waldläufer mit Kurzschwert und Bogen) mit dem Zettel *„Beim nächsten Mal vielleicht."* Es wirkt eher privat als wie eine Botschaft an die Gruppe — ein Rivale oder jemand, der sein Wort brach?
+- Zion vermutet eine Flucht vor Aoratos. Was aus [[Blutpakt des Tigerauge|Zions Blutpakt]] wird, ist offen.
+(Quelle: [[Session 27 - 15.12.2026]])

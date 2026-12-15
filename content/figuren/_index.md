@@ -2,7 +2,7 @@
 type: meta
 title: "Figuren-Übersicht"
 created: 2026-05-12
-updated: 2026-12-09
+updated: 2026-12-15
 tags:
   - meta/index
   - domain/characters
@@ -29,20 +29,20 @@ NSCs und SCs der Aeres-Kampagne. Im Frontmatter nach `role` und `entity_type` fi
 - [[Elmar Kassar]]
 - [[Halbling-Wahrsagerin]]
 - ![[Token Hjolda.webp|48]] [[Hjolda]] — ehemaliger SC (Spielerin ausgeschieden); seit Session 11 Leibwache von [[Aspasia Cortiso|Aspasia]]
-- ![[Token Harkas.webp|48]] [[Harkas]] — vom Vater aus der Beratung ausgeschlossen (Session 26)
+- ![[Token Harkas.webp|48]] [[Harkas]] — übergibt Rugir heimlich eine Abschrift der kodierten Instruktionen; misstraut Aoratos (Session 27)
 - [[Jada]]
 - [[Kapitänin der Cestus]] — misstraut der Gruppe nach der Seeschlacht (Session 25)
 - ![[Token Mirene Calath.webp|48]] [[Mirene Calath]]
 - [[Saria]]
 - [[Schwester Elva]]
-- [[Ventus]] — Geistbegleiter, wohnt seit Session 23 in Elysia; von ihr in Session 25 angerufen
+- [[Ventus]] — Geistbegleiter, wohnt seit Session 23 in Elysia; Elysia träumt seine Erinnerungen (Session 27)
 - [[Zahir]]
 
 ## NSCs — Politik & Adel
 
-- ![[Token Aspasia Cortiso.webp|48]] [[Aspasia Cortiso]] — beschreibt Sokars Tätowierungen (Session 26)
+- ![[Token Aspasia Cortiso.webp|48]] [[Aspasia Cortiso]] — erzählt, wie sie Sokar kennenlernte; vom Khûr zurückgelassen (Session 27)
 - [[Severian Cortiso]] — Aspasias Vater (neu, Session 26)
-- [[Khûr Mundzuk]] — Herrscher des Khûrkan Agravak, Sokars Vater; kündigt den Abzug von Rhusion an (neu, Session 26)
+- [[Khûr Mundzuk]] — Herrscher des Khûrkan Agravak, Sokars Vater; mit Sokars Leichnam abgereist (Session 27)
 - ![[Token Princeps Orpheon von Lutaxa.webp|48]] [[Princeps Orpheon von Lutaxa]] — zahlt 2.500 Gold (Session 26)
 - ![[Token Sokar Karioka.webp|48]] [[Sokar Karioka]]
 
@@ -59,4 +59,4 @@ NSCs und SCs der Aeres-Kampagne. Im Frontmatter nach `role` und `entity_type` fi
 - [[Rakshasa-Assassine]] — in Session 22 getötet, soll laut Kristallkugel zurückkehren
 - [[Unbekannte Frau]]
 - [[Falsche Fährte]]
-- [[Aoratos]] — unbekannter „Hochzauberer“ im Zelt des Khûr, Hochzeitsgast; Zions Schatten fürchtet ihn (neu, Session 26)
+- [[Aoratos]] — unbekannter „Hochzauberer“ im Zelt des Khûr, Hochzeitsgast; Zions Schatten fürchtet ihn; Harkas traut ihm nicht (Session 27)

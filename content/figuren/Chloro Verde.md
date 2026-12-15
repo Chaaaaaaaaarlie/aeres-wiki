@@ -2,7 +2,7 @@
 type: entity
 title: "Chloro Verde"
 created: 2026-05-12
-updated: 2026-11-18
+updated: 2026-12-15
 tags: [nsc, hafen, schattennetz, ungeklärt, informationshändlerin]
 status: aktiv – erstmalig getroffen in Session 9; Reichweite reicht bis auf offene See (Session 15)
 ---
@@ -116,3 +116,7 @@ Die Gruppe hat die Rubine behalten. Bereits die Erwähnung ihres Namens lässt d
 ## Session 25 — Erinnerung an Bord
 
 Auf der Rückfahrt erinnert sich [[Zion]] beim Lesen von [[Mein Leben als Mensch]] an einen Drachengeborenen oder Echsenmenschen bei der „alten Schreckschrulle" — gemeint ist Chloro Verde. [[Elysia|Lyssa]] rechnet damit, dass sie die Gruppe nach der Rückkehr nach [[Rhusion]] umbringen will, weil sie die untergeschobene Beholder-Attrappe inzwischen durchschaut hat. (Quelle: [[Session 25 - 18.11.2026]])
+
+## Session 27
+
+Der Händler des [[Bernsteinauge]]s stellt klar: Sein Schutz gilt für die Abmachung mit dem [[Tigerauge]], doch bei Chloro Verde, die ihn selbst bestehlen wollte, zählt sein Wort wenig. Er meint aber, nach der Rettung der Stadt werde kaum jemand die Gruppe angreifen. Beim ausgestopften Tabaxi im verlassenen Tigerauge fürchtet [[Zion]] kurz, Chloro Verde stecke dahinter. (Quelle: [[Session 27 - 15.12.2026]])

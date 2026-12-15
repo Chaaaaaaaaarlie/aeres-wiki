@@ -67,3 +67,7 @@ Nach der Begegnung mit [[Aoratos]] sagt [[Viri]] in der Kutsche, man solle nicht
 Im [[Das Buch der ungeweinten Tränen|Buch der ungeweinten Tränen]] (Kap. III, 9) liegt [[Dolorion]]s Schale zerbrochen im Staub, „und wo ihre Scherben die Erde berührten, wuchs **weißer Dorn**". Ob das mit Viris weißer Dornenrose zusammenhängt, ist **offen** (Quelle: [[Das Buch der ungeweinten Tränen - Kapitel III-IV - 15.12.2026]]). Siehe auch [[Prophezeiung der Tochter mit dem Licht der Leuchte]].
 
 - [ ] Besteht ein Zusammenhang zwischen dem weißen Dorn aus Dolorions Schale und der weißen Rose?
+
+## Session 27
+
+Viri betrachtet die Rose am Morgen und denkt an die Warnung des Loxodons, dass nicht alle um sie herum sind, was sie zu sein scheinen. Sie geht in Gedanken jede Gefährtin und jeden Gefährten durch. (Quelle: [[Session 27 - 15.12.2026]])

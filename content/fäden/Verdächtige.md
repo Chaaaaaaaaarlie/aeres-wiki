@@ -2,7 +2,7 @@
 type: concept
 title: "Verdächtige"
 created: 2026-05-12
-updated: 2026-12-09
+updated: 2026-12-15
 tags: [moc, verdächtige]
 status: aktiv
 ---
@@ -42,3 +42,11 @@ status: aktiv
 - [[Despotat Bukhevala]] — vom Khûr als Nutznießer verdächtigt (unbewiesen).
 
 (Quelle: [[Session 26 - 09.12.2026]])
+
+## Session 27 — Misstrauen gegen Aoratos wächst
+
+- [[Aoratos]] — [[Harkas]] traut ihm nicht (mächtiger Zauberer mit Ansehen im Imperium, in den Königreichen und im Despotat) und lässt die kodierten Instruktionen deshalb heimlich von [[Rugir]] gegenentschlüsseln. Der Händler des [[Tigerauge]]s hat seinen Laden hastig geräumt — Zion vermutet eine Flucht vor Aoratos. Weiterhin kein Beweis.
+- Hintermacht des [[Rakshasa-Assassine|Rakshasa]] — Harkas: *„Nur weil das Schwert gebogen ist, heißt nicht, dass die ausführende Hand abgeschlagen wurde."* (siehe [[Die Boss hinter den Helfern]])
+- Unbekannter **Karikaturenzeichner** (Halbelf) — zeichnete Zion mit seinem gewohnten Gesicht, obwohl dieser verwandelt war, und verschwand danach. Absicht unklar.
+
+(Quelle: [[Session 27 - 15.12.2026]])

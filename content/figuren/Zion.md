@@ -2,7 +2,7 @@
 type: entity
 title: "Zion"
 created: 2026-05-12
-updated: 2026-12-09
+updated: 2026-12-15
 tags: [charakter, spielercharakter]
 volk: Changeling
 klasse: Kämpfer
@@ -261,3 +261,13 @@ In [[Session 9 - 15.04.2026]]: Als [[Chloro Verde]]s Schatten länger wird, **ve
 - Feiert im [[Pandocheon Cirulalile]] ausgiebig, wird von Lyssa und Viri eingeschlossen, träumt von gesichtslosen Kindern und einem blinzelnden Mond und erwacht mit heftigen Kopfschmerzen.
 
 (Quelle: [[Session 26 - 09.12.2026]])
+
+## Session 27
+
+- Wird von der Stimme seiner Schwester geweckt (*„Zion, du liegst auf meinen Haaren"*); sein Schwert trägt nun die Eigenschaften einer **Waffe der Warnung** (Vorteil auf Initiative, kein Überraschen im Schlaf).
+- Heftiger Kater; sein Schatten scheint ihm beim Übergeben auf den Rücken zu klopfen. Verspricht Lyssa, abends nur Saft zu trinken.
+- Altes Ziel: magische Adern finden, um seiner Schwester einen eigenen Körper zu geben.
+- Ist als „Allerweltsgesicht von Rhusion" unterwegs — ein Karikaturenzeichner malt ihn dennoch mit dem Gesicht, das er der Gruppe zeigt. Zion ist beunruhigt.
+- Vermutet, der Händler des [[Tigerauge]]s sei vor [[Aoratos]] geflohen.
+- Träumt vom Blut-Tor in der Terrassenstadt und lässt das Schwert am Ende freiwillig trinken (siehe [[Zions Hunger]]).
+(Quelle: [[Session 27 - 15.12.2026]])

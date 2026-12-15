@@ -2,7 +2,7 @@
 type: meta
 title: "Sessions-Übersicht"
 created: 2026-05-12
-updated: 2026-12-09
+updated: 2026-12-15
 tags:
   - meta/index
   - domain/sessions
@@ -11,6 +11,7 @@ tags:
 
 Chronologische Session-Recaps. Neueste oben.
 
+- [[Session 27 - 15.12.2026]]
 - [[Session 26 - 09.12.2026]]
 - [[Session 25 - 18.11.2026]]
 - [[Session 24 - 04.11.2026]]

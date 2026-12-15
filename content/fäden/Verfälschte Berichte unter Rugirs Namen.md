@@ -2,7 +2,7 @@
 type: concept
 title: "Verfälschte Berichte unter Rugirs Namen"
 created: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-15
 tags:
   - domain/threads
   - faden
@@ -43,3 +43,7 @@ sources: ["[[Session 20 - 16.09.2026]]", "[[Rugirs Briefe - Session 26 - 09.12.2
 - [[fäden/_index|Fäden-Übersicht]]
 - [[Rugir]] · [[Rugirs wahrer Name]] · [[Alabaster Kuratorium]]
 - [[Session 20 - 16.09.2026]] · [[Session 26 - 09.12.2026]] · [[Rugirs Briefe - Session 26 - 09.12.2026]]
+
+## Session 27
+
+Rugir gibt seine Briefe (auch den privaten an den Magister) zur Post; mit einer Antwort ist erst nach Tagen zu rechnen. Eine Kuratoriums-Zweigstelle in [[Rhusion]] gibt es nicht. (Quelle: [[Session 27 - 15.12.2026]])

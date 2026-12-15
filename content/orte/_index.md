@@ -2,7 +2,7 @@
 type: meta
 title: "Orte-Übersicht"
 created: 2026-05-12
-updated: 2026-12-09
+updated: 2026-12-15
 tags:
   - meta/index
   - domain/locations
@@ -36,15 +36,15 @@ Schauplätze und Begegnungsorte in Rhusion und darüber hinaus. Für die Stadt s
 
 - [[Dreiankerkrone]]
 - [[Salzhund]]
-- [[Pandocheon Cirulalile]] — teuerstes Etablissement Rhusions, Unterkunft der Gruppe ab Session 26 (neu)
+- [[Pandocheon Cirulalile]] — teuerstes Etablissement Rhusions, Unterkunft der Gruppe ab Session 26; Ruhetag in Session 27
 - [[Zum gesplitterten Zahn]]
 - [[Gähnender Schacht]]
 - [[Krokodil-Versteck]]
 
 ## Rhusion — Märkte, Häuser & Auktion
 
-- [[Tigerauge]]
-- [[Bernsteinauge]] — Ziel der Tauschpläne für die gefährlichen Funde (Session 25)
+- [[Tigerauge]] — hastig verlassen, ausgestopfter Tabaxi (Session 27)
+- [[Bernsteinauge]] — großer Tausch: Rüstung, Drachenbuch, Halskrause gegen Gold, Blutfiole, Mondsichel und Viris Buch (Session 27)
 - [[Cestus]] — Reiseschiff der Gruppe (Session 25: Seeschlacht, Riese im Meer; Session 26: von Ork-Dromonen eskortiert, Gruppe geht an Land)
 - [[Daskirion]]
 
@@ -55,3 +55,5 @@ Schauplätze und Begegnungsorte in Rhusion und darüber hinaus. Für die Stadt s
 - [[Leitwacht]] — Siedlung auf Zarat, Leprakolonie unter Halo-Zauber von Calderion Yolob
 - [[Dybbuk-Nest]] — Kultistenlichtung mit Hütte und Leichengrube; Dybbuk in Session 17 zerstört
 - [[Tickbalang-Höhle]] — Höhle im Südosten Zarats; in Session 23 verlassen, laut Brief (Session 24) frei von Dunkelheit; Funde in Session 25 identifiziert
+
+*Stand [[Session 27 - 15.12.2026]]: keine neuen Orte; aktualisiert wurden [[Bernsteinauge]], [[Tigerauge]], [[Pandocheon Cirulalile]], [[Hospiz St. Haramador]], [[Cestus]], [[Zarat]], [[Zum gesplitterten Zahn]] und [[Thesparis]]. Velathri (Ort des Festes, auf dem Aspasia Sokar kennenlernte) hat noch keine eigene Seite.*

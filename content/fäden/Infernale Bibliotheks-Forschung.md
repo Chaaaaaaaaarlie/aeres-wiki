@@ -2,7 +2,7 @@
 type: concept
 title: "Infernale Bibliotheks-Forschung"
 created: 2026-05-12
-updated: 2026-12-09
+updated: 2026-12-15
 tags: [hinweis, rugir, daskirion, infernal]
 status: neu
 ---
@@ -67,3 +67,7 @@ In [[Session 25 - 18.11.2026]] erkennt [[Rugir]] die verschlüsselten Schriften 
 ## Session 26 — Briefe aus der Hand gegeben
 
 Die doppelt verschlüsselten infernalischen Briefe liegen nach der Verhandlung im Zelt von [[Khûr Mundzuk]]; [[Aoratos]] will sie entschlüsseln. Rugirs geplante Recherche in der Bibliothek ist damit vorerst ohne die Originale. Rugir will am nächsten Tag einen Laden suchen, in dem man Zauberrollen kopieren kann. (Quelle: [[Session 26 - 09.12.2026]])
+
+## Session 27 — Eine Abschrift für Rugir
+
+Nachts übergibt [[Harkas]] [[Rugir]] heimlich eine **Abschrift der kodierten Instruktionen** — das Original konnte er nicht unauffällig mitnehmen. Er will eine unabhängige Zweitmeinung, weil er [[Aoratos]] nicht traut. Rugir will die Nacht durcharbeiten, um die Schrift zu knacken; die Recherche in der Bibliothek von Mystras Didaskaleion (auch zu Aoratos) ist als nächster Schritt geplant. Rugirs Lektüre der Teufelsbücher hat sich damit erneut ausgezahlt: Er besitzt nun wieder Material zur Entschlüsselung. (Quelle: [[Session 27 - 15.12.2026]])

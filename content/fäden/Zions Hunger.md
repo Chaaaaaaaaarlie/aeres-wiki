@@ -2,7 +2,7 @@
 type: concept
 title: "Zions Hunger"
 created: 2026-05-12
-updated: 2026-12-09
+updated: 2026-12-15
 tags: [offen, zion, inneres]
 priorität: hoch
 ---
@@ -237,3 +237,14 @@ In [[Session 25 - 18.11.2026]] spricht Zion erstmals offen vor der Gruppe über 
 
 - [ ] Warum fürchtet der Schatten Aoratos?
 - [ ] Wo liegt die Stadt aus dem Traum, und wer sind die gesichtslosen Kinder?
+
+## Session 27 — Das Tor aus Blut
+
+- **Morgen:** Die Schwester weckt Zion so, wie sie es früher tat (*„Zion, du liegst auf meinen Haaren"*), kichert und nennt ihn Idiot. Das Schwert hat nun die Eigenschaften einer **Waffe der Warnung**. Sie ist laut Zion „ungewöhnlich freundlich". Beim Übergeben scheint ihm sein Schatten auf den Rücken zu klopfen.
+- **Viri** versteht sich offenbar mit der Schwester; sie sagt, es habe sich nicht schlecht angefühlt, als „sie" etwas von ihrem Blut nahm, sie habe etwas zurückgegeben. Zion warnt sie.
+- **Ziel:** Zion will weiterhin magische Adern finden, um ihr einen eigenen Körper zu geben.
+- **Traum:** Wieder die Stadt mit Kuppeln und Türmen, diesmal in Terrassen. Die gesichtslosen Kinder zeigen auf ein Tor, Blut strömt durch die Gassen und aus den Kindern. Die Schwester bettelt vor Hunger und wirft ihm vor, Fremde seien ihm wichtiger. Zion widersteht dem Zwang (natürliche 20) und öffnet das Tor; ein Meer aus Blut schlägt ihm entgegen, das Schwert saugt es auf, ohne dass ein Tropfen die Kinder trifft. *„Fütter mich doch endlich, Bruder, und lass uns zusammen so mächtig werden, wie wir es uns immer gewünscht haben. Um es ihr dann heimzuzahlen."* — Bei diesem Satz **lässt Zion sie trinken**, spürt die Macht eines Gottes und geht durch das Tor. Am Morgen glüht das Schwert so schwach wie am Vortag.
+(Quelle: [[Session 27 - 15.12.2026]])
+
+- [ ] Wem will die Schwester es „heimzahlen"?
+- [ ] Was liegt hinter dem Tor — und welche Folgen hat es, dass Zion sie freiwillig trinken ließ?

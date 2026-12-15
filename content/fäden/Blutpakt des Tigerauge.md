@@ -2,7 +2,7 @@
 type: concept
 title: "Blutpakt des Tigerauge"
 created: 2026-05-12
-updated: 2026-05-12
+updated: 2026-12-15
 tags: [offen, zion, tigerauge, pakt]
 priorität: hoch
 ---
@@ -55,3 +55,7 @@ Implikation für Zions Schwester / das Schwert: Wenn Jai ein Rakshasa ist und de
 - [[Zion]]
 - [[Tigerauge]]
 - [[Zions Hunger]]
+
+## Session 27
+
+Das [[Tigerauge]] ist verlassen, der Händler verschwunden. Was das für Zions Pakt und die Schatten-Abgabe bedeutet, ist offen. (Quelle: [[Session 27 - 15.12.2026]])

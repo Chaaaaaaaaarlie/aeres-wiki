@@ -2,7 +2,7 @@
 type: entity
 title: "Sir Aschefall"
 created: 2026-06-04
-updated: 2026-12-09
+updated: 2026-12-15
 tags: [charakter, spielercharakter, drachengeboren]
 status: aktiv – Spielercharakter (ersetzt Hjolda)
 ---
@@ -180,3 +180,7 @@ Aschefall wird in [[Session 11 - 03.06.2026]] eingeführt und ist der **künftig
 - Baut im [[Pandocheon Cirulalile]] eine Halblingspyramide, schafft es betrunken in voller Rüstung ins Bett und wird eingeschlossen.
 
 (Quelle: [[Session 26 - 09.12.2026]])
+
+## Session 27
+
+Hungrig und verkatert beim Frühstück fragt Aschefall, ob die Gruppe zusammenbleibt, nachdem das gemeinsame Ziel erreicht ist; er selbst sei Söldner, sein Ziel hänge davon ab, wer ihn bezahlt. Er begleitet Rugir zum Schriftrollenhändler und begrüßt dessen neue Zauber. (Gesprochen vom Spielleiter, da sein Spieler fehlt.) (Quelle: [[Session 27 - 15.12.2026]])

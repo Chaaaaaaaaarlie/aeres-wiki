@@ -2,7 +2,7 @@
 type: domain
 title: "Rhusion"
 created: 2026-05-12
-updated: 2026-12-09
+updated: 2026-12-15
 tags: [welt, freie-stadt, schauplatz]
 ---
 
@@ -81,3 +81,7 @@ In der Nacht der Rückkehr sieht [[Elysia|Lyssa]] von der [[Cestus]] aus Rhusion
 ## Nach Session 26 — Rugirs Briefe aus dem Pandocheon
 
 [[Rugir]] schreibt im [[Pandocheon Cirulalile]] sein Gutachten an das [[Alabaster Kuratorium]] und einen privaten Brief an seinen Magister. Darin: Die Mordklinge stammt vom Schmied **Zestar aus Rhusion**; der Auftraggeber des Mordes wollte einen Krieg zwischen dem [[Khûrkan Agravak]] und Rhusion. (Quelle: [[Rugirs Briefe - Session 26 - 09.12.2026]])
+
+## Session 27
+
+Die Orks ziehen ab; die Checkpoints in der Stadt sind aufgehoben. Ein Karikaturenzeichner wirbt auf der Straße um Kunden. Der Schriftrollenhändler nahe dem Großmarkt am Silberbrunnen verlangt hohe Preise, die laut [[Rugir]] Magie den Reichen vorbehalten sollen. Eine Zweigstelle des [[Alabaster Kuratorium]]s gibt es hier nicht. Den Namen [[Apokrator]] trägt auch ein Ort in der Stadt. (Quelle: [[Session 27 - 15.12.2026]])

@@ -244,3 +244,14 @@ Viri ist nicht als Gast zur Hochzeit gekommen, sondern weil sie Sokars Männer h
 ## Mögliche Bezüge: Buch der ungeweinten Tränen (Handout 15.12.2026)
 
 Die **Prophezeiung** in Kapitel III des [[Das Buch der ungeweinten Tränen|Buchs der ungeweinten Tränen]] spricht von einer „Tochter aus jenem Hause" — einem Haus mit Ilmaters gebundenen Händen an der Tür —, unter deren Haut beim Heilen das Licht einer Leuchte brennt. Mehrere Motive erinnern an Viri (Heilerin, Ilmater, golden leuchtende Adern in [[Session 20 - 16.09.2026]], ihr Dorf, das brannte, die [[Die weiße Rose|weiße Dornenrose]]). Der Text nennt sie aber **nicht**; ein Bezug ist **reine Spekulation**. → [[Prophezeiung der Tochter mit dem Licht der Leuchte]] (Quelle: [[Das Buch der ungeweinten Tränen - Kapitel III-IV - 15.12.2026]])
+
+## Session 27
+
+- Zählt die neuen Knoten an ihrem Knotenband und spürt, wie viel Leid sie aufgenommen hat und wie sehr es sie antreibt; fragt sich, was [[Ilmater]] dazu sagen würde. Denkt an die Warnung des Loxodons ([[Die weiße Rose]]) und mustert in Gedanken ihre Gefährten.
+- Ziel: herausfinden, wer sie wirklich ist und wohin sie gehört.
+- Bezahlt 10 Silber für ein Gruppenbild beim Karikaturenzeichner.
+- Erhält im [[Bernsteinauge]] die **Träne der Leidenden** (Blutfiole, golden gefasst mit gebundenen Händen; Zauberfokus) und gibt ihr Blut hinein — sowie endlich **ihr reserviertes Buch**.
+- Öffnet das Schloss des verlassenen [[Tigerauge]]s und findet den ausgestopften Tabaxi.
+- Liest nachts das [[Das Buch der ungeweinten Tränen|Buch der ungeweinten Tränen]] (Kapitel III–IV). Sie sieht Parallelen zu ihrem Leben, denkt aber nicht, dass von ihr die Rede ist.
+- Will im [[Hospiz St. Haramador]] nach Aoratos fragen — sofern man sie trotz ihres Banns von [[Zarat]] einlässt. Speer und Dolch liegen noch in der Kajüte der [[Cestus]].
+(Quelle: [[Session 27 - 15.12.2026]])

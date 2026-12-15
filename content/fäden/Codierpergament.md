@@ -2,7 +2,7 @@
 type: concept
 title: "Codierpergament"
 created: 2026-06-04
-updated: 2026-06-04
+updated: 2026-12-15
 tags: [hinweis, beweismittel, chiffre, krokodil-versteck]
 status: dekodiert
 ---
@@ -48,3 +48,7 @@ Sechs Sigillen-Cluster: je ein Stern/Kreuz aus **Dreiecken** (mit unterschiedlic
 - [[Rugir]]
 - [[Hjolda]]
 - [[Session 11 - 03.06.2026]]
+
+## Session 27 — Harkas' Abschrift
+
+Nicht zu verwechseln mit dem Chiffre-Schlüssel aus dem Krokodil-Versteck: [[Harkas]] übergibt [[Rugir]] eine **Abschrift der kodierten Instruktionen** aus der [[Tickbalang-Höhle]] (infernalisch und zusätzlich verschlüsselt), die [[Aoratos]] entschlüsseln soll. Rugir soll eine unabhängige Zweitmeinung liefern. Ob der hier dokumentierte Schlüssel dabei hilft, ist offen. (Quelle: [[Session 27 - 15.12.2026]])

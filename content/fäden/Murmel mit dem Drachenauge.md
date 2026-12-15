@@ -2,7 +2,7 @@
 type: faden
 title: "Murmel mit dem Drachenauge"
 created: 2026-11-18
-updated: 2026-11-18
+updated: 2026-12-15
 tags: [faden, artefakt, zion, tickbalang-höhle, auge, offen]
 status: open
 priorität: hoch
@@ -54,3 +54,7 @@ Trotz Rugirs *Alarm* auf dem Beutel verspürt Zion den Drang erneut, diesmal ver
 - [[Zions Hunger]] · [[Artefakte aus dem Arbeitszimmer]] · [[Mein Leben als Mensch]]
 - [[Tickbalang-Höhle]] · [[Bernsteinauge]]
 - [[Session 23 - 28.10.2026]] · [[Session 25 - 18.11.2026]]
+
+## Session 27
+
+Die Gruppe erwägt, die Murmel im [[Bernsteinauge]] zu verkaufen. Rugir ist dagegen, weil man dafür preisgeben müsste, wer hindurchschaut; Zion gibt zu bedenken, dass derjenige ohnehin weiß, was im Beutel liegt. Die Murmel bleibt im Bag of Holding. (Quelle: [[Session 27 - 15.12.2026]])

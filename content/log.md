@@ -22,6 +22,17 @@ Format:
 
 ---
 
+## [2026-12-15] transkript | Session 27 - Ruhetag: Bernsteinauge, das leere Tigerauge und Harkas' Abschrift
+
+- Quelle: Craig-Audio `craig-DFIv0xJrkM0n-aU4t2eCh_1op_m-.flac.zip`, WhisperX `large-v3`, 2899 Segmente, ca. 3h 35min, 7 Korrekturen; Rohtranskript unter `.raw/session-transcripts/Session 27 - 15.12.2026.md`
+- Zusammenfassung: [[Session 27 - 15.12.2026]]
+- Erstellte Seiten: [[Session 27 - 15.12.2026]], [[Transcript - Session 27 - 15.12.2026]]
+- Aktualisierte Seiten: [[Aoratos]], [[Harkas]], [[Chloro Verde]], [[Hjolda]], [[Sokar Karioka]], [[Aspasia Cortiso]], [[Khûr Mundzuk]], [[Ventus]], [[Elysia]], [[Zion]], [[Viri]], [[Rugir]], [[Sir Aschefall]], [[Bernsteinauge]], [[Tigerauge]], [[Pandocheon Cirulalile]], [[Hospiz St. Haramador]], [[Rhusion]], [[Thesparis]], [[Belagerung von Rhusion]], [[Die Boss hinter den Helfern]], [[Ritual der 13 Stiche]], [[Todgelichter]], [[Magische Mordwaffe]], [[Zions Hunger]], [[Das Buch aus Khios]], [[Verfälschte Berichte unter Rugirs Namen]], [[Mein Leben als Mensch]], [[Verfluchte Schuppenrüstung]], [[Murmel mit dem Drachenauge]], [[Sprechende Kristallkugel]], [[Artefakte aus dem Arbeitszimmer]], [[Mechanischer Vogel]], [[Mumifiziertes Herz]], [[Gefallener Engel]], [[Codierpergament]], [[Blutpakt des Tigerauge]], [[Die weiße Rose]], [[Fall der Offenbarung]], [[Das Buch der ungeweinten Tränen]], [[Prophezeiung der Tochter mit dem Licht der Leuchte]], [[Zwei Reigen im Himmel]], [[Apokrator]], [[Dolorion]], [[Ilmater]], [[Mystra]], [[Rakshasa]], [[Koina]], [[Alabaster Kuratorium]], [[Tabaxi]], [[Halblinge]], [[Zwerge]], [[Menschen]], [[Orks & Halborks]], [[Offene Fäden]], `hot.md`, `index.md` (wiki/ und Vault-Wurzel), `overview.md`, `Willkommen.md` (wiki/ und Vault-Wurzel), `sessions/_index.md`, `quellen/_index.md`, alle Domänen-`_index.md`, `log.md`
+- Kernerkenntnis: Der Khûr ist mit Sokars Leichnam abgereist; die Gruppe bleibt zusammen, um den Auftraggeber des Rakshasa zu finden. Im Bernsteinauge tauscht sie Funde gegen Gold, eine Blutfiole, eine Mondsichel und Viris Buch, in dem Viri das Buch der ungeweinten Tränen liest. Das Tigerauge ist hastig verlassen. Harkas gibt Rugir heimlich eine Abschrift der kodierten Instruktionen, weil er Aoratos nicht traut. Lyssa träumt Erinnerungen von Ventus; Zion lässt im Traum das Schwert seiner Schwester Blut trinken.
+- Anmerkung Datenqualität: Fünf Spuren, keine von Aschefalls Spieler (Aschefall vom Spielleiter mitgesprochen). Unsicher: „Schwester Rabiata" (Hospiz; keine Seite angelegt), „Velathri" (keine Seite), „Sichel von Menes", Identität von Viris Buch mit [[Fall der Offenbarung]] (naheliegend, nicht bestätigt), ob die Bag-of-Holding-Schuld beglichen wurde. Vorab gemeldete Seiten [[Leitwacht]] und [[Tabulei]] geprüft, aber nicht berührt — sie kommen in der Session nicht vor. `.raw/` nur um das neue Transkript ergänzt.
+
+---
+
 ## [2026-12-15] ingest | Das Buch der ungeweinten Tränen, Kapitel III–IV
 
 - Quelle: `.raw/assets/Das Buch der ungeweinten Tränen - Kapitel III-IV - 15.12.2026.md` (Spielleiter-Handout, In-World-Text, Discord 15.12.2026, zwischen Session 26 und 27)

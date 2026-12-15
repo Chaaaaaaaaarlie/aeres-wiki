@@ -2,7 +2,7 @@
 type: entity
 title: "Elysia"
 created: 2026-05-12
-updated: 2026-12-09
+updated: 2026-12-15
 tags:
   - charakter
   - spielercharakter
@@ -262,3 +262,12 @@ In [[Session 10 - 06.05.2026]] ruft Elysia ihren inneren Freund unter dem Namen 
 - Wacht beim Fest über Zion und Aschefall, trinkt Fruchtsaft aus dem Weinglas, antwortet auf Zions Rufe mit einer Pusteblume und schließt die beiden mit Viri in ihre Zimmer ein.
 
 (Quelle: [[Session 26 - 09.12.2026]])
+
+## Session 27
+
+- Träumt Erinnerungen eines Mannes mit langen Ohren und Narbe (Garten, älterer Bruder, Feigen) und spürt zum ersten Mal, wie [[Ventus]] sich bei ihr ausruht.
+- Ihre Tageskarte spricht von Kreativität, Abenteuerlust, Begeisterung und einem neuen Anfang. Ihr Ziel: mehr über den [[Der Große Kataklysmus|Kataklysmus]] und die Schiffe aus dem [[Das Buch aus Khios|Buch aus Khios]] erfahren.
+- Trägt Ixtra ([[Sprechende Kristallkugel]]) am Gürtel; der stellt nun schmerzfrei Fragen.
+- Erhält im [[Bernsteinauge]] die **Sichel von Menes** (Mondsichel +1, druidischer Fokus): Nachts zeigt sie Sternbilder von Khios und fremde, die „jemand anderes" in ihr erkennt; Elysia zeichnet sie mit ihrem Kartografenwerkzeug ab.
+- Verbindet sich telepathisch mit Zion und Rugir; repariert Viris Werkzeug mit *Ausbessern* am [[Tigerauge]]. Macht Viri klar, dass Zion auf der Karikatur nicht so aussieht wie gerade.
+(Quelle: [[Session 27 - 15.12.2026]])

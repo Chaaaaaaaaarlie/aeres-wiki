@@ -2,7 +2,7 @@
 type: faden
 title: "Mumifiziertes Herz"
 created: 2026-10-28
-updated: 2026-11-18
+updated: 2026-12-15
 tags: [faden, artefakt, nekromantie, zarat, tickbalang-höhle, offen]
 status: open
 priorität: mittel
@@ -57,3 +57,7 @@ Das Herz reagiert auf Blutopfer mit Heilung — ähnlich wie die [[Todgelichter]
 - [x] Wessen Herz ist das? → Großmutter Zarda, eine mächtige Vettel
 - [ ] Woher kennt Zion den Namen Zarda?
 - [ ] Hat die Heilung von Aschefalls Narben einen Preis, den die Identifizierung nicht zeigt?
+
+## Session 27
+
+Die Gruppe behält das Herz. Rugir hält es für gefährlich und will es dem [[Alabaster Kuratorium]] schicken; Viri merkt an, dass es Aschefall bisher nicht geschadet hat. (Quelle: [[Session 27 - 15.12.2026]])

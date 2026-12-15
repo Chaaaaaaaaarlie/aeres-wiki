@@ -22,7 +22,7 @@ Vollständiger Katalog aller Wiki-Seiten. Für einzelne Kategorien sind die Dom�
 - [[gottheiten/_index|Gottheiten-Übersicht]] — Götter & Engel (17 Seiten)
 - [[lore/_index|Lore-Übersicht]] — Welt-Hintergrund (12 Seiten)
 - [[fäden/_index|Fäden-Übersicht]] — offene Handlungsfäden & Hinweise (44 Seiten inkl. Rollups)
-- [[sessions/_index|Sessions-Übersicht]] — Session-Recaps (26 Seiten)
+- [[sessions/_index|Sessions-Übersicht]] — Session-Recaps (27 Seiten)
 
 ## Figuren
 
@@ -78,15 +78,15 @@ Vollständiger Katalog aller Wiki-Seiten. Für einzelne Kategorien sind die Dom�
 
 ## Fäden — Heiß
 
-- [[Belagerung von Rhusion]] · [[Murmel mit dem Drachenauge]] · [[Die weiße Rose]] · [[Krieg am Himmel]] · [[Gefallener Engel]] · [[Zions Hunger]] · [[Ventus]] · [[Die Boss hinter den Helfern]] · [[Todgelichter]] · [[Ritual der 13 Stiche]] · [[Die Dunkelheit der Tickbalang-Höhle]] · [[Dolorion]] · [[Mumifiziertes Herz]] · [[Der Kriegsherr]] · [[Blutpakt des Tigerauge]] · [[Tabulei]]
+- [[Murmel mit dem Drachenauge]] · [[Die weiße Rose]] · [[Krieg am Himmel]] · [[Gefallener Engel]] · [[Zions Hunger]] · [[Ventus]] · [[Die Boss hinter den Helfern]] · [[Todgelichter]] · [[Ritual der 13 Stiche]] · [[Die Dunkelheit der Tickbalang-Höhle]] · [[Dolorion]] · [[Mumifiziertes Herz]] · [[Der Kriegsherr]] · [[Blutpakt des Tigerauge]] · [[Tabulei]]
 
 ## Fäden — Hinweise & Offen
 
-- [[Codierpergament]] · [[Die Lagerhäuser]] · [[Eingeritzte Zeichen]] · [[Fall der Offenbarung]] · [[Falsche Identitäten]] · [[Geruchsspuren]] · [[Infernale Bibliotheks-Forschung]] · [[Karamanth]] · [[Magische Mordwaffe]] · [[Mechanischer Vogel]] · [[Mein Leben als Mensch]] · [[Spiegel zum inneren Ich]] · [[Artefakte aus dem Arbeitszimmer]] · [[Rugirs wahrer Name]] · [[Verfälschte Berichte unter Rugirs Namen]] · [[Das Buch aus Khios]] · [[Prophezeiung der Tochter mit dem Licht der Leuchte]] · [[Zwei Reigen im Himmel]] · [[Schwarzer Seidenstoff]] · [[Sprechende Kristallkugel]] · [[Verfluchte Driftkugel]] · [[Verfluchte Schuppenrüstung]]
+- [[Codierpergament]] · [[Die Lagerhäuser]] · [[Eingeritzte Zeichen]] · [[Fall der Offenbarung]] · [[Falsche Identitäten]] · [[Geruchsspuren]] · [[Infernale Bibliotheks-Forschung]] · [[Karamanth]] · [[Magische Mordwaffe]] · [[Mechanischer Vogel]] · [[Spiegel zum inneren Ich]] · [[Artefakte aus dem Arbeitszimmer]] · [[Rugirs wahrer Name]] · [[Verfälschte Berichte unter Rugirs Namen]] · [[Das Buch aus Khios]] · [[Prophezeiung der Tochter mit dem Licht der Leuchte]] · [[Zwei Reigen im Himmel]] · [[Schwarzer Seidenstoff]] · [[Sprechende Kristallkugel]] · [[Verfluchte Driftkugel]]
 
 ## Fäden — Abgeschlossen
 
-- [[Wo versteckt sich der Assassine]] · [[Der Dybbuk]] · [[Rache-Kreatur]] · [[Nautilus-Bioschiff]] · [[Die Gestalt hinter der Tür]]
+- [[Belagerung von Rhusion]] · [[Mein Leben als Mensch]] (verkauft) · [[Verfluchte Schuppenrüstung]] (verkauft) · [[Wo versteckt sich der Assassine]] · [[Der Dybbuk]] · [[Rache-Kreatur]] · [[Nautilus-Bioschiff]] · [[Die Gestalt hinter der Tür]]
 
 ## Fäden — Rollups
 
@@ -94,12 +94,13 @@ Vollständiger Katalog aller Wiki-Seiten. Für einzelne Kategorien sind die Dom�
 
 ## Sessions (neueste zuerst)
 
-- [[Session 26 - 09.12.2026]] · [[Session 25 - 18.11.2026]] · [[Session 24 - 04.11.2026]] · [[Session 23 - 28.10.2026]] · [[Session 22 - 14.10.2026]] · [[Session 21 - 23.09.2026]] · [[Session 20 - 16.09.2026]] · [[Session 19 - 09.09.2026]] · [[Session 18 - 26.08.2026]] · [[Session 17 - 29.07.2026]] · [[Session 16 - 14.07.2026]] · [[Session 15 - 08.07.2026]] · [[Session 14 - 01.07.2026]] · [[Session 13 - 23.06.2026]] · [[Session 12 - 17.06.2026]] · [[Session 11 - 03.06.2026]] · [[Session 10 - 06.05.2026]] · [[Session 9 - 15.04.2026]] · [[Session 8 - 18.03.2026]] · [[Session 7 - 08.03.2026]] · [[Session 6 - 04.03.2026]] · [[Session 5 – Papiere, Pässe und Päckchen]] · [[Session 4 – Rhusion, zweiter Tag]] · [[Session 3 – Die Nacht danach]] · [[Session 2 – Unmittelbar nach dem Mord]] · [[Session 1 – Die Hochzeit]]
+- [[Session 27 - 15.12.2026]] · [[Session 26 - 09.12.2026]] · [[Session 25 - 18.11.2026]] · [[Session 24 - 04.11.2026]] · [[Session 23 - 28.10.2026]] · [[Session 22 - 14.10.2026]] · [[Session 21 - 23.09.2026]] · [[Session 20 - 16.09.2026]] · [[Session 19 - 09.09.2026]] · [[Session 18 - 26.08.2026]] · [[Session 17 - 29.07.2026]] · [[Session 16 - 14.07.2026]] · [[Session 15 - 08.07.2026]] · [[Session 14 - 01.07.2026]] · [[Session 13 - 23.06.2026]] · [[Session 12 - 17.06.2026]] · [[Session 11 - 03.06.2026]] · [[Session 10 - 06.05.2026]] · [[Session 9 - 15.04.2026]] · [[Session 8 - 18.03.2026]] · [[Session 7 - 08.03.2026]] · [[Session 6 - 04.03.2026]] · [[Session 5 – Papiere, Pässe und Päckchen]] · [[Session 4 – Rhusion, zweiter Tag]] · [[Session 3 – Die Nacht danach]] · [[Session 2 – Unmittelbar nach dem Mord]] · [[Session 1 – Die Hochzeit]]
 
 ## Quellen
 
 - [[Aeres - Die Welt der schadhaften Mythen]] — Weltkompendium (PDF, 88 S.): Reiche, Orden, Völker, Götter von Thesparis
 - [[Das Buch der ungeweinten Tränen - Kapitel III-IV - 15.12.2026]] — Spielleiter-Handout (In-World-Text): Dolorion, Prophezeiung der Tochter, Apokrator als „Usurpator“
+- [[Transcript - Session 27 - 15.12.2026]] — Craig-Audiotranskript, WhisperX large-v3, 2899 Segmente
 - [[Rugirs Briefe - Session 26 - 09.12.2026]] — In-Character-Briefe Rugirs (Gutachten an das Kuratorium, privater Brief an den Magister)
 - [[Transcript - Session 26 - 09.12.2026]] — Craig-Audiotranskript, WhisperX large-v3, 2804 Segmente
 - [[Transcript - Session 25 - 18.11.2026]] — Craig-Audiotranskript, WhisperX large-v3, 2423 Segmente

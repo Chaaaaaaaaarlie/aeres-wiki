@@ -79,3 +79,7 @@ Das [[Das Buch der ungeweinten Tränen|Buch der ungeweinten Tränen]] (Kapitel I
 
 - [ ] Sind beide Bücher verwandt, zitiert eines das andere — oder ist es dasselbe Werk? *(Im Text nicht belegt.)*
 - Motivparallelen (unbestätigt): Feuer/Glut („Fürchte die Glut, die keinen Namen kennt" ↔ „ein ganzes Volk, dem Feuer preisgegeben"), Blut, Wunden, Barmherzigkeit.
+
+## Session 27
+
+[[Viri]] erhält im [[Bernsteinauge]] ihr reserviertes Buch, das Zion „das Engelsbuch" (100 Gold) nennt. Es besteht aus vielen Teilbüchern, darunter [[Das Buch der ungeweinten Tränen]] mit [[Dolorion]] als Gestalt. Dass es dasselbe Buch ist, das laut Händler in Dolorions Haut gebunden wurde, liegt nahe, wird im Spiel aber nicht ausdrücklich bestätigt. (Quelle: [[Session 27 - 15.12.2026]])

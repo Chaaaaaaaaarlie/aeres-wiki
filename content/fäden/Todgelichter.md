@@ -2,7 +2,7 @@
 type: concept
 title: "Todgelichter"
 created: 2026-10-14
-updated: 2026-12-09
+updated: 2026-12-15
 tags: [hinweis, ritual, nekromantie, teufel-daemon, gegenstand]
 status: offen
 ---
@@ -64,3 +64,7 @@ In [[Session 23 - 28.10.2026]] löscht [[Rugir]] eine der Kerzen per Mage Hand, 
 In seinem Gutachten an das [[Alabaster Kuratorium]] beschreibt [[Rugir]] den Ritualaufbau mit sieben Todgelichtern und bittet, Aoratos' Behauptung über die [[Weisen von Sakardûn]] anhand der Bestände des Kuratoriums zu prüfen. (Quelle: [[Rugirs Briefe - Session 26 - 09.12.2026]])
 
 - [ ] Bestätigen die Akten des Kuratoriums die Verbindung zu Sakardûn?
+
+## Session 27
+
+Die Gruppe besitzt kein Todgelicht mehr. Im [[Bernsteinauge]] erwähnt Viri die Kerzen bewusst nicht. (Quelle: [[Session 27 - 15.12.2026]])

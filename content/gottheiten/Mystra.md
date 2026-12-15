@@ -2,7 +2,7 @@
 type: entity
 title: "Mystra"
 created: 2026-05-12
-updated: 2026-11-08
+updated: 2026-12-15
 tags: [gottheit, magie, hintergrund, aeres, weltkompendium]
 status: aktiv
 entity_type: deity
@@ -39,3 +39,7 @@ Abgrenzung: Der Khazerai-Gott **Azuth** steht für die Magie als **Handwerk** (S
 - [[Imperiale Gottheiten]]
 - [[Gottheiten der Rhenitischen Kultur]]
 - [[Aeres - Die Welt der schadhaften Mythen]]
+
+## Session 27
+
+Die Gruppe will in der Bibliothek von Mystras Didaskaleion in Rhusion nach [[Aoratos]] forschen; Rugir gilt als der Geeignetste dafür. (Quelle: [[Session 27 - 15.12.2026]])

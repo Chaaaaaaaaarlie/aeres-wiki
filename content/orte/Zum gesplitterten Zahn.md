@@ -2,7 +2,7 @@
 type: entity
 title: "Zum gesplitterten Zahn"
 created: 2026-05-12
-updated: 2026-05-12
+updated: 2026-12-15
 tags: [ort, taverne, gerberstrasse]
 ---
 
@@ -27,3 +27,7 @@ Wirt: breitschultriger Mann mit sichtbar schief verheilter Kieferpartie. Ein Kup
 - [[Zion]]
 - [[Hjolda]]
 - [[Tigerauge]]
+
+## Session 27
+
+Zion, Lyssa und Viri gehen über die Gerberstraße am gesplitterten Zahn vorbei zum verlassenen [[Tigerauge]]. (Quelle: [[Session 27 - 15.12.2026]])

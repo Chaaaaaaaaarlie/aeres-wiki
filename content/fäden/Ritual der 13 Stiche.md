@@ -2,7 +2,7 @@
 type: concept
 title: "Ritual der 13 Stiche"
 created: 2026-05-12
-updated: 2026-12-09
+updated: 2026-12-15
 tags: [hinweis, ritual, teufel-daemon, ungeklärt]
 status: ungeklärt – aktiv in Bearbeitung
 ---
@@ -122,3 +122,7 @@ In [[Session 25 - 18.11.2026]] setzt sich [[Rugir]] auf der Rückfahrt an die ve
 [[Rugir]] meldet Sokars Tätowierung (Kerzen in einem Dreieck mit dolchförmigen Strahlen) in seinem Gutachten an das [[Alabaster Kuratorium]] — ein Bezug zum Ritual der 13 Stiche sei zu prüfen — und ersucht um **Akten zum Ritual der 13 Stiche**. Die verschlüsselten Schriften hat laut Rugir [[Aoratos]] zur Entzifferung an sich genommen. (Quelle: [[Rugirs Briefe - Session 26 - 09.12.2026]])
 
 - [ ] Liefert das Kuratorium Akten zum Ritual?
+
+## Session 27
+
+[[Aspasia Cortiso]] weiß nichts weiter über Sokars Tätowierungen: schief, selbstgestochen, Symbole, die er wohl nicht verstand. Rugir erinnert sich an jugendliche Grobiane am Hafen, die ebenfalls mit Symbolen spielten, von denen sie keine Ahnung hatten. Viri betont, dass die Kerzen und die 13 Stiche ungeklärt sind. (Quelle: [[Session 27 - 15.12.2026]])

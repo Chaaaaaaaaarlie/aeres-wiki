@@ -2,7 +2,7 @@
 type: entity
 title: "Ventus"
 created: 2026-05-12
-updated: 2026-11-18
+updated: 2026-12-15
 tags: [nsc, mysterium, geistbegleiter, elysia]
 status: erstmals namentlich angerufen in Session 10
 ---
@@ -123,3 +123,18 @@ In der zweiten Nacht der Rückfahrt versucht [[Elysia]], eine geistige Verbindun
 
 - [ ] Ist eine der „zwei Wogen" Ventus — und die andere die Macht hinter Zions Schwert bzw. der Katze?
 - [ ] Was hat Ventus auf Elysias Ruf geantwortet?
+
+## Session 27 — Der Garten
+
+In der ersten ruhigen Nacht im [[Pandocheon Cirulalile]] träumt [[Elysia]] Erinnerungen, die nicht ihre sind:
+
+- Ein gemauertes Becken in einem Hof mit blauen und weißen Fliesen; ein **älterer Bruder**, der den Jüngeren mit sieben Jahren vom Küchendach ins Becken springen ließ und ihm den gebrochenen kleinen Zeh heimlich richtete.
+- Im Wasser ein **Mann mit leicht abstehenden, spitz zulaufenden langen Ohren**, Haut zwischen aschgrau, bernsteinfarben und oliv, eine **alte Narbe teilt die linke Braue**. Auf der Bank hinter ihm rote Tropfen — Blut oder Edelsteine.
+- Jenseits der Mauer versinkt ein Gebirge mit nach unten weisenden Gipfeln in einem kupferfarbenen Meer, aus dem die weißen Äste eines riesigen Waldes wachsen. Der Mann hält den Hof seit Stunden mit Mühe zusammen; als er einschläft, liegt der Garten in Elysias Obhut. Sie fügt ein Vogelpärchen hinzu.
+- Dann: Sand zwischen den Zähnen, silberne Lamellen um die Brust, Blut in der leeren Fassung eines Rubins, die Sterne über [[Khios]]. Elysia setzt den Mann aus Erinnerungen zusammen — und blickt am Ende aus seinen Augen.
+
+Beim Erwachen spürt sie **zum ersten Mal, wie Ventus sich bei ihr ausruht**. Beim Frühstück kommt mit einer Feige die Erinnerung an einen Jungen mit viel zu langen Ohren, dem sein älterer Bruder immer die „glückliche" Feigenhälfte gab. Nachts zeigt die Sichel von Menes Elysia fremde Sternbilder; dabei spürt sie Wärme im Nacken — *jemand anderes scheint sie zu erkennen*. (Quelle: [[Session 27 - 15.12.2026]])
+
+- [ ] Ist der Mann mit den langen Ohren und der Narbe Ventus selbst?
+- [ ] Wer ist sein älterer Bruder?
+- [ ] Wo liegt der Garten — und welche Sternbilder kennt Ventus?

@@ -2,7 +2,7 @@
 type: entity
 title: "Menschen"
 created: 2026-11-08
-updated: 2026-12-09
+updated: 2026-12-15
 tags: [aeres, weltkompendium, volk, menschen, rheniten, thorle, khazerai]
 status: aktiv
 entity_type: people
@@ -70,3 +70,7 @@ Das Drachenbuch [[Mein Leben als Mensch]] ([[Session 25 - 18.11.2026]]) beschrei
 ## Session 26
 
 Der rätselhafte Mensch [[Aoratos]] berät den Ork-Khûr; [[Severian Cortiso]] vertritt das Haus Cortiso bei der Verhandlung. (Quelle: [[Session 26 - 09.12.2026]])
+
+## Session 27
+
+Zion nennt [[Aoratos]] einen Menschen mit zu viel Wissen — „wenn er überhaupt ein Mensch ist". (Quelle: [[Session 27 - 15.12.2026]])

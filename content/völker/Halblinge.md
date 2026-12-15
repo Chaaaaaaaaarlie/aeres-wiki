@@ -2,7 +2,7 @@
 type: entity
 title: "Halblinge"
 created: 2026-11-08
-updated: 2026-12-09
+updated: 2026-12-15
 tags: [aeres, weltkompendium, volk, halblinge, runedar, veddebroek]
 status: aktiv
 entity_type: people
@@ -63,3 +63,7 @@ Einst waren sie Nomaden, die mit den Blutreitern (vgl. [[Stämme der Blutreiter]
 ## Session 26
 
 Das [[Pandocheon Cirulalile]] ist nach einer Halblingsgöttin der Freundschaft, Gastfreundschaft und des Vertrauens benannt; Halblinge bedienen dort. Beim Fest lassen sich drei betrunkene Halblinge von Aschefall zur Pyramide stapeln. (Quelle: [[Session 26 - 09.12.2026]])
+
+## Session 27
+
+Die Halblinge im [[Pandocheon Cirulalile]] reinigen diskret Zions Zimmer und Kleidung. Der Karikaturenzeichner zeigt unter seinen Bildern einen Halbling mit zusammengedrücktem Gesicht. (Quelle: [[Session 27 - 15.12.2026]])

@@ -100,3 +100,7 @@ Das deckt sich mit der in der Kampagne formulierten Doktrin (siehe [[Götter & T
 Im [[Das Buch der ungeweinten Tränen|Buch der ungeweinten Tränen]] heißt Ilmater **„der Gebundene"**; [[Dolorion]] ist dort „der Geliebte unter den Dienern des Gebundenen" bzw. „unter den Dienern Ilmaters". Das Haus der armen Frau in Kapitel III trägt **die gebundenen Hände** in den Türpfosten. Der „Herr", der zum Seher spricht, nennt Dolorion „mein Knecht" und dessen Tat „Barmherzigkeit". Dass dieser Herr Ilmater ist, liegt nahe, wird aber nicht ausdrücklich gesagt. (Quelle: [[Das Buch der ungeweinten Tränen - Kapitel III-IV - 15.12.2026]]; In-World-Text)
 
 → [[Prophezeiung der Tochter mit dem Licht der Leuchte]] · [[Zwei Reigen im Himmel]]
+
+## Session 27
+
+Viri fragt sich, was Ilmater dazu sagen würde, dass das aufgenommene Leid sie antreibt, statt nur als Konsequenz getragen zu werden. Ihr fällt ein Psalm ein: *„Wenn der Weg von Nebel verschlossen ist, gehe ihn trotzdem."* Zur Neckerei Zions: Ilmater ist der Gott der gebrochenen Knochen, nicht der gebrochenen Versprechen. (Quelle: [[Session 27 - 15.12.2026]])

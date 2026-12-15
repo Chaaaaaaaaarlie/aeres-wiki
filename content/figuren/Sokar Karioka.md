@@ -2,7 +2,7 @@
 type: entity
 title: "Sokar Karioka"
 created: 2026-05-12
-updated: 2026-12-09
+updated: 2026-12-15
 tags: [nsc, tot, auftraggeber]
 status: verstorben
 ---
@@ -55,3 +55,10 @@ Während der Zeremonie traten zwei Angreifer in Erscheinung:
 - [[Aspasia Cortiso]] beschreibt seine selbstgestochenen Tätowierungen: ein Anker (obwohl er nie zur See fuhr), ein Totenkopf mit gekreuzten Dolchen in Gestalt nackter Frauen und **mehrere Kerzen in einem Dreieck mit dolchförmigen Strahlen** (siehe [[Ritual der 13 Stiche]]).
 
 (Quelle: [[Session 26 - 09.12.2026]])
+
+## Session 27 — Heimkehr und Erinnerungen
+
+- Sokars Überreste wurden geborgen und dem [[Khûr Mundzuk|Khûr]] übergeben, der in der Nacht nach der Verhandlung in die Heimat aufbrach.
+- Laut [[Aspasia Cortiso]] waren seine Tätowierungen schlecht und schief gestochen, vermutlich aus Langeweile auf Feldzügen; er schmückte sich oft mit Symbolen, die er nicht verstand, um gefährlich auszusehen — *„Er war weicher, als er es nach außen hin zeigen wollte."*
+- Kennengelernt haben sich die beiden auf einem Fest in **Velathri**: Er stand mit zwei Platten und zwei Getränken da, hatte nicht genug Hände und bat Aspasia um Hilfe. Für sie war er „ein frischer Wind".
+(Quelle: [[Session 27 - 15.12.2026]])

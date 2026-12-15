@@ -2,7 +2,7 @@
 type: entity
 title: "Alabaster Kuratorium"
 created: 2026-05-12
-updated: 2026-12-09
+updated: 2026-12-15
 tags: [fraktion, wissen, rugir, aeres, weltkompendium, magie]
 status: aktiv
 entity_type: faction
@@ -82,3 +82,7 @@ Quelle: [[Rugirs Briefe - Session 26 - 09.12.2026]]
 - Zeigt: Rugir nutzt das Kuratorium als Wissensquelle, traut aber dem eigenen Berichtsweg nicht mehr uneingeschränkt.
 
 - [ ] Wie reagiert der Rat auf das Gutachten und das Aktenersuchen?
+
+## Session 27
+
+In [[Rhusion]] gibt es keine Zweigstelle. Für abgegebene Artefakte würde das Kuratorium nicht bezahlen. Rugir will gefährliche Funde trotzdem dorthin schicken und meint, die Aufklärung der Hintermänner sei auch für das Kuratorium interessant. (Quelle: [[Session 27 - 15.12.2026]])

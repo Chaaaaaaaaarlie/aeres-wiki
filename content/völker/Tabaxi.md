@@ -2,7 +2,7 @@
 type: entity
 title: "Tabaxi"
 created: 2026-11-08
-updated: 2026-11-08
+updated: 2026-12-15
 tags: [aeres, weltkompendium, volk, tabaxi, erum-thinys, khozhan]
 status: aktiv
 entity_type: people
@@ -58,3 +58,7 @@ Außerdem werden ein Tabaxi-Händler in [[Rhusion]] und eine „schwarze Tabaxi�
 - [[Erum Thinys]] · [[Khios]] · [[Khozhan]] · [[Gottheiten im Khozhan-Reich]] · [[Orden des Ersten Brandes]] · [[Koina]]
 - [[Leonin]]
 - [[Aeres - Die Welt der schadhaften Mythen]]
+
+## Session 27
+
+Im verlassenen [[Tigerauge]] steht ein **ausgestopfter Tabaxi**-Waldläufer mit Kurzschwert und Bogen, versehen mit dem Zettel *„Beim nächsten Mal vielleicht."* (Quelle: [[Session 27 - 15.12.2026]])

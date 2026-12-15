@@ -2,7 +2,7 @@
 type: entity
 title: "Orks & Halborks"
 created: 2026-11-08
-updated: 2026-12-09
+updated: 2026-12-15
 tags: [aeres, weltkompendium, volk, orks, halborks, khurkan-agravak]
 status: aktiv
 entity_type: people
@@ -63,3 +63,7 @@ Das Ork-Reich der Kampagne ist das [[Khûrkan Agravak]] (in frühen Notizen „K
 ## Session 26
 
 Die Gruppe erlebt das Heerlager des [[Khûrkan Agravak]] unter [[Khûr Mundzuk]]: Elitekrieger mit geschlossenen Helmen, ein Ork-Schamane mit *Zone der Wahrheit*, strenge Hierarchie („Respekt zollen, ohne Geschleime"). Im [[Pandocheon Cirulalile]] empfängt eine halborkische Wirtin die Gäste. (Quelle: [[Session 26 - 09.12.2026]])
+
+## Session 27
+
+Die orkischen Truppen ziehen aus Rhusion ab. Die halborkische Wirtin des [[Pandocheon Cirulalile]] kuriert Kater mit Myrtentee. (Quelle: [[Session 27 - 15.12.2026]])

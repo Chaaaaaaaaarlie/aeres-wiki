@@ -2,7 +2,7 @@
 type: faden
 title: "Artefakte aus dem Arbeitszimmer"
 created: 2026-11-18
-updated: 2026-11-18
+updated: 2026-12-15
 tags: [faden, artefakte, rollup, tickbalang-höhle, identifiziert, offen]
 status: open
 priorität: mittel
@@ -72,3 +72,10 @@ Ein zerfetztes Stück Pergament, das in einer Felsspalte verborgen lag und auf d
 - [[Tickbalang-Höhle]] · [[Bernsteinauge]] · [[Cestus]]
 - [[Rugir]] · [[Viri]] · [[Zion]] · [[Sir Aschefall]] · [[Elysia]]
 - [[Session 22 - 14.10.2026]] · [[Session 23 - 28.10.2026]] · [[Session 25 - 18.11.2026]]
+
+## Session 27 — Verbleib
+
+- **Verkauft/getauscht** im [[Bernsteinauge]]: [[Verfluchte Schuppenrüstung]] (400 Gold), [[Mein Leben als Mensch]] (50 Gold), die Halskrause aus fremdartigem Leder und zwei Quecksilberphiolen.
+- **Behalten:** [[Mumifiziertes Herz]], [[Gefallener Engel|Engels-Artefakt]] (vorerst), Buch über Gifte, Pflanzen und Pilze, [[Mechanischer Vogel]], Kristallkugel mit Erinnerungen, [[Murmel mit dem Drachenauge]].
+- Rugir möchte Herz, Engels-Artefakt und die Tafel von Orion dem [[Alabaster Kuratorium]] schicken; Viri will zuerst Aschefall fragen.
+(Quelle: [[Session 27 - 15.12.2026]])

@@ -2,7 +2,7 @@
 type: entity
 title: "Pandocheon Cirulalile"
 created: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-15
 tags: [ort, herberge, rhusion, halblinge, unterkunft]
 status: aktiv
 entity_type: place
@@ -31,3 +31,7 @@ Der [[Princeps Orpheon von Lutaxa|Princeps]] lädt die Gruppe für **fünf Tage*
 
 - [[Rhusion]] · [[Halblinge]] · [[Orks & Halborks]] · [[Salzhund]] (frühere Unterkunft)
 - [[Session 26 - 09.12.2026]]
+
+## Session 27
+
+Die Zimmer haben Balkone, Wannen und Orangenbäume in Reichweite. Die halborkische Wirtin serviert Zion und Aschefall Myrtentee mit gezuckertem Kohl und gebackenen Quitten gegen den Kater; die Halblinge waschen diskret Zions Kleidung. Hier träumt Elysia von [[Ventus]], besucht [[Harkas]] Rugir über den Balkon, liest Viri das [[Das Buch der ungeweinten Tränen|Buch der ungeweinten Tränen]]. (Quelle: [[Session 27 - 15.12.2026]])

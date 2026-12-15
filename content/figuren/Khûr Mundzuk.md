@@ -2,7 +2,7 @@
 type: entity
 title: "Khûr Mundzuk"
 created: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-15
 tags: [nsc, ork, herrscher, khurkan-agravak, sokar-vater]
 status: aktiv
 entity_type: person
@@ -45,3 +45,7 @@ Gewaltig, gepanzert, älter, mit einem Reif um den Kopf — in einer gewalttäti
 - [[Khûrkan Agravak]] · [[Sokar Karioka]] · [[Harkas]] · [[Aoratos]]
 - [[Princeps Orpheon von Lutaxa]] · [[Belagerung von Rhusion]] · [[Despotat Bukhevala]] · [[Koina]]
 - [[Orks & Halborks]] · [[Session 26 - 09.12.2026]]
+
+## Session 27
+
+Der Khûr ist in der Nacht nach der Verhandlung mit dem Leichnam seines Sohnes in die Heimat aufgebrochen; seine niederen Kommandeure organisieren den Abzug der Zehntausenden aus [[Rhusion]]. Er werde offenbar anderswo dringender gebraucht; laut [[Harkas]] muss er „an vielen Orten gleichzeitig Feuer löschen". (Quelle: [[Session 27 - 15.12.2026]])

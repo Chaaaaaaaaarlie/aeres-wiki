@@ -2,7 +2,7 @@
 type: entity
 title: "Thesparis"
 created: 2026-11-08
-updated: 2026-12-09
+updated: 2026-12-15
 tags: [aeres, weltkompendium, kontinent, thesparis, geographie]
 status: aktiv
 entity_type: place
@@ -83,3 +83,7 @@ In [[Session 25 - 18.11.2026]] begegnet die Gruppe auf See einem Riesen; [[Rugir
 ## Session 26
 
 Der Princeps verwahrt seine Spirituosen in einer Halbkugel-Darstellung von Thesparis. [[Aoratos]] meint, ein Rakshasa stamme nicht zwangsläufig aus dem Süden von Thesparis. (Quelle: [[Session 26 - 09.12.2026]])
+
+## Session 27
+
+Im [[Das Buch der ungeweinten Tränen|Buch der ungeweinten Tränen]], das [[Viri]] liest, haftet am Saum des [[Apokrator]]s „noch der Staub von Thesparis". (Quelle: [[Session 27 - 15.12.2026]])

@@ -2,7 +2,7 @@
 type: entity
 title: "Hospiz St. Haramador"
 created: 2026-05-12
-updated: 2026-12-09
+updated: 2026-12-15
 tags: [ort, tempel, ilmater, aktiv]
 status: aktiv
 ---
@@ -41,3 +41,7 @@ Bruder Kalvet hat [[Viri]] eine **zweitägige Tabulei** ausgestellt unter der Be
 ## Session 26
 
 Die Wirtin des [[Pandocheon Cirulalile]] verweist [[Viri]] zum Beten auf St. Haramador, eine halbe Stunde entfernt; Viri betet stattdessen in ihrem Zimmer. (Quelle: [[Session 26 - 09.12.2026]])
+
+## Session 27
+
+[[Viri]] will am folgenden Tag hier nach [[Aoratos]] fragen — bei der Leitung des Hospizes (im Transkript fällt der Name „Schwester Rabiata", Zuordnung unsicher) —, sofern man sie trotz ihres Banns von [[Zarat]] noch einlässt. (Quelle: [[Session 27 - 15.12.2026]])

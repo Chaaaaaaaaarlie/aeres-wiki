@@ -2,7 +2,7 @@
 type: entity
 title: "Rakshasa"
 created: 2026-05-12
-updated: 2026-12-09
+updated: 2026-12-15
 tags: [kreatur, dämon, rakshasa, gestaltwandler]
 status: aktiv – aktuell verfolgt durch die Gruppe (Session 10)
 ---
@@ -68,3 +68,7 @@ Damit bleibt offen, ob **Jai vom [[Tigerauge]]** (ebenfalls mit umgedrehten Hän
 In seinem Gutachten an das [[Alabaster Kuratorium]] hält [[Rugir]] fest, der Täter sei ein Rakshasa in Tabaxi-Gestalt gewesen (Erkennungsmerkmal: verdrehte Hände), dessen Körper zu schwarzem Ichor zerfiel; nach „glaubwürdiger Quelle" sei er nicht endgültig vernichtet. Er ersucht das Kuratorium um **Akten zur endgültigen Vernichtung von Rakshasa**. (Quelle: [[Rugirs Briefe - Session 26 - 09.12.2026]])
 
 - [ ] Wie lässt sich ein Rakshasa endgültig vernichten?
+
+## Session 27
+
+Der Händler des [[Bernsteinauge]]s findet die Ausbeute aus dem Versteck des Rakshasa „dürftig": Rakshasa seien bekannt dafür, Horte anzulegen, fast wie Drachen. Im verlassenen [[Tigerauge]] hält Viri einen ausgestopften Tabaxi zuerst für einen Rakshasa. (Quelle: [[Session 27 - 15.12.2026]])

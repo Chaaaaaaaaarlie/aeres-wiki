@@ -53,3 +53,7 @@ Bekannt sind bisher nur **Kapitel III und IV** aus einem Spielleiter-Handout vom
 - [[Dolorion]] · [[Ilmater]] · [[Apokrator]] · [[Celestials]] · [[Der Große Kataklysmus]]
 - [[Prophezeiung der Tochter mit dem Licht der Leuchte]] · [[Zwei Reigen im Himmel]]
 - [[Fall der Offenbarung]] · [[Das Buch aus Khios]]
+
+## Session 27 — Im Spiel angekommen
+
+Viri liest das Buch in ihrem Zimmer im [[Pandocheon Cirulalile]]; es ist Teil eines Sammelbandes, den sie im [[Bernsteinauge]] erhält. Weitere Teilbücher: *Die Klagelieder der Ungeborenen*, *Das Buch der gebrochenen Gnade*, *Die Gesichte der schweigenden Propheten*, *Das Buch der sieben Erbarmungen*, *Die Offenbarung der Geschundenen*, *Das Buch vom Maß der Barmherzigkeit*, *Die Weissagung wider das Fleisch*, *Das Buch der letzten Fürbitte*. Manche Kapitel verschließen sich ihr, andere sind glasklar; das Buch scheint sie zu leiten. Der Spielleiter liest Kapitel III (Vers 1–17) und IV (Vers 1–26) vor. Damit ist geklärt, wie das Buch zur Gruppe gelangt. (Quelle: [[Session 27 - 15.12.2026]])

@@ -2,7 +2,7 @@
 type: entity
 title: "Aspasia Cortiso"
 created: 2026-05-12
-updated: 2026-12-09
+updated: 2026-12-15
 tags: [nsc, verbündet, haus-cortiso]
 ---
 
@@ -50,3 +50,7 @@ Bei der Rückkehr der Gruppe ([[Session 11 - 03.06.2026]]) ist das Anwesen ([[Ha
 - Kann der Gruppe ihre Waffen nicht beschaffen: Die Truppen seien weder ihre noch Sokars.
 
 (Quelle: [[Session 26 - 09.12.2026]])
+
+## Session 27 — Zurückgelassen
+
+Die Villa Cortiso ist geschäftig, Diener packen Kisten. Aspasia empfängt die Gruppe in schwarzer Trauerkleidung: Sokars Leichnam ist an den Khûr übergeben, der bereits abgereist ist. [[Rugir]] erkennt (Einsicht), dass sie unzufrieden ist, so schnell zurückgelassen worden zu sein — vor den Göttern waren sie Mann und Frau. Über die Tätowierungen weiß sie nichts weiter; die Gruppe sei die erste, die danach fragt. Errötend erzählt sie, wie sie Sokar auf einem Fest in Velathri kennenlernte; solche Feste gebe es in der [[Koina]] zuhauf, und es sei ermüdend, „immer dieselben teigigen Gesichter zu sehen". (Quelle: [[Session 27 - 15.12.2026]])

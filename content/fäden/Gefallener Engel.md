@@ -2,7 +2,7 @@
 type: faden
 title: "Gefallener Engel"
 created: 2026-10-28
-updated: 2026-11-18
+updated: 2026-12-15
 tags: [faden, artefakt, engel, zarat, tickbalang-höhle, offen]
 status: open
 priorität: hoch
@@ -57,3 +57,7 @@ Die Verzweiflung, die das Gerät in [[Session 23 - 28.10.2026]] auslöste — am
 
 - [x] Wozu dient das Gerät? → Entweiht ein Gebiet gegen himmlische Wesen (Session 25)
 - [ ] Wer wollte damit Engel fangen oder lähmen — und gegen wen sollte es eingesetzt werden?
+
+## Session 27
+
+Rugir schlägt vor, das Gerät, das die Umgebung gegen himmlische Wesen entweiht, dem [[Alabaster Kuratorium]] zu schicken; Viri will es vorerst behalten. (Quelle: [[Session 27 - 15.12.2026]])

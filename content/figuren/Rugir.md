@@ -2,7 +2,7 @@
 type: entity
 title: "Rugir"
 created: 2026-05-12
-updated: 2026-12-09
+updated: 2026-12-15
 tags: [charakter, spielercharakter]
 klasse: Evocation Wizard
 rasse: Zwerg
@@ -260,3 +260,12 @@ Rugirs Wortlaut liegt vor ([[Rugirs Briefe - Session 26 - 09.12.2026]]):
 - Neue offene Fragen:
   - [ ] Antwortet das Kuratorium auf das Aktenersuchen — und der Magister auf den privaten Brief?
   - [ ] Wurden Berichte unter seinem Namen verfälscht?
+
+## Session 27
+
+- Gibt seine Briefe zur Post (Antwort in Tagen). Es gibt keine Kuratoriums-Zweigstelle in [[Rhusion]]; das Kuratorium würde für Artefakte nicht zahlen.
+- Will gefährliche Funde (Vettelherz, Engels-Artefakt, Tafel von Orion) lieber dem [[Alabaster Kuratorium]] schicken; vertagt.
+- Verhandelt im [[Bernsteinauge]]; Insight: Der Händler verschweigt etwas zum Zahnrad.
+- Kauft *Leomunds kleine Hütte* (400 Gold) und *Federfall* (100 Gold) und überträgt sie für 200 Gold in sein Zauberbuch. Erkennt, dass hohe Preise Magie den Reichen vorbehalten sollen — ein Gedanke, der sich festsetzt.
+- Erhält nachts von [[Harkas]] eine Abschrift der kodierten Instruktionen und will sie entschlüsseln.
+(Quelle: [[Session 27 - 15.12.2026]])

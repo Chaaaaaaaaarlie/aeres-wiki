@@ -85,3 +85,9 @@ Priorisierte offene Handlungsstränge:
 - [ ] Weißer Dorn aus Dolorions Schale ↔ [[Die weiße Rose]]?
 
 (Quelle: [[Das Buch der ungeweinten Tränen - Kapitel III-IV - 15.12.2026]])
+
+## Session 27 — Stand
+
+- **Gelöst:** [[Belagerung von Rhusion]] (Khûr abgereist). Verkauft: [[Verfluchte Schuppenrüstung]], [[Mein Leben als Mensch]].
+- **Neu/fortgeschritten:** Harkas' Abschrift der kodierten Instruktionen ([[Codierpergament]]); [[Aoratos]]; verlassenes [[Tigerauge]]; Zeichner, der durch Zions Verwandlung sah; [[Ventus]]' Erinnerungen und fremde Sternbilder; [[Zions Hunger]] (Blut-Tor); Viri liest [[Das Buch der ungeweinten Tränen]].
+(Quelle: [[Session 27 - 15.12.2026]])
