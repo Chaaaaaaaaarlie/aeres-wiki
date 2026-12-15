@@ -2,10 +2,11 @@
 type: entity
 title: "Dolorion"
 created: 2026-09-16
-updated: 2026-09-16
-tags: [gottheit, engel, gefallen, ilmater, leid, viri]
+updated: 2026-12-15
+tags: [gottheit, engel, gefallen, ilmater, leid, viri, apokrator, buch-der-ungeweinten-tränen]
 status: aktiv
 entity_type: being
+sources: ["[[Session 7 - 08.03.2026]]", "[[Session 20 - 16.09.2026]]", "[[Das Buch der ungeweinten Tränen - Kapitel III-IV - 15.12.2026]]"]
 ---
 
 # Dolorion
@@ -64,6 +65,20 @@ Ixtra ([[Sprechende Kristallkugel]]) sagte auf die Frage nach „dem gefallenen 
 - [ ] Verändert die Ablehnung Viris Verhältnis zu Ilmater oder zur [[Tabulei]]?
 - [ ] Gibt es eine Verbindung zwischen ihm und dem Buch [[Fall der Offenbarung]], das in seine Haut gebunden sein soll?
 
+## Im Buch der ungeweinten Tränen (Handout 15.12.2026)
+
+*(In-World-Text, keine gesicherte Tatsache. Quelle: [[Das Buch der ungeweinten Tränen - Kapitel III-IV - 15.12.2026]]; Werk: [[Das Buch der ungeweinten Tränen]].)*
+
+- **Beinamen:** „der Geliebte unter den Dienern des Gebundenen" bzw. „… unter den Dienern Ilmaters"; „Dolorion vom schweigenden Pfad". Er trägt eine **Schale mit Tränen** der noch Ungeborenen.
+- **Die erloschene Leuchte (Kap. III):** Er löscht die Leuchte im Haus einer armen Frau (gebundene Hände an der Tür), um Städte vor dem Feuer zu verschonen — **bevor der Herr ihm antwortet**. Danach ist er vom Pfad verschwunden; seine Schale liegt zerbrochen, aus den Scherben wächst **weißer Dorn**. Der Herr nennt die Tat „Barmherzigkeit" und knüpft daran eine **Prophezeiung** → [[Prophezeiung der Tochter mit dem Licht der Leuchte]].
+- **Die Weigerung (Kap. IV):** Als die [[Celestials]] vor dem [[Apokrator]] knien, bleibt Dolorion stehen. Er erinnert den Apokrator daran, dass er ihn einst verwundet unter den Erschlagenen gepflegt hat, nennt ihn **„Predatheon"**, „Sohn des Staubes" und **„Usurpator"** und fragt, welcher Gott den Kniefall befohlen habe. Daraus folgt die Spaltung → [[Zwei Reigen im Himmel]].
+
+**Abgleich:** Kap. III passt zur bisherigen Überlieferung, dass Dolorion fiel, weil er Leid **berechnen und verhindern** wollte (siehe [[Fall der Offenbarung]]). Das Buch spricht aber **nicht ausdrücklich** von Fall oder Strafe; in Kap. IV ist er noch „der Geliebte" unter Ilmaters Dienern. Die Zeichnung als barmherziger Rebell steht im Kontrast zur Gestalt aus [[Session 20 - 16.09.2026]] mit Klauen und Fangmaul.
+
+- [ ] Ist der „falsche Herr", den Dolorion laut Session 20 mit Viri stürzen will, der Apokrator, den er im Buch „Usurpator" nennt? *(naheliegend, unbestätigt)*
+- [ ] Hat die zerbrochene Schale mit weißem Dorn etwas mit [[Die weiße Rose|Viris weißer Dornenrose]] zu tun?
+- [ ] Hängen das [[Das Buch der ungeweinten Tränen|Buch der ungeweinten Tränen]] und der [[Fall der Offenbarung]] zusammen?
+
 ## Verknüpfungen
 
 - [[Ilmater]]
@@ -75,3 +90,4 @@ Ixtra ([[Sprechende Kristallkugel]]) sagte auf die Frage nach „dem gefallenen 
 - [[Sprechende Kristallkugel]]
 - [[Session 7 - 08.03.2026]]
 - [[Session 20 - 16.09.2026]]
+- [[Das Buch der ungeweinten Tränen]] · [[Prophezeiung der Tochter mit dem Licht der Leuchte]] · [[Zwei Reigen im Himmel]] · [[Apokrator]] · [[Celestials]]

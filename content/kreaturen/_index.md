@@ -2,7 +2,7 @@
 type: meta
 title: "Kreaturen-Übersicht"
 created: 2026-05-12
-updated: 2026-12-09
+updated: 2026-12-15
 tags:
   - meta/index
   - domain/creatures
@@ -11,6 +11,7 @@ tags:
 
 Bestiarium-Einträge — nicht-humanoide oder übernatürliche Wesen, denen die Gruppe begegnet ist oder über die sie recherchiert hat.
 
+- [[Celestials]] — himmlische Wesen; Reigen und Spaltung laut Buch der ungeweinten Tränen (neu)
 - [[Gith]] — Invasoren des Kataklysmus, Reiter roter Drachen in Lyssas Vision (Session 24)
 - [[Rakshasa]] — von Aoratos vor dem Khûr beschrieben (Session 26)
 - [[Tickbalang]]

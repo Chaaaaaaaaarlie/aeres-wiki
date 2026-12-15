@@ -2,7 +2,7 @@
 type: meta
 title: "Aktueller Kontext (Hot Cache)"
 created: 2026-05-12
-updated: 2026-12-09
+updated: 2026-12-15
 tags:
   - meta/hot
 ---
@@ -10,9 +10,10 @@ tags:
 
 ## Letztes Update
 
-2026-12-09 - [[Session 26 - 09.12.2026]] aufgenommen. Orkische Kriegsgaleeren blockieren [[Rhusion]]s Hafen; drei schwarze Dromonen bringen die Gruppe entwaffnet ins Heerlager. Im Zelt von [[Khûr Mundzuk]] (Herrscher des [[Khûrkan Agravak]], Vater Sokars) legen [[Rugir]] und [[Viri]] unter *Zone der Wahrheit* Ichor, verschlüsselte Briefe und ein [[Todgelichter|Todgelicht]] vor. Der Khûr erklärt den Mörder für überführt, kündigt den **Abzug im Morgengrauen** gegen Sokars Leichnam an und verdächtigt das [[Despotat Bukhevala|Despotat]]. Rhusion feiert die Gruppe; der Princeps zahlt 2.500 Gold.
+2026-12-15 — Handout ingestiert: [[Das Buch der ungeweinten Tränen - Kapitel III-IV - 15.12.2026]] (In-World-Text vom Spielleiter, zwischen Session 26 und 27). **Kap. III:** [[Dolorion]], „Geliebter unter den Dienern des Gebundenen“ ([[Ilmater]]), löscht eigenmächtig eine Leuchte, um Städte vor dem Feuer zu bewahren, und verschwindet; aus seiner zerbrochenen Schale wächst weißer Dorn. Daran knüpft eine **Prophezeiung**: eine heilende „Tochter aus jenem Hause“ mit dem Licht der Leuchte unter der Haut, zu der zuletzt einer mit verhüllenden Flügeln kommt ([[Prophezeiung der Tochter mit dem Licht der Leuchte]]). **Kap. IV:** Nach dem Sieg im 74. Jahr der Heimsuchung preisen die [[Celestials]] den [[Apokrator]] als Trisdoromemnon und Trismýrios; Dolorion verweigert den Kniefall, nennt ihn „Predatheon“ und „Usurpator“, und der himmlische Reigen zerfällt ([[Zwei Reigen im Himmel]]). Verbindung zu [[Das Buch aus Khios]] / [[Fall der Offenbarung]] nur offene Frage.
 
-**Nachtrag (Ingest):** [[Rugirs Briefe - Session 26 - 09.12.2026]] — Rugir schickt ein **Gutachten an den Rat der Kuratoren** (Täter Rakshasa, Auftraggeber unbekannt, Ziel Krieg Khûrkan Agravak–Rhusion; Aktenersuchen zu Rakshasa-Vernichtung, [[Ritual der 13 Stiche]] und [[Aoratos]]; Abschrift behalten) und einen **privaten Brief an seinen Magister außerhalb des Dienstwegs**: [[Das Buch aus Khios]] und die Frage nach [[Verfälschte Berichte unter Rugirs Namen|Berichten unter seinem Namen mit fremdem Wortlaut]].
+**Davor:** 2026-12-09 - [[Session 26 - 09.12.2026]] aufgenommen. Orkische Kriegsgaleeren blockieren [[Rhusion]]s Hafen; drei schwarze Dromonen bringen die Gruppe entwaffnet ins Heerlager. Im Zelt von [[Khûr Mundzuk]] (Herrscher des [[Khûrkan Agravak]], Vater Sokars) legen [[Rugir]] und [[Viri]] unter *Zone der Wahrheit* Ichor, verschlüsselte Briefe und ein [[Todgelichter|Todgelicht]] vor. Der Khûr erklärt den Mörder für überführt, kündigt den **Abzug im Morgengrauen** gegen Sokars Leichnam an und verdächtigt das [[Despotat Bukhevala|Despotat]]. Rhusion feiert die Gruppe; der Princeps zahlt 2.500 Gold.
+
 
 ## Wichtige aktuelle Fakten
 
@@ -41,7 +42,8 @@ tags:
 - **[[Ritual der 13 Stiche]]** & **[[Todgelichter]]** – Sokars Tätowierung, Briefe bei Aoratos.
 - **[[Zions Hunger]]** – Schatten fürchtet Aoratos; Traum vom blinzelnden Mond.
 - **[[Murmel mit dem Drachenauge]]** – rotes Auge, „unwürdig" (unverändert).
-- **[[Das Buch aus Khios]]** & **[[Verfälschte Berichte unter Rugirs Namen]]** – neu; warten auf Antwort des Magisters.
+- **[[Das Buch aus Khios]]** & **[[Verfälschte Berichte unter Rugirs Namen]]** – warten auf Antwort des Magisters.
+- **[[Das Buch der ungeweinten Tränen]]** – neu (Handout): [[Prophezeiung der Tochter mit dem Licht der Leuchte]] und [[Zwei Reigen im Himmel]]; ist der Apokrator der „falsche Herr“, den Dolorion stürzen will?
 
 ## Offen für die nächste Session
 
@@ -50,3 +52,4 @@ tags:
 - 2.500 Gold einlösen, Gruppennamen finden, Bernsteinauge (Tausch, Viris Buch, Bag of Holding).
 - Was bedeutet Zions Traum?
 - Antworten von Kuratorium (Akten) und Magister (Buch, fremde Berichte)?
+- Wie gelangt das Buch der ungeweinten Tränen in der Spielwelt zur Gruppe — und was steht in Kapitel I–II?

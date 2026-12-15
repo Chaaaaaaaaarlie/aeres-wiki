@@ -2,7 +2,7 @@
 type: meta
 title: "Vorgangs-Protokoll"
 created: 2026-05-12
-updated: 2026-12-09
+updated: 2026-12-15
 tags:
   - meta/log
 ---
@@ -19,6 +19,17 @@ Format:
 - Aktualisierte Seiten: [[…]]
 - Kernerkenntnis: ein Satz
 ```
+
+---
+
+## [2026-12-15] ingest | Das Buch der ungeweinten Tränen, Kapitel III–IV
+
+- Quelle: `.raw/assets/Das Buch der ungeweinten Tränen - Kapitel III-IV - 15.12.2026.md` (Spielleiter-Handout, In-World-Text, Discord 15.12.2026, zwischen Session 26 und 27)
+- Zusammenfassung: [[Das Buch der ungeweinten Tränen - Kapitel III-IV - 15.12.2026]]
+- Erstellte Seiten: [[Das Buch der ungeweinten Tränen - Kapitel III-IV - 15.12.2026]], [[Das Buch der ungeweinten Tränen]], [[Prophezeiung der Tochter mit dem Licht der Leuchte]], [[Zwei Reigen im Himmel]], [[Celestials]]
+- Aktualisierte Seiten: [[Dolorion]], [[Ilmater]], [[Apokrator]], [[Der Große Kataklysmus]], [[Fall der Offenbarung]], [[Das Buch aus Khios]], [[Die weiße Rose]], [[Viri]], [[Offene Fäden]], `quellen/_index.md`, `lore/_index.md`, `kreaturen/_index.md`, `fäden/_index.md`, `gottheiten/_index.md`, `index.md`, `hot.md`, `log.md`
+- Kernerkenntnis: Im Buch löscht Dolorion („Geliebter unter den Dienern des Gebundenen“ = Ilmater) eigenmächtig eine Leuchte, um Städte vor dem Feuer zu bewahren; daran knüpft eine Prophezeiung über eine heilende „Tochter aus jenem Hause“. Nach dem Sieg im 74. Jahr der Heimsuchung preisen die Celestials den Apokrator als Trisdoromemnon und Trismýrios. Dolorion verweigert den Kniefall, nennt ihn Predatheon und „Usurpator“, und der himmlische Reigen zerfällt in zwei.
+- Anmerkung Datenqualität: In-World-Visionsschrift, parteiisch für Dolorion; Prophezeiungen als Prophezeiung gekennzeichnet. Kein Session-Geschehen; wie das Buch in der Spielwelt zur Gruppe gelangt, ist offen. Kapitel I–II liegen nicht vor. Verbindung zu [[Das Buch aus Khios]] und [[Fall der Offenbarung]] vom Text **nicht** gestützt, nur als offene Frage notiert. Bezüge zu Viri (Prophezeiung) und zur weißen Rose (weißer Dorn) nur als Spekulation vermerkt. Dolorion war bereits als Seite vorhanden (`gottheiten/`), keine neue Figur. `.raw/` unverändert.
 
 ---
 

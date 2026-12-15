@@ -2,7 +2,7 @@
 type: concept
 title: "Fall der Offenbarung"
 created: 2026-05-12
-updated: 2026-09-16
+updated: 2026-12-15
 tags: [hinweis, buch, prophecy, ungeklärt]
 status: ungeklärt
 ---
@@ -72,3 +72,10 @@ Auffällig ist die Parallele zwischen Buch und Begegnung: Auch in Viris Vision l
 Ob das ein Hinweis auf die Natur dieses Buches ist oder nur Bildsprache der Vision, bleibt offen.
 
 - [ ] Steht das Buch in Viris Vision in Verbindung zum realen [[Fall der Offenbarung]]?
+
+## Verhältnis zum Buch der ungeweinten Tränen (Handout 15.12.2026)
+
+Das [[Das Buch der ungeweinten Tränen|Buch der ungeweinten Tränen]] (Kapitel III–IV, Quelle: [[Das Buch der ungeweinten Tränen - Kapitel III-IV - 15.12.2026]]) erzählt ebenfalls von Dolorion: Er löscht eigenmächtig eine Leuchte, um Städte vor dem Feuer zu bewahren — passend zur hier überlieferten Begründung seines Falls (Leid berechnen und verhindern). Das Buch nennt aber **keinen Fall und keine Strafe** und erwähnt den *Fall der Offenbarung* nicht.
+
+- [ ] Sind beide Bücher verwandt, zitiert eines das andere — oder ist es dasselbe Werk? *(Im Text nicht belegt.)*
+- Motivparallelen (unbestätigt): Feuer/Glut („Fürchte die Glut, die keinen Namen kennt" ↔ „ein ganzes Volk, dem Feuer preisgegeben"), Blut, Wunden, Barmherzigkeit.

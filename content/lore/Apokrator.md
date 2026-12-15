@@ -2,10 +2,10 @@
 type: domain
 title: "Apokrator"
 created: 2026-05-12
-updated: 2026-11-08
-tags: [lore, figur, statue, kataklysmus, aeres, weltkompendium, aias]
+updated: 2026-12-15
+tags: [lore, figur, statue, kataklysmus, aeres, weltkompendium, aias, usurpator, dolorion]
 status: erwähnt
-sources: ["[[Aeres - Die Welt der schadhaften Mythen]]"]
+sources: ["[[Aeres - Die Welt der schadhaften Mythen]]", "[[Das Buch der ungeweinten Tränen - Kapitel III-IV - 15.12.2026]]"]
 ---
 
 # Apokrator
@@ -55,6 +55,22 @@ Vereint, so glauben die Sucher, kehre er nicht als Gott zurück, sondern als **B
 - In [[Session 9 - 15.04.2026]] gilt der Apokrator in [[Rhusion]] als **Kataklysmus-Champion**, von mehreren Göttern gesegnet, mit **unstillbarer Gier nach Beute** und der Fähigkeit zum **Gestaltwandel**; seine Verehrung ist umstritten und sein Schicksal Gegenstand widersprüchlicher Legenden.
 - Das Weltkompendium betont dagegen Entsagung und Gefangenschaft. Beides schließt sich nicht aus: „dreifach beschenkt/gesalbt“ passt zur Mehrfach-Segnung, „Jäger der Schöpfung“ zur Beutegier, „Jäger aus Spiegeln“ zur Gestaltwandlung. Die Lesart der Sucher ist ausdrücklich eine **häretische Deutung**, kein gesichertes Wissen.
 
+## Im Buch der ungeweinten Tränen (Handout 15.12.2026)
+
+*(In-World-Text; Quelle: [[Das Buch der ungeweinten Tränen - Kapitel III-IV - 15.12.2026]]. Siehe [[Das Buch der ungeweinten Tränen]] und [[Zwei Reigen im Himmel]].)*
+
+- **Szene:** Nach dem Sieg über die Invasoren im **74. Jahr der Heimsuchung** sitzt der Apokrator auf einem goldenen Thron inmitten der [[Celestials]]; sein Haupt ist „mit den Gaben der Unsterblichen geschmückt", am Saum haftet „der Staub von Thesparis". Er wird als „Champion der Götter und Besieger der Invasoren" gepriesen.
+- **Titel:** **Trisdoromemnon** — „du dreifach Beschenkter" (erster Umzug); **Trismýrios** — „du dreifach Gesalbter" (zweiter Umzug). Damit bestätigt das Buch die Übersetzungen aus [[Session 9 - 15.04.2026]] und dem Weltkompendium.
+- **Name Predatheon:** [[Dolorion]] spricht ihn mit *„Ich kenne dich, Predatheon"* an — als Namen, nicht als Ehrentitel. Er spricht vom **Hunger**, der ihn „über die Grenzen der Länder und die Gestade der Welten" trieb, und davon, dass er **vielerlei Gestalt** und viele Namen angenommen habe (vgl. Beutegier und Gestaltwandel, Session 9).
+- **Sterbliche Herkunft (laut Dolorion):** „Sohn des Staubes"; lag einst fiebernd **unter den Erschlagenen**, rief nach seiner Mutter, hatte eine **Wunde in der Seite**, die Dolorion schloss. *„Bei welcher deiner Salbungen ist der Tod aus deinen Gebeinen gewichen?"* — Er ist demnach trotz dreifacher Salbung nicht unsterblich geworden. Das steht in Spannung zur häretischen Lehre der [[Arkontische Scherbe|Arkontischen Scherbe]] (Aias als Schöpfungswerk der Trinität).
+- **„Usurpator":** *„Die Götter sandten dich aus, ihr Haus von den Fremden zu befreien. Wer aber gab dir ihr Haus zur Beute?"* — Dolorion wirft ihm vor, sich der Herrschaft der Götter zu bemächtigen.
+- **Verhalten:** Als Streit entsteht, verzichtet er auf den Kniefall „um des Friedens willen" — und die Himmlischen gehorchen ihm aufs Wort.
+- Der Name **Aias** kommt im Text nicht vor.
+
+> **Einordnung:** Das Buch ist eine Visionsschrift und parteiisch für Dolorion. Ob der Apokrator „Usurpator" oder „Erretter" ist, bleibt offen.
+
+- [ ] Ist der Apokrator der „falsche Herr", den Dolorion laut [[Session 20 - 16.09.2026]] stürzen will?
+- [ ] Was meint „ihr Haus zur Beute" konkret — Macht über die Götter, über Thesparis oder über den Himmel?
 ## Verknüpfungen
 
 - [[Pont-Viertel]]
@@ -67,3 +83,4 @@ Vereint, so glauben die Sucher, kehre er nicht als Gott zurück, sondern als **B
 - [[Haruspex]]
 - [[Rhusion]]
 - [[Aeres - Die Welt der schadhaften Mythen]]
+- [[Das Buch der ungeweinten Tränen]] · [[Zwei Reigen im Himmel]] · [[Dolorion]] · [[Celestials]]

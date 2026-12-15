@@ -2,7 +2,7 @@
 type: concept
 title: "Offene Fäden"
 created: 2026-05-12
-updated: 2026-12-09
+updated: 2026-12-15
 tags: [moc, offen]
 status: aktiv
 ---
@@ -75,3 +75,13 @@ Priorisierte offene Handlungsstränge:
 - [ ] [[Verfälschte Berichte unter Rugirs Namen]]: Kam dem Magister je ein Bericht unter Rugirs Namen fremd vor?
 
 (Quelle: [[Rugirs Briefe - Session 26 - 09.12.2026]])
+
+## Zwischen Session 26 und 27 — Das Buch der ungeweinten Tränen
+
+- [ ] [[Das Buch der ungeweinten Tränen]]: Wie gelangt das Buch in der Spielwelt zur Gruppe, wer ist der Seher, was steht in Kapitel I–II?
+- [ ] [[Prophezeiung der Tochter mit dem Licht der Leuchte]]: Wer ist die Tochter, wer der Verhüllte mit den Flügeln? *(Prophezeiung, kein Fakt)*
+- [ ] [[Zwei Reigen im Himmel]]: Wer befahl den Kniefall vor dem [[Apokrator]] — und ist er der „falsche Herr“, den [[Dolorion]] stürzen will?
+- [ ] Hängt das Buch mit dem [[Fall der Offenbarung]] oder dem [[Das Buch aus Khios|Buch aus Khios]] zusammen? *(im Text nicht belegt)*
+- [ ] Weißer Dorn aus Dolorions Schale ↔ [[Die weiße Rose]]?
+
+(Quelle: [[Das Buch der ungeweinten Tränen - Kapitel III-IV - 15.12.2026]])

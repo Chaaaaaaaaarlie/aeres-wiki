@@ -2,7 +2,7 @@
 type: meta
 title: "Gottheiten-Übersicht"
 created: 2026-05-12
-updated: 2026-12-09
+updated: 2026-12-15
 tags:
   - meta/index
   - domain/deities
@@ -17,7 +17,7 @@ Götter, die in Aeres verehrt (oder gefürchtet) werden. Für die breitere Panth
 
 ## Gefallene und Engel
 
-- [[Dolorion]] — gefallener Engel Ilmaters
+- [[Dolorion]] — gefallener Engel Ilmaters; „Geliebter unter den Dienern des Gebundenen“ im [[Das Buch der ungeweinten Tränen|Buch der ungeweinten Tränen]]
 - [[Gefallener Engel]] (Faden) — Gerät mit Engels-Hirnmasse, in Session 25 als „Geisterfalle für Engel“ identifiziert; dazu eine in den neuen Höllen gerupfte Engelsfeder ([[Artefakte aus dem Arbeitszimmer]])
 
 ## Pantheons (Weltkompendium)

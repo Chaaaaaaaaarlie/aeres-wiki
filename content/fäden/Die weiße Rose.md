@@ -2,7 +2,7 @@
 type: faden
 title: "Die weiße Rose"
 created: 2026-11-04
-updated: 2026-12-09
+updated: 2026-12-15
 tags: [faden, viri, vision, traum, ilmater, zarat, warnung, offen]
 status: open
 priorität: hoch
@@ -61,3 +61,9 @@ Am selben Morgen trifft ein Brief des Priesters von Zarat (vermutlich [[Calderio
 ## Session 26 — Misstrauen gegenüber Aoratos
 
 Nach der Begegnung mit [[Aoratos]] sagt [[Viri]] in der Kutsche, man solle nicht einfach vertrauen, hebt ihren Mantel und blickt für sich auf die weiße Rose. (Quelle: [[Session 26 - 09.12.2026]])
+
+## Motiv: weißer Dorn (Handout 15.12.2026)
+
+Im [[Das Buch der ungeweinten Tränen|Buch der ungeweinten Tränen]] (Kap. III, 9) liegt [[Dolorion]]s Schale zerbrochen im Staub, „und wo ihre Scherben die Erde berührten, wuchs **weißer Dorn**". Ob das mit Viris weißer Dornenrose zusammenhängt, ist **offen** (Quelle: [[Das Buch der ungeweinten Tränen - Kapitel III-IV - 15.12.2026]]). Siehe auch [[Prophezeiung der Tochter mit dem Licht der Leuchte]].
+
+- [ ] Besteht ein Zusammenhang zwischen dem weißen Dorn aus Dolorions Schale und der weißen Rose?

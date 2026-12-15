@@ -2,11 +2,11 @@
 type: entity
 title: "Ilmater"
 created: 2026-05-12
-updated: 2026-12-09
+updated: 2026-12-15
 tags: [gottheit, mitleid, leid, aeres, weltkompendium]
 status: erwähnt
 entity_type: deity
-sources: ["[[Aeres - Die Welt der schadhaften Mythen]]"]
+sources: ["[[Aeres - Die Welt der schadhaften Mythen]]", "[[Das Buch der ungeweinten Tränen - Kapitel III-IV - 15.12.2026]]"]
 ---
 
 # Ilmater
@@ -94,3 +94,9 @@ Das deckt sich mit der in der Kampagne formulierten Doktrin (siehe [[Götter & T
 ## Session 26
 
 [[Viri]] betet in der Stille ihres Zimmers im [[Pandocheon Cirulalile]] auf dem Steinboden, dankt für die Rückkehr und bittet um den rechten Weg. Sie spürt das Gefühl, Gutes getan zu haben und gesehen zu werden, und streicht über ihr Armband mit Ilmaters Symbol. (Quelle: [[Session 26 - 09.12.2026]])
+
+## „Der Gebundene" im Buch der ungeweinten Tränen
+
+Im [[Das Buch der ungeweinten Tränen|Buch der ungeweinten Tränen]] heißt Ilmater **„der Gebundene"**; [[Dolorion]] ist dort „der Geliebte unter den Dienern des Gebundenen" bzw. „unter den Dienern Ilmaters". Das Haus der armen Frau in Kapitel III trägt **die gebundenen Hände** in den Türpfosten. Der „Herr", der zum Seher spricht, nennt Dolorion „mein Knecht" und dessen Tat „Barmherzigkeit". Dass dieser Herr Ilmater ist, liegt nahe, wird aber nicht ausdrücklich gesagt. (Quelle: [[Das Buch der ungeweinten Tränen - Kapitel III-IV - 15.12.2026]]; In-World-Text)
+
+→ [[Prophezeiung der Tochter mit dem Licht der Leuchte]] · [[Zwei Reigen im Himmel]]

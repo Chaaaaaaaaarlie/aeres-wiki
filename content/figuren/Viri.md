@@ -2,7 +2,7 @@
 type: entity
 title: "Viri"
 created: 2026-05-12
-updated: 2026-12-09
+updated: 2026-12-15
 tags: [charakter, spielercharakter]
 klasse: Aasimar
 status: aktiv
@@ -240,3 +240,7 @@ Viri ist nicht als Gast zur Hochzeit gekommen, sondern weil sie Sokars Männer h
 - Betet in der Stille ihres Zimmers im [[Pandocheon Cirulalile]] zu [[Ilmater]] und spürt, Gutes getan zu haben und gesehen zu werden. Schließt mit Lyssa Zion und Aschefall in ihre Zimmer ein.
 
 (Quelle: [[Session 26 - 09.12.2026]])
+
+## Mögliche Bezüge: Buch der ungeweinten Tränen (Handout 15.12.2026)
+
+Die **Prophezeiung** in Kapitel III des [[Das Buch der ungeweinten Tränen|Buchs der ungeweinten Tränen]] spricht von einer „Tochter aus jenem Hause" — einem Haus mit Ilmaters gebundenen Händen an der Tür —, unter deren Haut beim Heilen das Licht einer Leuchte brennt. Mehrere Motive erinnern an Viri (Heilerin, Ilmater, golden leuchtende Adern in [[Session 20 - 16.09.2026]], ihr Dorf, das brannte, die [[Die weiße Rose|weiße Dornenrose]]). Der Text nennt sie aber **nicht**; ein Bezug ist **reine Spekulation**. → [[Prophezeiung der Tochter mit dem Licht der Leuchte]] (Quelle: [[Das Buch der ungeweinten Tränen - Kapitel III-IV - 15.12.2026]])

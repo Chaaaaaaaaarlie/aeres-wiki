@@ -2,7 +2,7 @@
 type: meta
 title: "Aeres-Wiki — Hauptübersicht"
 created: 2026-05-12
-updated: 2026-12-09
+updated: 2026-12-15
 tags:
   - meta/index
 ---
@@ -17,11 +17,11 @@ Vollständiger Katalog aller Wiki-Seiten. Für einzelne Kategorien sind die Dom�
 - [[figuren/_index|Figuren-Übersicht]] — NSCs & SCs (32 Seiten)
 - [[orte/_index|Orte-Übersicht]] — Orte (27 Seiten)
 - [[fraktionen/_index|Fraktionen-Übersicht]] — Häuser, Kabalen, politische Körper (48 Seiten)
-- [[kreaturen/_index|Kreaturen-Übersicht]] — Bestiarium (3 Seiten)
+- [[kreaturen/_index|Kreaturen-Übersicht]] — Bestiarium (4 Seiten)
 - [[völker/_index|Völker-Übersicht]] — Völker von Thesparis (20 Seiten)
 - [[gottheiten/_index|Gottheiten-Übersicht]] — Götter & Engel (17 Seiten)
-- [[lore/_index|Lore-Übersicht]] — Welt-Hintergrund (11 Seiten)
-- [[fäden/_index|Fäden-Übersicht]] — offene Handlungsfäden & Hinweise (42 Seiten inkl. Rollups)
+- [[lore/_index|Lore-Übersicht]] — Welt-Hintergrund (12 Seiten)
+- [[fäden/_index|Fäden-Übersicht]] — offene Handlungsfäden & Hinweise (44 Seiten inkl. Rollups)
 - [[sessions/_index|Sessions-Übersicht]] — Session-Recaps (26 Seiten)
 
 ## Figuren
@@ -66,7 +66,7 @@ Vollständiger Katalog aller Wiki-Seiten. Für einzelne Kategorien sind die Dom�
 
 ## Kreaturen
 
-- [[Gith]] · [[Rakshasa]] · [[Tickbalang]]
+- [[Celestials]] · [[Gith]] · [[Rakshasa]] · [[Tickbalang]]
 
 ## Gottheiten
 
@@ -74,7 +74,7 @@ Vollständiger Katalog aller Wiki-Seiten. Für einzelne Kategorien sind die Dom�
 
 ## Lore
 
-- [[Apokrator]] · [[Der Große Kataklysmus]] · [[Geld und Währungen]] · [[Zeitrechnung]] · [[Sprachen]] · [[Mächte im Verborgenen]] · [[Völker von Thesparis]] · [[Götter & Tempel]] · [[Karamanth]] · [[Rhusion]] · [[Welt & Hintergrund]]
+- [[Apokrator]] · [[Das Buch der ungeweinten Tränen]] · [[Der Große Kataklysmus]] · [[Geld und Währungen]] · [[Zeitrechnung]] · [[Sprachen]] · [[Mächte im Verborgenen]] · [[Völker von Thesparis]] · [[Götter & Tempel]] · [[Karamanth]] · [[Rhusion]] · [[Welt & Hintergrund]]
 
 ## Fäden — Heiß
 
@@ -82,7 +82,7 @@ Vollständiger Katalog aller Wiki-Seiten. Für einzelne Kategorien sind die Dom�
 
 ## Fäden — Hinweise & Offen
 
-- [[Codierpergament]] · [[Die Lagerhäuser]] · [[Eingeritzte Zeichen]] · [[Fall der Offenbarung]] · [[Falsche Identitäten]] · [[Geruchsspuren]] · [[Infernale Bibliotheks-Forschung]] · [[Karamanth]] · [[Magische Mordwaffe]] · [[Mechanischer Vogel]] · [[Mein Leben als Mensch]] · [[Spiegel zum inneren Ich]] · [[Artefakte aus dem Arbeitszimmer]] · [[Rugirs wahrer Name]] · [[Verfälschte Berichte unter Rugirs Namen]] · [[Das Buch aus Khios]] · [[Schwarzer Seidenstoff]] · [[Sprechende Kristallkugel]] · [[Verfluchte Driftkugel]] · [[Verfluchte Schuppenrüstung]]
+- [[Codierpergament]] · [[Die Lagerhäuser]] · [[Eingeritzte Zeichen]] · [[Fall der Offenbarung]] · [[Falsche Identitäten]] · [[Geruchsspuren]] · [[Infernale Bibliotheks-Forschung]] · [[Karamanth]] · [[Magische Mordwaffe]] · [[Mechanischer Vogel]] · [[Mein Leben als Mensch]] · [[Spiegel zum inneren Ich]] · [[Artefakte aus dem Arbeitszimmer]] · [[Rugirs wahrer Name]] · [[Verfälschte Berichte unter Rugirs Namen]] · [[Das Buch aus Khios]] · [[Prophezeiung der Tochter mit dem Licht der Leuchte]] · [[Zwei Reigen im Himmel]] · [[Schwarzer Seidenstoff]] · [[Sprechende Kristallkugel]] · [[Verfluchte Driftkugel]] · [[Verfluchte Schuppenrüstung]]
 
 ## Fäden — Abgeschlossen
 
@@ -99,6 +99,7 @@ Vollständiger Katalog aller Wiki-Seiten. Für einzelne Kategorien sind die Dom�
 ## Quellen
 
 - [[Aeres - Die Welt der schadhaften Mythen]] — Weltkompendium (PDF, 88 S.): Reiche, Orden, Völker, Götter von Thesparis
+- [[Das Buch der ungeweinten Tränen - Kapitel III-IV - 15.12.2026]] — Spielleiter-Handout (In-World-Text): Dolorion, Prophezeiung der Tochter, Apokrator als „Usurpator“
 - [[Rugirs Briefe - Session 26 - 09.12.2026]] — In-Character-Briefe Rugirs (Gutachten an das Kuratorium, privater Brief an den Magister)
 - [[Transcript - Session 26 - 09.12.2026]] — Craig-Audiotranskript, WhisperX large-v3, 2804 Segmente
 - [[Transcript - Session 25 - 18.11.2026]] — Craig-Audiotranskript, WhisperX large-v3, 2423 Segmente

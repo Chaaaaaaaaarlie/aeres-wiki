@@ -2,7 +2,7 @@
 type: meta
 title: "Quellen-Übersicht"
 created: 2026-05-12
-updated: 2026-12-09
+updated: 2026-12-15
 tags:
   - meta/index
   - domain/sources
@@ -31,6 +31,7 @@ Zusammenfassungen des Rohmaterials aus `.raw/` — Session-Audio-Transkripte, Ha
 
 ## Handouts & Spielerdokumente
 
+- [[Das Buch der ungeweinten Tränen - Kapitel III-IV - 15.12.2026]] — Spielleiter-Handout (In-World-Text): drittes und viertes Gesicht — Dolorion, die erloschene Leuchte, die Prophezeiung der Tochter, der Apokrator und die zwei Reigen im Himmel
 - [[Rugirs Briefe - Session 26 - 09.12.2026]] — In-Character-Briefe Rugirs: Gutachten an das Kuratorium, privater Brief an den Magister
 
 ## Weltmaterial

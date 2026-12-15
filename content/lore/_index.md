@@ -2,7 +2,7 @@
 type: meta
 title: "Lore-Übersicht"
 created: 2026-05-12
-updated: 2026-12-09
+updated: 2026-12-15
 tags:
   - meta/index
   - domain/lore
@@ -15,7 +15,8 @@ Welt-Hintergrund, Geschichte, Religions-Überblicke und große Konzepte, die sic
 
 - [[Welt & Hintergrund]]
 - [[Der Große Kataklysmus]] — offizielle Geschichtsschreibung ergänzt (Session 24)
-- [[Apokrator]]
+- [[Apokrator]] — Titel, Name Predatheon und „Usurpator" laut Buch der ungeweinten Tränen ergänzt
+- [[Das Buch der ungeweinten Tränen]] — neu: In-World-Visionsschrift über Dolorion, den Apokrator und die Celestials (Kap. III–IV)
 - [[Karamanth]]
 - [[Geld und Währungen]]
 - [[Zeitrechnung]]

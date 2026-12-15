@@ -2,12 +2,12 @@
 type: domain
 title: "Der Große Kataklysmus"
 created: 2026-05-12
-updated: 2026-11-08
+updated: 2026-12-15
 tags: [welt, geschichte, kataklysmus, aeres, weltkompendium]
 status: aktiv
 entity_type: lore
 region: kontinentweit
-sources: ["[[Session 5 – Papiere, Pässe und Päckchen]]", "[[Session 24 - 04.11.2026]]", "[[Aeres - Die Welt der schadhaften Mythen]]"]
+sources: ["[[Session 5 – Papiere, Pässe und Päckchen]]", "[[Session 24 - 04.11.2026]]", "[[Aeres - Die Welt der schadhaften Mythen]]", "[[Das Buch der ungeweinten Tränen - Kapitel III-IV - 15.12.2026]]"]
 ---
 
 # Der Große Kataklysmus
@@ -87,3 +87,13 @@ In [[Session 24 - 04.11.2026]] gibt [[Rugir]] mit Hilfe seines Länderkunde-Buch
 - [[Zeitrechnung]]
 - [[Thesparis]]
 - [[Welt & Hintergrund]]
+
+## Im Buch der ungeweinten Tränen (Handout 15.12.2026)
+
+*(In-World-Text; Quelle: [[Das Buch der ungeweinten Tränen - Kapitel III-IV - 15.12.2026]])*
+
+Kapitel IV des [[Das Buch der ungeweinten Tränen|Buchs der ungeweinten Tränen]] nennt den Kataklysmus die **„Heimsuchung"**. Die [[Celestials]] singen vom **„vierundsiebzigsten Jahre der Heimsuchung, da die Schiffe der Fremden vom Firmament stürzten und die Wasser des Himmels sich über den Pforten der Invasoren schlossen"**, und von Müttern, die ihren Kindern abends wieder die Sterne zeigten.
+
+- **Abgleich:** Das 74. Jahr passt zur Angabe des Weltkompendiums, dass die Vertreibung der Invasoren **74 Jahre** dauerte. Stürzende Schiffe und sich schließende „Pforten" passen zu Flugschiffen und Himmelsportalen (siehe oben, und zu den abgestürzten Schiffen der Hungernden Weiten).
+- Der Sieg wird dem **[[Apokrator]]** als „Champion der Götter und Besieger der Invasoren" zugeschrieben; [[Dolorion]] nennt ihn danach einen „Usurpator" → [[Zwei Reigen im Himmel]].
+- Die Invasoren werden nur „die Fremden" genannt; Gith werden nicht erwähnt.

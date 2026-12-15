@@ -2,7 +2,7 @@
 type: concept
 title: "Das Buch aus Khios"
 created: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-15
 tags:
   - domain/threads
   - faden
@@ -45,3 +45,11 @@ sources: ["[[Session 24 - 04.11.2026]]", "[[Rugirs Briefe - Session 26 - 09.12.2
 - [[Krieg am Himmel]] · [[Nautilus-Bioschiff]] · [[Der Große Kataklysmus]] · [[Gith]]
 - [[Khios]] · [[Elysia]] · [[Rugir]] · [[Alabaster Kuratorium]]
 - [[Session 24 - 04.11.2026]] · [[Session 26 - 09.12.2026]] · [[Rugirs Briefe - Session 26 - 09.12.2026]]
+
+## Offene Frage: Bezug zum Buch der ungeweinten Tränen?
+
+Am 15.12.2026 erhielt die Gruppe als Handout Kapitel III–IV des [[Das Buch der ungeweinten Tränen|Buchs der ungeweinten Tränen]] ([[Das Buch der ungeweinten Tränen - Kapitel III-IV - 15.12.2026]]). Auch dort geht es um den Kataklysmus: Im „74. Jahr der Heimsuchung" stürzen „die Schiffe der Fremden vom Firmament".
+
+**Der Text stützt keine Verbindung zum Buch aus Khios:** Er ist lesbar, enthält keine Bilder, nennt weder Khios noch Nautilus-Schiffe, Drachenreiter oder einen dritten Schiffstyp und gibt keine Herkunft an. Deshalb **nicht verknüpft**, nur als Frage notiert.
+
+- [ ] Gibt es eine Verbindung zwischen dem Buch aus Khios und dem Buch der ungeweinten Tränen?

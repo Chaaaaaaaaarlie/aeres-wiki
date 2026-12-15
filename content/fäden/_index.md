@@ -2,7 +2,7 @@
 type: meta
 title: "Fäden-Übersicht"
 created: 2026-05-12
-updated: 2026-12-09
+updated: 2026-12-15
 tags:
   - meta/index
   - domain/threads
@@ -24,7 +24,7 @@ Offene Rätsel, Handlungsfäden, Hinweise und ungeklärte Fragen. Jede Seite hat
 - [[Todgelichter]] *(nach Session 26: Rugir lässt Sakardûn-Behauptung vom Kuratorium prüfen; Session 26: laut Aoratos nekromantisch, Weisen von Sakardûn; Kerze beim Khûr zurückgelassen; Session 23: Vision wirkt auch über Mage Hand; eine Kerze als Beweis mitgenommen)*
 - [[Ritual der 13 Stiche]] *(nach Session 26: Aktenersuchen ans Kuratorium; Session 26: Sokars Kerzen-Tätowierung im Dreieck, Briefe bei Aoratos; Session 25: Geheimschrift ist doppelt verschlüsseltes Infernalisch; Session 22: Altar, Blutbecken und Todgelichter)*
 - [[Die Dunkelheit der Tickbalang-Höhle]] *(Session 24: laut Brief aus Zarat verschwunden)*
-- [[Dolorion]] *(neu/akut, Session 20: der gefallene Engel tritt Viri direkt gegenüber)*
+- [[Dolorion]] *(Handout 15.12.2026: im Buch der ungeweinten Tränen nennt er den Apokrator „Usurpator“; Session 20: der gefallene Engel tritt Viri direkt gegenüber)*
 - [[Mumifiziertes Herz]] *(identifiziert, Session 25: Herz der Vettel Großmutter Zarda, Resistenz gegen nekrotischen Schaden)*
 - [[Der Kriegsherr]] *(Session 25: die Kugel mit seiner Vision zeigt eigene Erinnerungen; Session 23: zweite Vision)*
 - Lebensraub-Lichtung *(neu/offen, Session 19: nekromantisch ausgesaugte Tiere/Pflanzen)*
@@ -47,6 +47,8 @@ Offene Rätsel, Handlungsfäden, Hinweise und ungeklärte Fragen. Jede Seite hat
 
 ## Offene Fäden
 
+- [[Prophezeiung der Tochter mit dem Licht der Leuchte]] *(neu, Handout 15.12.2026: Prophezeiung aus dem Buch der ungeweinten Tränen, Kap. III)*
+- [[Zwei Reigen im Himmel]] *(neu, Handout 15.12.2026: Dolorion verweigert dem Apokrator den Kniefall, die Celestials spalten sich)*
 - [[Das Buch aus Khios]] *(neu, nach Session 26: Rugir fragt seinen Magister privat danach)*
 - [[Verfälschte Berichte unter Rugirs Namen]] *(neu, nach Session 26: Rugirs private Frage an den Magister)*
 - [[Die Lagerhäuser]]
